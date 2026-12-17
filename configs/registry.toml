@@ -1,0 +1,29 @@
+[[stages]]
+id = "S01"
+status = "READY"
+after = []
+outputs = ["source_review.md", "g1_manifest.csv", "schema_probe.json"]
+
+[[stages]]
+id = "S02"
+status = "NOT_STARTED"
+after = ["S01"]
+outputs = ["success_segments.parquet", "normalization_log.json"]
+
+[[stages]]
+id = "S03"
+status = "NOT_STARTED"
+after = ["S02"]
+outputs = ["metrics.csv", "summary.md"]
+
+[[stages]]
+id = "S04"
+status = "NOT_STARTED"
+after = ["S03"]
+outputs = ["graph.json", "graph.gexf", "nodes.csv", "edges.csv"]
+
+[[stages]]
+id = "A05"
+status = "NOT_STARTED"
+after = ["S04"]
+outputs = ["comparison_handoff.md"]
