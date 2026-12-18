@@ -43,6 +43,8 @@
 10. 전신 재조사: 9번의 `meta/info.json`에서 `observation.state`뿐 아니라 모든 `observation.*` 키의 관절 이름을 확인해
    다리 관절 이름이 있는 345개를 골랐습니다. Unitree 185개와 그 밖의 272개의 카드를 리비전 고정으로 읽고, A등급 2종의
    에피소드 0·1을 받아 확인했습니다(`schema_probe.json`의 `wholebody_rescan`, `wholebody_sample_probe`, run `S01-20261218-wholebody-probe`).
+11. 전신 2차 조사: LeRobot 태그 없이 26개 검색어로 Hugging Face를 다시 검색해 새 데이터셋 6,043개를 찾고, G1 관련 452개의
+   `meta/info.json`, 카드, `evaluation_manifest.jsonl`을 확인했습니다(`schema_probe.json`의 `wholebody_search2`, 5.13절).
 
 ## 3. 분류 기준 (Issue #1 요약)
 
@@ -55,7 +57,7 @@
 
 ## 4. 후보 요약
 
-`g1_manifest.csv` 46행과 같은 순서입니다. "관절 범위"는 `meta/info.json`의 state 필드 기준입니다. 리비전은 Hugging Face 데이터셋 commit입니다.
+`g1_manifest.csv` 57행과 같은 순서입니다. "관절 범위"는 `meta/info.json`의 state 필드 기준입니다. 리비전은 Hugging Face 데이터셋 commit입니다.
 
 | # | 출처 (리비전) | 에피소드 | 카드상 로봇 | 관절 범위 | 분류 | 핵심 근거·미확인 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -105,6 +107,17 @@
 | 44 | `MLeggiero/g1-inspire-pipette-tip` (`a3a81f9`) | 68 | unitree_g1 | 팔 14 + 허리 3 + 손 12(다리는 토크만) | UNKNOWN / unknown / UNVERIFIED | B등급. 에피소드별 성공 플래그(모두 성공). 관측 상태에 다리 없음 |
 | 45 | `birbirll/g1-inspire-piston-pick-place` (`16cec25`) | 102 | unitree_g1 | 팔 14 + 허리 3 + 손 12(다리는 토크만) | UNKNOWN / unknown / UNVERIFIED | B등급. "성공만 남김"이지만 기준은 재생 일치도. 관측 상태에 다리 없음 |
 | 46 | `mncai/G1_Dex3_Trash_LocoManipulation` 81~117번 (`353a0bf`) | 37 | unitree_g1_dex3 | 전신 29 + 손 14 | UNKNOWN / unknown / UNVERIFIED | 일부러 실패한 뒤 복구한 에피소드(`recover_*`). 실패 구간은 `REAL_G1_FAILURE` 후보(팀원 4). 표본 미확인 |
+| 47 | `untuitivist/g1-load-clothes-washing-machine-wla-evals` (`2ec83b5`) | 25 | unitree_g1 | 29(측정, URDF 순서) | UNKNOWN / unknown / UNVERIFIED | B등급. 걸어가서 옷을 세탁기에 넣는 정책 평가. **에피소드별 사람 검토 결과 성공 12 / 실패 13.** 표본 1개: 다리 움직임 확인. 라이선스 미기재("private preview") |
+| 48 | `untuitivist/g1-plate-into-rack-wla-evals` (`5891ba5`) | 25 | unitree_g1 | 29 | UNKNOWN / unknown / UNVERIFIED | B등급. 걸어가서 접시 거치. 성공 2 / 실패 23. 라이선스 미기재 |
+| 49 | `untuitivist/g1-carry-box-wla-evals` (`a1c7e8b`) | 25 | unitree_g1 | 29 | UNKNOWN / unknown / UNVERIFIED | 실패 후보. 상자 운반 25개 모두 실패(7단계 중 2단계 "쪼그려 앉기"에서 멈춤). 라이선스 미기재 |
+| 50 | `untuitivist/g1-fold-towel-wla-evals` (`189cbcc`) | 25 | unitree_g1 | 29 | UNKNOWN / unknown / UNVERIFIED | 실패 후보. 25개 모두 실패. 라이선스 미기재 |
+| 51 | `untuitivist/g1-hang-keys-wla-evals` (`2724443`) | 25 | unitree_g1 | 29 | UNKNOWN / unknown / UNVERIFIED | 실패 후보. 25개 모두 실패. 라이선스 미기재 |
+| 52 | `nvidia/PhysicalAI-Robotics-GR00T-Teleop-G1` (`0d7bdd0`) | 1000 | Unitree G1 (상반신 제어) | 전신 43(다리 거의 고정) | UNKNOWN / unknown / UNVERIFIED | C등급. 실제 로봇 원격조작, CC BY 4.0. 표본 1개에서 다리 움직임 최대 0.028 rad로 온몸을 쓰지 않음. 성공 문구 없음 |
+| 53 | `Zhuoling98/HELM_g1_data` (`553fb29`) | 268 | 미기재 | 전신 43 | UNKNOWN / unknown / UNVERIFIED | C등급. 집안일 여러 단계. 카드·라이선스·성공 근거 없음 |
+| 54 | `NONHUMAN-RESEARCH/g1-panda-chair-demo-clean` (`dac41c9`) | 8 | 미기재 | 전신 43 | UNKNOWN / unknown / UNVERIFIED | C등급. 의자 위 인형 밀기 후 180° 돌기. 카드·라이선스 없음 |
+| 55 | `NONHUMAN-RESEARCH/gr00t-g1-squat-teleop-v2-1` (`d1d28e3`) | 2 | 미기재 | 전신 43 | UNKNOWN / unknown / UNVERIFIED | C등급. 걷다가 쪼그려 앉기. 카드·라이선스 없음 |
+| 56 | `theconstruct-ai/sort_packages_g1_29dof` (`1be1447`) | 23 | 미기재 | 전신 43 | UNKNOWN / unknown / UNVERIFIED | C등급. 소포 분류. 카드·라이선스 없음 |
+| 57 | `theconstruct-ai/g1_real_walk_to_table` (`c9002ca`) | 14 | 미기재 | 전신 43 | UNKNOWN / unknown / UNVERIFIED | C등급. 테이블로 걷기. 카드·라이선스 없음 |
 
 시뮬레이션 행이 `SIM_SUCCESS`가 아닌 `UNKNOWN`인 이유: 계약상 `SIM_SUCCESS`는 `outcome=SUCCESS`와 성공 근거가
 필요한데, 에피소드별 성공 정보가 없습니다. 계약에는 "시뮬, 결과 미확인" 범주가 따로 없어
@@ -328,6 +341,30 @@
 - 복구 에피소드(`mncai` 81~117번)의 실패 구간은 `REAL_G1_FAILURE` 후보로 팀원 4에게 넘깁니다.
 - 매니페스트에는 `outcome=SUCCESS`와 함께 `outcome_evidence`에 어떤 근거(1번 중 무엇, 검수 표본 수)를 썼는지 적습니다.
 
+### 5.13 전신 2차 조사 (2026-12-18)
+
+5.11절 조사는 LeRobot 태그가 붙은 데이터셋만 대상으로 했습니다. 이번에는 태그 없이 26개 검색어로 다시 찾아, 새로 나온 6,043개 중 G1 관련 452개를 확인했습니다(`schema_probe.json`의 `wholebody_search2`, 4절 47~57번).
+
+**에피소드별 성공·실패가 있는 실측 전신 데이터 (`untuitivist`, RoboColosseum 형식 정책 평가)**
+
+| 작업 | 성공 / 실패 | 비고 |
+| --- | --- | --- |
+| 걸어가서 옷을 세탁기에 넣기 | **12 / 13** | 성공 12개는 모두 5단계를 끝까지 마침. 같은 작업 안에 성공과 실패가 함께 있음 |
+| 걸어가서 접시를 거치대에 넣기 | 2 / 23 | |
+| 상자 운반 / 수건 개기 / 열쇠 걸기 | 0 / 25씩 | 상자 운반은 모두 2단계("쪼그려 앉기")에서 멈춤 |
+
+- 카드에 "29 measured joint positions"라고 적혀 있습니다. `evaluation_manifest.jsonl`에는 에피소드별 결과, 사람 검토(`review=valid`, 검토 시각), 단계별 진행도가 있습니다.
+- 세탁기 작업 성공 에피소드 0번을 받아 확인했습니다. 29관절이 100% URDF 범위 안에 있고, 다리 12관절이 모두 움직입니다(최대 0.448 rad, 무릎 최대 0.83 rad).
+- **라이선스가 없고, 카드가 스스로를 "private preview"라고 부릅니다.** 제공자 확인 전에는 메타데이터 검토로만 씁니다. 실패 에피소드는 팀원 4의 `REAL_G1_FAILURE` 후보입니다.
+
+**그 밖의 후보**
+- `nvidia/PhysicalAI-Robotics-GR00T-Teleop-G1`: 실제 로봇 원격조작 1,000개, CC BY 4.0, 상태 43차원입니다. 하지만 카드에 "upper body control"이라고 되어 있고, 표본 1개에서 다리 움직임이 최대 0.028 rad라 **온몸을 쓰지 않습니다.** 성공 문구도 없습니다.
+- SONIC 원격조작 형식의 전신 데이터(HELM 집안일 268개, 인형 밀기, 쪼그려 앉기, 소포 분류, 테이블로 걷기)는 카드, 라이선스, 성공 근거가 모두 없습니다(C등급).
+- 제외했습니다. `kjswaroopNU` HOMIE 계열은 원본 경로에 `magicsim`이 있어 시뮬레이션이고, `NONHUMAN-RESEARCH/G1_WBT_Dex1_Building-Children-Table-SONIC`은 관절 상태가 없습니다. NVIDIA Arena, ETHRC sim 등도 시뮬레이션이라 제외했습니다.
+- RoboColosseum-25K(리비전 `92ce78c`)의 G1 평가 폴더에는 여전히 시행별 결과 파일이 없습니다.
+
+**결론:** 이번 조사에서 "실측 + 온몸 사용 + 성공 근거 + 라이선스"를 모두 갖춘 새 출처는 없었습니다. 범위를 넓히는 방법은 두 가지입니다. 하나는 `untuitivist`의 라이선스를 확인하는 것이고, 다른 하나는 Unitree 전신 데이터(Apache-2.0)에서 사람이 검수한 에피소드를 에피소드 단위로 인정하는 규칙을 추가하는 것입니다(팀원 2 결정 필요).
+
 ## 6. 라이선스 판정
 
 Unitree 공식 G1 데이터셋 461개(카드 404 1개 제외)는 Hugging Face 태그와 카드 머리말이 `apache-2.0`입니다.
@@ -349,7 +386,7 @@ RoboColosseum은 따로 판정합니다.
 | RoboColosseum G1 시연 5종 | 확인 필요 | 카드·태그에 라이선스 없음. 25K 카드의 "같은 Apache 2.0" 언급만 있어 제공자 확인 전에는 내부 메타데이터 검토까지만 사용 |
 | RoboColosseum-25K G1 evals | 허용(Apache-2.0) | 태그·카드 기준. 카드에 얼굴 블러 처리 언급. 영상 속 사람·실내 환경은 미확인 |
 
-전신 재조사 후보는 카드·태그 기준으로 `cloudwalk-research`, `mncai`, `birbirll`이 Apache-2.0, `MLeggiero`가 MIT입니다. `ETHRC-humanoid`는 라이선스가 없어 제공자 확인 전에는 메타데이터 검토까지만 합니다.
+전신 재조사 후보는 카드·태그 기준으로 `cloudwalk-research`, `mncai`, `birbirll`이 Apache-2.0, `MLeggiero`가 MIT입니다. `ETHRC-humanoid`는 라이선스가 없어 제공자 확인 전에는 메타데이터 검토까지만 합니다. 2차 조사 후보 중 `nvidia/PhysicalAI-Robotics-GR00T-Teleop-G1`은 CC BY 4.0이고, `untuitivist`·HELM·NONHUMAN-RESEARCH·theconstruct-ai는 라이선스가 없습니다(`untuitivist` 카드는 "private preview").
 
 ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT). ASAP 리타게팅 모션은 AMASS 약관을 따르며 S01 범위 밖입니다.
 
@@ -386,6 +423,7 @@ ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT).
 4. RoboColosseum-25K G1 evals 653건: 실제 환경·정책·체크포인트가 식별되지만 시행별 점수가 없습니다.
    실패 조사 후보로 공유하며, 점수 문의 결과는 Issue #1에 기록하겠습니다.
 5. `mncai/G1_Dex3_Trash_LocoManipulation` 81~117번은 조작자가 일부러 집기에 실패한 뒤 복구한 실측 전신 데이터입니다(5.11절). 같은 작업의 정상 81개와 짝을 이루므로 실패 구간 후보로 검토해 주세요.
+6. `untuitivist` RoboColosseum 형식 평가(5.13절): 세탁기 작업은 같은 작업 안에 성공 12개와 실패 13개가 있고, 상자 운반·수건 개기·열쇠 걸기는 실패 75개입니다. 단계별 진행도도 있습니다. 라이선스가 없어 제공자 확인이 필요합니다.
 
 ## 9. 재현 방법
 
