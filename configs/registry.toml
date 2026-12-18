@@ -1,6 +1,6 @@
 [[stages]]
 id = "S01"
-status = "READY"
+status = "IN_PROGRESS"
 after = []
 outputs = ["source_review.md", "g1_manifest.csv", "schema_probe.json"]
 
