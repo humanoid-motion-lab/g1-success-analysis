@@ -1,7 +1,7 @@
 {
   "probe_id": "S01-schema-probe",
   "issue": "humanoid-motion-lab/g1-success-analysis#1",
-  "data_category_note": "No data samples were read. All entries are metadata-level (dataset card and meta/info.json).",
+  "data_category_note": "Entries are metadata-level unless listed in sample_probe. sample_probe covers episodes 0-1 of three selected datasets, stored outside the repository.",
   "contract": {
     "repository": "humanoid-motion-lab/motion-contracts",
     "commit": "fd49afbbb3975577de5612ca28d481f4104acdb5",
@@ -10,12 +10,189 @@
   },
   "probe_levels": {
     "METADATA_ONLY": "Dataset card and meta/info.json read at a pinned revision; no data or video file read.",
-    "SAMPLE": "A small data file read from an approved storage location and hashed. Not performed in this run."
+    "SAMPLE": "Episode rows and one camera clip read from the approved local storage path and hashed. Performed for episodes 0-1 of the three selected datasets."
   },
   "sample_probe": {
-    "status": "BLOCKED",
-    "reason": "No approved external storage path for raw samples (Issue #1, section 4 and blockers).",
-    "resume_condition": "Administrator approves a storage path and the Issue approves a 1-2 file sample for the candidate datasets."
+    "status": "DONE_PENDING_REVIEW",
+    "approved_by": "team lead (team member 4), 2026-12-18; recorded in Issue #1",
+    "storage": "local path outside the repository (decision option B: ~/g1-data/)",
+    "run_id": "S01-20261218-sample-probe",
+    "findings": {
+      "timestamp": "starts at 0 per episode, exact 1/30 s spacing, no NaN; relative timeline, raw clock not provided",
+      "arm_joint_units": "values within about +-1.6, consistent with rad (not declared)",
+      "gripper_hand_units": "Dex1 gripper 0-5.4, BrainCo fingers 0-1; undeclared",
+      "action_vs_state": "mean |action[t]-state[t+k]| smallest at k=2-3 frames; action read as joint target, state as following position (measurement not declared)",
+      "transfer_note": "data file has a single row group, so the whole file (50-67 MB) was transferred in memory; only episodes 0-1 were written to disk"
+    },
+    "samples": [
+      {
+        "source_id": "unitreerobotics/G1_Dex1_Assemble_Stool",
+        "revision": "9e760de01aa15e4b047e7a7ac2a46660c8f553bb",
+        "episode_index": 0,
+        "frames": 3928,
+        "duration_s": 130.9,
+        "files": [
+          {
+            "path": "data/chunk-000/file-000.parquet (episode rows only)",
+            "local": "~/g1-data/unitreerobotics/G1_Dex1_Assemble_Stool/9e760de01aa15e4b047e7a7ac2a46660c8f553bb/samples/episode_000000.parquet",
+            "sha256": "1801464415d7c9be0ee75334f525a50ae3422d7206ddbe2177852f1c8fc144a8"
+          },
+          {
+            "path": "videos/observation.images.cam_left_high/chunk-000/file-000.mp4 (episode range, re-encoded libx264 crf 23)",
+            "local": "~/g1-data/unitreerobotics/G1_Dex1_Assemble_Stool/9e760de01aa15e4b047e7a7ac2a46660c8f553bb/samples/episode_000000.cam_left_high.mp4",
+            "sha256": "34a96a22b72eb94e374e253857bc83252c0d2ccb02ed2e5431240c48653b07ef"
+          }
+        ],
+        "video_frames_equal_rows": true,
+        "environment_observed": "real_indoor",
+        "label_draft": {
+          "label": "SUCCESS_CANDIDATE",
+          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "labeler": "claude-assisted",
+          "human_review": "PENDING"
+        }
+      },
+      {
+        "source_id": "unitreerobotics/G1_Dex1_Assemble_Stool",
+        "revision": "9e760de01aa15e4b047e7a7ac2a46660c8f553bb",
+        "episode_index": 1,
+        "frames": 4449,
+        "duration_s": 148.2667,
+        "files": [
+          {
+            "path": "data/chunk-000/file-000.parquet (episode rows only)",
+            "local": "~/g1-data/unitreerobotics/G1_Dex1_Assemble_Stool/9e760de01aa15e4b047e7a7ac2a46660c8f553bb/samples/episode_000001.parquet",
+            "sha256": "ac9dd14d2cc08c331c9eaa04fe4f231d4f2f9af1c5fca750bfd3841ecd9ec376"
+          },
+          {
+            "path": "videos/observation.images.cam_left_high/chunk-000/file-000.mp4 (episode range, re-encoded libx264 crf 23)",
+            "local": "~/g1-data/unitreerobotics/G1_Dex1_Assemble_Stool/9e760de01aa15e4b047e7a7ac2a46660c8f553bb/samples/episode_000001.cam_left_high.mp4",
+            "sha256": "6dcee11f881f874f4086963af48d534505f23b5c4a81886945cc8321e54dc5ed"
+          }
+        ],
+        "video_frames_equal_rows": true,
+        "environment_observed": "real_indoor",
+        "label_draft": {
+          "label": "SUCCESS_CANDIDATE",
+          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "labeler": "claude-assisted",
+          "human_review": "PENDING"
+        }
+      },
+      {
+        "source_id": "unitreerobotics/G1_Dex1_Fold_Clothes",
+        "revision": "f617b9081e373b3af73afbb4f8434dce6e344969",
+        "episode_index": 0,
+        "frames": 1052,
+        "duration_s": 35.0333,
+        "files": [
+          {
+            "path": "data/chunk-000/file-000.parquet (episode rows only)",
+            "local": "~/g1-data/unitreerobotics/G1_Dex1_Fold_Clothes/f617b9081e373b3af73afbb4f8434dce6e344969/samples/episode_000000.parquet",
+            "sha256": "544783b7d6706fe747d238b07155a14f710d96b07817a1031b89e74ef23a3446"
+          },
+          {
+            "path": "videos/observation.images.cam_left_high/chunk-000/file-000.mp4 (episode range, re-encoded libx264 crf 23)",
+            "local": "~/g1-data/unitreerobotics/G1_Dex1_Fold_Clothes/f617b9081e373b3af73afbb4f8434dce6e344969/samples/episode_000000.cam_left_high.mp4",
+            "sha256": "56dace9c0f0e67439b01e2aad48983fb1239ec97f1aecab753d85c13a65b8555"
+          }
+        ],
+        "video_frames_equal_rows": true,
+        "environment_observed": "real_indoor",
+        "label_draft": {
+          "label": "SUCCESS_CANDIDATE",
+          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "labeler": "claude-assisted",
+          "human_review": "PENDING"
+        }
+      },
+      {
+        "source_id": "unitreerobotics/G1_Dex1_Fold_Clothes",
+        "revision": "f617b9081e373b3af73afbb4f8434dce6e344969",
+        "episode_index": 1,
+        "frames": 1006,
+        "duration_s": 33.5,
+        "files": [
+          {
+            "path": "data/chunk-000/file-000.parquet (episode rows only)",
+            "local": "~/g1-data/unitreerobotics/G1_Dex1_Fold_Clothes/f617b9081e373b3af73afbb4f8434dce6e344969/samples/episode_000001.parquet",
+            "sha256": "3079e0ed529e7e61a0c1466a33d7c01ad3547bfc225e7d9c317ba14147a28cbb"
+          },
+          {
+            "path": "videos/observation.images.cam_left_high/chunk-000/file-000.mp4 (episode range, re-encoded libx264 crf 23)",
+            "local": "~/g1-data/unitreerobotics/G1_Dex1_Fold_Clothes/f617b9081e373b3af73afbb4f8434dce6e344969/samples/episode_000001.cam_left_high.mp4",
+            "sha256": "940f418d308277c35da6d9bd90a06dc8ac7e6962fd36d10147d113a712025fe6"
+          }
+        ],
+        "video_frames_equal_rows": true,
+        "environment_observed": "real_indoor",
+        "label_draft": {
+          "label": "SUCCESS_CANDIDATE",
+          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "labeler": "claude-assisted",
+          "human_review": "PENDING"
+        }
+      },
+      {
+        "source_id": "unitreerobotics/G1_Brainco_Make_Sandwich",
+        "revision": "e396c49127f44608e0d5e747e32f87807f04c105",
+        "episode_index": 0,
+        "frames": 479,
+        "duration_s": 15.9333,
+        "files": [
+          {
+            "path": "data/chunk-000/file-000.parquet (episode rows only)",
+            "local": "~/g1-data/unitreerobotics/G1_Brainco_Make_Sandwich/e396c49127f44608e0d5e747e32f87807f04c105/samples/episode_000000.parquet",
+            "sha256": "90a9a831508ecc258ffe08a34b67e90fa0f3d09dfd5531569330c453a322ca0b"
+          },
+          {
+            "path": "videos/observation.images.cam_left_high/chunk-000/file-000.mp4 (episode range, re-encoded libx264 crf 23)",
+            "local": "~/g1-data/unitreerobotics/G1_Brainco_Make_Sandwich/e396c49127f44608e0d5e747e32f87807f04c105/samples/episode_000000.cam_left_high.mp4",
+            "sha256": "bfdad35b3c430147b48444b36b0639848c9d6bf179deb272bb6be64e3169aabb"
+          }
+        ],
+        "video_frames_equal_rows": true,
+        "environment_observed": "real_indoor",
+        "label_draft": {
+          "label": "SUCCESS_CANDIDATE",
+          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "labeler": "claude-assisted",
+          "human_review": "PENDING"
+        }
+      },
+      {
+        "source_id": "unitreerobotics/G1_Brainco_Make_Sandwich",
+        "revision": "e396c49127f44608e0d5e747e32f87807f04c105",
+        "episode_index": 1,
+        "frames": 541,
+        "duration_s": 18.0,
+        "files": [
+          {
+            "path": "data/chunk-000/file-000.parquet (episode rows only)",
+            "local": "~/g1-data/unitreerobotics/G1_Brainco_Make_Sandwich/e396c49127f44608e0d5e747e32f87807f04c105/samples/episode_000001.parquet",
+            "sha256": "ff3a6bde99b32ba99b1b3e98d50013331a7dc06eb776719a3b0302b81b363433"
+          },
+          {
+            "path": "videos/observation.images.cam_left_high/chunk-000/file-000.mp4 (episode range, re-encoded libx264 crf 23)",
+            "local": "~/g1-data/unitreerobotics/G1_Brainco_Make_Sandwich/e396c49127f44608e0d5e747e32f87807f04c105/samples/episode_000001.cam_left_high.mp4",
+            "sha256": "ba012a8a291ee86b9c7a9daccf64d8f1d28e524cd39257b35e328c20f2e47bcc"
+          }
+        ],
+        "video_frames_equal_rows": true,
+        "environment_observed": "real_indoor",
+        "label_draft": {
+          "label": "SUCCESS_CANDIDATE",
+          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "labeler": "claude-assisted",
+          "human_review": "PENDING"
+        }
+      }
+    ],
+    "limitations": [
+      "2 of 1000 episodes per dataset",
+      "labels judged from final state only; intermediate failures not checked",
+      "Make_Sandwich video shows an identifiable person; media stay out of Git"
+    ]
   },
   "listing_snapshot": {
     "source": "https://huggingface.co/api/datasets?author=unitreerobotics&full=true",
