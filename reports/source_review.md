@@ -11,9 +11,9 @@
 | 항목 | 결과 |
 | --- | --- |
 | `REAL_G1_SUCCESS` 분류 | **0건.** Issue #1의 실측 기준(6번)과 성공 기준(8번)을 모두 문서로 확인한 출처가 없습니다. |
-| 최우선 후보 | Unitree 공식 `G1_Dex1_Assemble_Stool`, `G1_Dex1_Fold_Clothes`, `G1_Brainco_Make_Sandwich`. 카드에 "미완료 작업 에피소드 제외" 선별 절차가 명시된 유일한 3종입니다. |
-| 실측 여부 | Unitree 공식 G1 데이터셋 카드 어디에도 "실제 로봇에서 기록"이라는 명시가 없습니다. 같은 원격조작 도구가 시뮬레이터에도 연결되므로 원격조작 수집만으로는 실측을 단정할 수 없습니다. |
-| 관측 채널 | 검토한 12개 데이터셋 모두 관절 속도·토크 채널이 없고, 각도 단위·타임스탬프 기준도 선언하지 않았습니다. |
+| 최우선 후보 | ① Unitree 공식 `G1_Dex1_Assemble_Stool`, `G1_Dex1_Fold_Clothes`, `G1_Brainco_Make_Sandwich`: 카드에 "미완료 작업 에피소드 제외" 선별 절차가 명시된 유일한 3종입니다. ② RoboColosseum G1 시연 5종: 측정 관절 위치와 명령 신호가 구분되어 있고 에피소드별 하위 작업 타임라인이 있습니다. 라이선스는 미기재입니다. |
+| 실측 여부 | Unitree 공식 G1 데이터셋 카드 어디에도 "실제 로봇에서 기록"이라는 명시가 없습니다. 같은 원격조작 도구가 시뮬레이터에도 연결되므로 원격조작 수집만으로는 실측을 단정할 수 없습니다. 실제 환경이 명시된 출처는 RoboColosseum-25K의 G1 정책 평가 653건뿐인데, G1은 시행별 점수가 공개되지 않았습니다. |
+| 관측 채널 | Unitree 데이터셋 12개는 관절 속도·토크 채널이 없습니다. RoboColosseum G1 평가 데이터에는 관절 속도와 팔 피드포워드 토크 명령이 있지만 측정 토크는 없습니다. 각도 단위는 어느 출처도 선언하지 않았습니다. |
 | 표본 스키마 확인 | **BLOCKED.** 승인된 외부 저장 경로가 없어 표본 파일을 확보하지 않았습니다. |
 | S01 상태 | 조사·분류 완료, 실측·성공 확정은 BLOCKED. 재개 조건은 7절에 있습니다. S02는 착수하지 않습니다. |
 
@@ -28,6 +28,12 @@
 4. Unitree GitHub 저장소(xr_teleoperate, unifolm-decoupled-wbt, unitree_lerobot, unitree_sim_isaaclab, unitree_ros)의
    README·라이선스와 G1 URDF 관절 정의를 확인했습니다.
 5. 연구기관 자료는 웹 검색과 arXiv 초록, 공개 저장소로 확인했습니다(ASAP, LocoMan).
+6. RoboColosseum Hugging Face 조직의 데이터셋 21개(이 중 G1 5개)를 확인했습니다. 목록 스냅숏 SHA-256은
+   `d551dc82dc9e3f494c90c76e2628ece9fe24f78479bce543dd852ab82b6e0d02`입니다. G1 5종과 RoboColosseum-25K의
+   카드·`meta/info.json`, 25K의 G1 평가 폴더 구조와 대표 폴더 1개의 `meta/info.json`을 리비전 고정으로 읽었습니다.
+7. unitree.com/data 카탈로그는 브라우저에서 그려지는 페이지라 정적 요청으로는 항목이 0건이었습니다.
+   연결된 Hugging Face 컬렉션 14개는 1번 목록에 포함된 Unitree 데이터셋만 담고 있습니다. 카탈로그의
+   "Third-party Data" 항목은 확인하지 못했습니다.
 
 ## 3. 분류 기준 (Issue #1 요약)
 
@@ -39,7 +45,7 @@
 
 ## 4. 후보 요약
 
-`g1_manifest.csv` 13행과 같은 순서입니다. 리비전은 Hugging Face 데이터셋 commit입니다.
+`g1_manifest.csv` 19행과 같은 순서입니다. 리비전은 Hugging Face 데이터셋 commit입니다.
 
 | # | 출처 (리비전) | 에피소드 | 카드상 로봇 | 분류 | 핵심 근거·미확인 |
 | --- | --- | --- | --- | --- | --- |
@@ -56,6 +62,12 @@
 | 11 | `G1_Dex1_StackRygBlock_Dataset_Sim` (`7227bbf`) | 204 | Unitree_G1_Dex1_Sim | UNKNOWN / **simulated** / UNVERIFIED | 동일 |
 | 12 | `G1_Dex1_PickPlaceRedBlock_Dataset_Sim` (`77684d6`) | 216 | Unitree_G1_Gripper | UNKNOWN / unknown / UNVERIFIED | 이름의 `_Sim`만 근거, 카드에 시뮬레이터 미기재 |
 | 13 | ASAP 실기 rollout (arXiv:2502.01143) | — | Unitree G1 | UNKNOWN / unknown / **EVIDENCE_ONLY** | 논문은 실기 데이터 수집을 기술. 로그는 미공개 |
+| 14 | `RoboColosseum/g1-plate-into-rack` (`27b32b7`) | 100 | unitree_g1, 29관절 | UNKNOWN / unknown / UNVERIFIED | 측정 관절 위치·EE 명령 구분, 하위 작업 타임라인. 라이선스 미기재 |
+| 15 | `RoboColosseum/g1-carry-box` (`b0e24f5`) | 100 | 동일 | 동일 | 동일. 데이터 품질 검증을 통과한 147건 중 100건 선택 |
+| 16 | `RoboColosseum/g1-fold-towel` (`4450b3f`) | 100 | 동일 | 동일 | 동일 |
+| 17 | `RoboColosseum/g1-load-clothes-washing-machine` (`7a3c76b`) | 100 | 동일 | 동일 | 동일. 109건 중 100건 |
+| 18 | `RoboColosseum/g1-hang-keys` (`aa4ec57`) | 100 | 동일 | 동일 | 동일. 118건 중 100건 |
+| 19 | `RoboColosseum-25K` `fine-tune/g1-*-evals` (`92ce78c`) | 653 (26개 폴더) | unitree_g1 | UNKNOWN / unknown / UNVERIFIED | 실제 환경 정책 평가로 명시. 정책·체크포인트 식별 가능. G1은 시행별 점수 미포함. fps 30은 공칭값이라 매니페스트에는 null |
 
 시뮬레이션 행이 `SIM_SUCCESS`가 아닌 `UNKNOWN`인 이유: 계약상 `SIM_SUCCESS`는 `outcome=SUCCESS`와 성공 근거가
 필요한데, 에피소드별 성공 정보가 없습니다. 계약에는 "시뮬, 결과 미확인" 범주가 따로 없어
@@ -86,7 +98,8 @@
   데이터셋 단위 선별이며 에피소드별 성공 라벨·판정 기준·오판율은 공개되지 않았습니다. 나머지 카드에는
   선별이나 성공·실패 문구가 없습니다. `unitree_lerobot` README는 사용자에게 실패 에피소드 삭제를 권하지만,
   공개 데이터셋에 적용했는지는 기재되지 않았습니다.
-- **정책·명령:** 원격조작(XR 기기)으로 수집되었고 `action`은 "Robot's next action"(다음 목표값)입니다.
+- **정책·명령:** 원격조작(XR 기기)으로 수집되었습니다. 카드는 `action`을 "Robot's next action"이라고만 적고,
+  목표 관절각인지 다른 명령인지는 밝히지 않았습니다(`schema_probe.json`의 `ACTION_PRESENT_SEMANTICS_UNDECLARED`).
   WBT 계열의 하체는 `unifolm-decoupled-wbt` README상 RL 정책이 다리·허리를, 외부 명령이 양팔을 제어합니다.
   다만 데이터셋별로 어떤 컨트롤러 버전을 썼는지는 기재되지 않았습니다.
 - **메타데이터 불일치:** Dex3_BlockStacking 카드는 codebase v2.0, RedBlock_Sim 카드는 v2.1로 표시하지만
@@ -108,7 +121,34 @@
 - 그 밖에 검색된 G1 sim-to-real 연구(Humanoid World, RESET, DexIC, Zero-Tracker 등)는 실기 성공률을 보고하지만,
   검색 결과로는 관절 로그 공개를 확인하지 못했습니다. 후속 조사 대상입니다.
 
-### 5.3 참조 자료 (데이터셋 아님)
+### 5.3 RoboColosseum (Hugging Face `RoboColosseum`)
+
+조직 데이터셋 21개 중 G1 데이터셋은 시연 5종이고, 이와 별도로 정책 평가 묶음 `RoboColosseum-25K`에 G1 폴더 26개가 있습니다.
+논문: [arXiv:2611.02497](https://arxiv.org/abs/2611.02497) (25K 카드 인용 정보 기준, 본문 미확인).
+
+- **G1 시연 5종** (carry box, fold towel, hang keys, load clothes washing machine, plate into rack; 각 100 에피소드)
+  - 카드: 로봇 "Charlie"에서 2026-09-29~30 기록한 주석 시연. LeRobot v3.0, 30 Hz 격자.
+  - `observation.state`(29)는 "measured joint positions"(이름 `kLeftHipPitch.q` 등, URDF와 같은 순서·손목 roll→pitch→yaw. 원본 이름 `kLeftWristyaw`는 소문자 y 오기).
+    `action`(23)은 피벗 속도·자세, **명령 말단 자세**(m, rad 추정 단위 미선언), 그리퍼 트리거로 구성되어 관절 목표값이 아닙니다.
+  - `language_persistent`에 에피소드별 주 작업·하위 작업 타임라인이 있어 S02 구간 경계 근거로 쓸 수 있습니다.
+  - 선택 기록 `meta/selection.json`, 제외 기록 `meta/excluded_segments.json`, 검증 기록 `meta/validation.json`이 있다고 카드에 적혀 있습니다(미열람).
+    "validated"는 데이터 품질 검사이며 작업 성공 판정이 아닙니다.
+  - **라이선스:** 카드와 태그에 없습니다. 25K 카드가 "RoboColosseum 시연 데이터셋과 같은 Apache 2.0"이라고 적었을 뿐이라 미확정입니다.
+  - 실제 로봇 기록이라는 명시는 카드에 없습니다.
+- **RoboColosseum-25K, `fine-tune/g1-<task>-<model>-evals`** (26개 폴더, 653 시행, Apache-2.0)
+  - 카드: "real-world policy evaluation trials … run in real rooms, recorded, and scored by people". 실측 기준 1번(실제 환경 명시)을 충족하는 유일한 출처입니다.
+  - 그러나 G1 폴더는 **"per-trial scores are not included"**입니다. 성공·실패를 판정할 수 없습니다.
+  - 대표 폴더 `g1-carry-box-galaxea-evals`의 `meta/info.json`: state 29(이름 미선언), velocity 29, action 39 = 베이스 명령 7 + `arm_q` 14 + `arm_tau` 14(피드포워드 토크 명령) + 그리퍼 4.
+    이 구성은 `unifolm-decoupled-wbt`의 `rt/whole_body_sdk` 명령 형식과 같습니다.
+  - `eval_trace` 메타: 타임스탬프가 불규칙하고 fps 30은 공칭 제어 주기입니다. 유효성 마스크가 false인 행의 0은 저장용 자리표시값입니다. 에피소드별 모델·체크포인트는 `meta/episodes/`에 있습니다(미열람).
+  - 정책이 식별되고 실제 환경이 명시되어 있어 팀원 4(실패·sim-to-real)에게도 중요한 출처입니다.
+
+### 5.4 Unitree 데이터 카탈로그 (unitree.com/data)
+
+카탈로그는 "Unitree Open-Source Data"와 "Third-party Data"로 나뉘지만 브라우저에서 그려지는 페이지라 정적 요청으로는 항목을 읽지 못했습니다.
+페이지가 연결하는 Hugging Face 컬렉션 14개는 5.1의 Unitree 데이터셋만 담고 있습니다. Third-party 항목은 브라우저로 직접 확인해야 합니다.
+
+### 5.5 참조 자료 (데이터셋 아님)
 
 | 출처 | 용도 | 라이선스 |
 | --- | --- | --- |
@@ -133,6 +173,13 @@ Unitree 공식 G1 데이터셋 461개(카드 404 1개 제외)는 Hugging Face �
 | 상업적 이용 | 허용 | Apache-2.0 |
 | 확인 필요 | — | 라이선스는 업로더 선언입니다. 영상에 사람·실내 환경이 찍혔을 가능성(초상·개인정보)은 영상을 보지 않아 확인하지 못했습니다 |
 
+RoboColosseum은 따로 판정합니다.
+
+| 출처 | 판정 | 근거·조건 |
+| --- | --- | --- |
+| RoboColosseum G1 시연 5종 | 확인 필요 | 카드·태그에 라이선스 없음. 25K 카드의 "같은 Apache 2.0" 언급만 있어 제공자 확인 전에는 내부 메타데이터 검토까지만 사용 |
+| RoboColosseum-25K G1 evals | 허용(Apache-2.0) | 태그·카드 기준. 카드에 얼굴 블러 처리 언급. 영상 속 사람·실내 환경은 미확인 |
+
 ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT). ASAP 리타게팅 모션은 AMASS 약관을 따르며 S01 범위 밖입니다.
 
 ## 7. 블로커와 재개 조건
@@ -144,6 +191,8 @@ ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT).
 | 승인된 저장 경로 없음 | 표본 스키마 확인 BLOCKED | 관리자가 외부 저장 경로를 승인하고 Issue에서 1~2개 파일 표본을 승인 |
 | 각도 단위·시간 기준 미선언 | S02 표준화 불가 | 표본 값 범위와 Unitree 문서로 단위 확인 |
 | 관절 순서 불일치(WBT 손목) | 매핑 오류 위험 | 팀원 3과 원본 순서 확인 후 `g1-joint-map` 등록 |
+| RoboColosseum G1 시행별 점수 미포함 | 실제 환경 평가 653건의 성공·실패 판정 불가 | 제공자에게 G1 점수 공개 여부 문의(HF discussion) 후 회신 기록 |
+| RoboColosseum 시연 라이선스 미기재 | 시연 5종 사용 범위 미확정 | 제공자 확인 또는 팀 승인 전까지 메타데이터 검토로 한정 |
 | 공통 계약 DRAFT | 결과가 임시 기준 | C01 승인 후 매니페스트 재검증 |
 
 ## 8. 협업 확인 요청
@@ -152,14 +201,18 @@ ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT).
 1. 데이터셋 단위 행을 `episode_id=segment_id=DATASET_LEVEL`로 임시 표기했습니다. 구간 입력 기준에 맞는 표기를 확인해 주세요.
 2. 결과 미확인 시뮬레이션을 `UNKNOWN/simulated`로 표기했습니다. 별도 범주가 필요한지 C01에서 검토해 주세요.
 3. S 단계 run 기록에 `team-run`을 사용해도 되는지 확인해 주세요(`run.schema`의 `analysis_id`에 S01 없음).
-4. G1 관절 매핑: 계열별 원본 이름(`kLeftWristRoll` 등 / `wrist_yaw` 등 / `q_0..`)과 URDF 관절의 대응, WBT 손목 순서 차이를 검토해 주세요.
+4. G1 관절 매핑: 계열별 원본 이름(`kLeftWristRoll` 등 / `wrist_yaw` 등 / `q_0..`)과 URDF 관절의 대응, WBT 손목 순서 차이를 검토해 주세요. RoboColosseum 시연은 URDF 순서이며 이름 오기(`kLeftWristyaw`)가 있습니다.
+5. RoboColosseum 시연의 `language_persistent` 하위 작업 타임라인을 S02 구간 경계 후보로 쓸 수 있는지 검토해 주세요.
 
 **팀원 4**
 1. 정상·실패 비교의 동일 조건 후보: 선별 3종(조립·옷 개기·샌드위치)은 작업 목표가 명시되어 있습니다.
    같은 작업의 실패 에피소드가 Unitree 데이터에 있는지(선별 전 원본 포함) 실패 조사에서 확인해 주세요.
-2. 관측 신호: 위치·목표값만 있고 속도·토크가 없습니다. 공통 그래프 프로필의 신호 선택에 반영해 주세요.
+2. 관측 신호: Unitree 공식 데이터는 위치·목표값만 있고 속도·토크가 없습니다.
+   RoboColosseum-25K G1 evals에는 관절 속도(29)와 피드포워드 토크 명령(`arm_tau` 14)이 있습니다(측정 토크 아님). 공통 그래프 프로필의 신호 선택에 반영해 주세요.
 3. sim-to-real 대응 쌍: `_Sim` 데이터셋의 작업(실린더·빨간 블록 집기, 블록 쌓기)에 대응하는 실기 데이터셋은
    이번 조사에서 확인하지 못했습니다.
+4. RoboColosseum-25K G1 evals 653건: 실제 환경·정책·체크포인트가 식별되지만 시행별 점수가 없습니다.
+   실패 조사 후보로 공유하며, 점수 문의 결과는 Issue #1에 기록하겠습니다.
 
 ## 9. 재현 방법
 
@@ -193,6 +246,6 @@ print(f"OK {len(rows)} rows (jsonschema {version('jsonschema')})")
 PYTHON
 ```
 
-메타데이터 재확인: `schema_probe.json`의 각 `source_id`·`revision`에 대해
+메타데이터 재확인: `schema_probe.json`의 각 `source_id`·`revision`에 대해(25K eval 폴더는 `fine-tune/<폴더>/meta/info.json`)
 `https://huggingface.co/datasets/<source_id>/resolve/<revision>/meta/info.json`(README.md도 동일)을 받아
 `metadata_files`의 SHA-256과 비교합니다. 목록 스냅숏은 시점에 따라 달라지므로 이번 run 식별용입니다.

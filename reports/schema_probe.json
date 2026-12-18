@@ -2948,12 +2948,951 @@
       "notes": [
         "Card states collection in unitree_sim_isaaclab, task Isaac-Stack-RgyBlock-G129-Dex1-Joint."
       ]
+    },
+    {
+      "source_id": "RoboColosseum/g1-plate-into-rack",
+      "revision": "27b32b7b473a40d6753cf5929f654b266fe46f07",
+      "license_declared": null,
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "e596ec312a03ebe90b526bb8a0baaf5ad8282a2d3e3562db13b139320e45eec1",
+          "bytes": 3658
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "c29845f625bdde84502594d5337f956e85663699c1be313317cf1df5aa6d46d3",
+          "bytes": 6404
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 100,
+      "total_frames": 75815,
+      "fps": 30,
+      "video_keys": [
+        "observation.images.head",
+        "observation.images.left_wrist",
+        "observation.images.right_wrist"
+      ],
+      "bookkeeping_fields": [
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index"
+      ],
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            29
+          ],
+          "names": [
+            "kLeftHipPitch.q",
+            "kLeftHipRoll.q",
+            "kLeftHipYaw.q",
+            "kLeftKnee.q",
+            "kLeftAnklePitch.q",
+            "kLeftAnkleRoll.q",
+            "kRightHipPitch.q",
+            "kRightHipRoll.q",
+            "kRightHipYaw.q",
+            "kRightKnee.q",
+            "kRightAnklePitch.q",
+            "kRightAnkleRoll.q",
+            "kWaistYaw.q",
+            "kWaistRoll.q",
+            "kWaistPitch.q",
+            "kLeftShoulderPitch.q",
+            "kLeftShoulderRoll.q",
+            "kLeftShoulderYaw.q",
+            "kLeftElbow.q",
+            "kLeftWristRoll.q",
+            "kLeftWristPitch.q",
+            "kLeftWristyaw.q",
+            "kRightShoulderPitch.q",
+            "kRightShoulderRoll.q",
+            "kRightShoulderYaw.q",
+            "kRightElbow.q",
+            "kRightWristRoll.q",
+            "kRightWristPitch.q",
+            "kRightWristYaw.q"
+          ]
+        },
+        {
+          "key": "observation.state.wbc",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "channels": {
+        "joint_position": "PRESENT_DECLARED_MEASURED",
+        "joint_velocity": "NOT_PRESENT",
+        "joint_torque": "NOT_PRESENT",
+        "joint_target": "NOT_PRESENT (action = commanded end-effector poses, pivot and gripper controls)"
+      },
+      "units_declared": null,
+      "timestamp_origin_declared": "Episode-relative, 30 Hz grid; original UTC times in meta/source_segments.json (per card)",
+      "per_episode_success_field": null,
+      "notes": [
+        "Card: annotated demonstrations from robot 'Charlie'; state = 29 measured joint positions (names '<joint>.q').",
+        "Card: language_persistent holds a main-task and subtask timeline per episode (usable for segment boundaries).",
+        "No license in the card or tags; the RoboColosseum-25K card states its license equals that of the demonstration datasets (Apache 2.0). Unconfirmed for this repository.",
+        "Card does not state that recording used a physical robot."
+      ]
+    },
+    {
+      "source_id": "RoboColosseum/g1-carry-box",
+      "revision": "b0e24f5b6c3f70bc4f66cbb069d81d5d41b7b269",
+      "license_declared": null,
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "90c1366b1ab04aa41b8924e80b9e71b6d7b3387c3fbf6ddfd4891dee6a7a6735",
+          "bytes": 3643
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "f3fcc490d86239b73c57101f5ad308380b560eb1faece6e6837f3d9b9cfaf6c7",
+          "bytes": 6404
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 100,
+      "total_frames": 82033,
+      "fps": 30,
+      "video_keys": [
+        "observation.images.head",
+        "observation.images.left_wrist",
+        "observation.images.right_wrist"
+      ],
+      "bookkeeping_fields": [
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index"
+      ],
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            29
+          ],
+          "names": [
+            "kLeftHipPitch.q",
+            "kLeftHipRoll.q",
+            "kLeftHipYaw.q",
+            "kLeftKnee.q",
+            "kLeftAnklePitch.q",
+            "kLeftAnkleRoll.q",
+            "kRightHipPitch.q",
+            "kRightHipRoll.q",
+            "kRightHipYaw.q",
+            "kRightKnee.q",
+            "kRightAnklePitch.q",
+            "kRightAnkleRoll.q",
+            "kWaistYaw.q",
+            "kWaistRoll.q",
+            "kWaistPitch.q",
+            "kLeftShoulderPitch.q",
+            "kLeftShoulderRoll.q",
+            "kLeftShoulderYaw.q",
+            "kLeftElbow.q",
+            "kLeftWristRoll.q",
+            "kLeftWristPitch.q",
+            "kLeftWristyaw.q",
+            "kRightShoulderPitch.q",
+            "kRightShoulderRoll.q",
+            "kRightShoulderYaw.q",
+            "kRightElbow.q",
+            "kRightWristRoll.q",
+            "kRightWristPitch.q",
+            "kRightWristYaw.q"
+          ]
+        },
+        {
+          "key": "observation.state.wbc",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "channels": {
+        "joint_position": "PRESENT_DECLARED_MEASURED",
+        "joint_velocity": "NOT_PRESENT",
+        "joint_torque": "NOT_PRESENT",
+        "joint_target": "NOT_PRESENT (action = commanded end-effector poses, pivot and gripper controls)"
+      },
+      "units_declared": null,
+      "timestamp_origin_declared": "Episode-relative, 30 Hz grid; original UTC times in meta/source_segments.json (per card)",
+      "per_episode_success_field": null,
+      "notes": [
+        "Card: annotated demonstrations from robot 'Charlie'; state = 29 measured joint positions (names '<joint>.q').",
+        "Card: language_persistent holds a main-task and subtask timeline per episode (usable for segment boundaries).",
+        "No license in the card or tags; the RoboColosseum-25K card states its license equals that of the demonstration datasets (Apache 2.0). Unconfirmed for this repository.",
+        "Card does not state that recording used a physical robot."
+      ]
+    },
+    {
+      "source_id": "RoboColosseum/g1-fold-towel",
+      "revision": "4450b3f4f4973a9e37545e7a6064ff3f7a8b0fdd",
+      "license_declared": null,
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "5867cc885a1ff2e3fdba784decc018824270cf4f39dcc21cba49ec42f742d6c1",
+          "bytes": 3930
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "e4614d53f1641d3c623ebc3988dd85816c0cdeb554748e07b2a9c122cfd7863a",
+          "bytes": 4867
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 100,
+      "total_frames": 191870,
+      "fps": 30,
+      "video_keys": [
+        "observation.images.head",
+        "observation.images.left_wrist",
+        "observation.images.right_wrist"
+      ],
+      "bookkeeping_fields": [
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index"
+      ],
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            29
+          ],
+          "names": [
+            "kLeftHipPitch.q",
+            "kLeftHipRoll.q",
+            "kLeftHipYaw.q",
+            "kLeftKnee.q",
+            "kLeftAnklePitch.q",
+            "kLeftAnkleRoll.q",
+            "kRightHipPitch.q",
+            "kRightHipRoll.q",
+            "kRightHipYaw.q",
+            "kRightKnee.q",
+            "kRightAnklePitch.q",
+            "kRightAnkleRoll.q",
+            "kWaistYaw.q",
+            "kWaistRoll.q",
+            "kWaistPitch.q",
+            "kLeftShoulderPitch.q",
+            "kLeftShoulderRoll.q",
+            "kLeftShoulderYaw.q",
+            "kLeftElbow.q",
+            "kLeftWristRoll.q",
+            "kLeftWristPitch.q",
+            "kLeftWristyaw.q",
+            "kRightShoulderPitch.q",
+            "kRightShoulderRoll.q",
+            "kRightShoulderYaw.q",
+            "kRightElbow.q",
+            "kRightWristRoll.q",
+            "kRightWristPitch.q",
+            "kRightWristYaw.q"
+          ]
+        },
+        {
+          "key": "observation.state.wbc",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "channels": {
+        "joint_position": "PRESENT_DECLARED_MEASURED",
+        "joint_velocity": "NOT_PRESENT",
+        "joint_torque": "NOT_PRESENT",
+        "joint_target": "NOT_PRESENT (action = commanded end-effector poses, pivot and gripper controls)"
+      },
+      "units_declared": null,
+      "timestamp_origin_declared": "Episode-relative, 30 Hz grid; original UTC times in meta/source_segments.json (per card)",
+      "per_episode_success_field": null,
+      "notes": [
+        "Card: annotated demonstrations from robot 'Charlie'; state = 29 measured joint positions (names '<joint>.q').",
+        "Card: language_persistent holds a main-task and subtask timeline per episode (usable for segment boundaries).",
+        "No license in the card or tags; the RoboColosseum-25K card states its license equals that of the demonstration datasets (Apache 2.0). Unconfirmed for this repository.",
+        "Card does not state that recording used a physical robot."
+      ]
+    },
+    {
+      "source_id": "RoboColosseum/g1-load-clothes-washing-machine",
+      "revision": "7a3c76bdca95d9cf59d65bc00b89d9a97d8c6614",
+      "license_declared": null,
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "51f268fa0a0e7510e170889a963d2ce269908311bd356397dc9dca3740fcbf8f",
+          "bytes": 3723
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "4e29ab69755b2c98037b204c08ac4717fc53a5decee06cbd0c85bb54898b9796",
+          "bytes": 6405
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 100,
+      "total_frames": 100643,
+      "fps": 30,
+      "video_keys": [
+        "observation.images.head",
+        "observation.images.left_wrist",
+        "observation.images.right_wrist"
+      ],
+      "bookkeeping_fields": [
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index"
+      ],
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            29
+          ],
+          "names": [
+            "kLeftHipPitch.q",
+            "kLeftHipRoll.q",
+            "kLeftHipYaw.q",
+            "kLeftKnee.q",
+            "kLeftAnklePitch.q",
+            "kLeftAnkleRoll.q",
+            "kRightHipPitch.q",
+            "kRightHipRoll.q",
+            "kRightHipYaw.q",
+            "kRightKnee.q",
+            "kRightAnklePitch.q",
+            "kRightAnkleRoll.q",
+            "kWaistYaw.q",
+            "kWaistRoll.q",
+            "kWaistPitch.q",
+            "kLeftShoulderPitch.q",
+            "kLeftShoulderRoll.q",
+            "kLeftShoulderYaw.q",
+            "kLeftElbow.q",
+            "kLeftWristRoll.q",
+            "kLeftWristPitch.q",
+            "kLeftWristyaw.q",
+            "kRightShoulderPitch.q",
+            "kRightShoulderRoll.q",
+            "kRightShoulderYaw.q",
+            "kRightElbow.q",
+            "kRightWristRoll.q",
+            "kRightWristPitch.q",
+            "kRightWristYaw.q"
+          ]
+        },
+        {
+          "key": "observation.state.wbc",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "channels": {
+        "joint_position": "PRESENT_DECLARED_MEASURED",
+        "joint_velocity": "NOT_PRESENT",
+        "joint_torque": "NOT_PRESENT",
+        "joint_target": "NOT_PRESENT (action = commanded end-effector poses, pivot and gripper controls)"
+      },
+      "units_declared": null,
+      "timestamp_origin_declared": "Episode-relative, 30 Hz grid; original UTC times in meta/source_segments.json (per card)",
+      "per_episode_success_field": null,
+      "notes": [
+        "Card: annotated demonstrations from robot 'Charlie'; state = 29 measured joint positions (names '<joint>.q').",
+        "Card: language_persistent holds a main-task and subtask timeline per episode (usable for segment boundaries).",
+        "No license in the card or tags; the RoboColosseum-25K card states its license equals that of the demonstration datasets (Apache 2.0). Unconfirmed for this repository.",
+        "Card does not state that recording used a physical robot."
+      ]
+    },
+    {
+      "source_id": "RoboColosseum/g1-hang-keys",
+      "revision": "aa4ec57f61ab9ebf1a118858b948dcb0cf761699",
+      "license_declared": null,
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "78a2258a534cb2d668eecf8f835970d5d754373c32a1497eadc1dc1dcfdaf4bd",
+          "bytes": 3628
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "22deeed5e199076809aee9125009c646254419a6a5b710f52bbeb9462f62d782",
+          "bytes": 6404
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 100,
+      "total_frames": 86270,
+      "fps": 30,
+      "video_keys": [
+        "observation.images.head",
+        "observation.images.left_wrist",
+        "observation.images.right_wrist"
+      ],
+      "bookkeeping_fields": [
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index"
+      ],
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            29
+          ],
+          "names": [
+            "kLeftHipPitch.q",
+            "kLeftHipRoll.q",
+            "kLeftHipYaw.q",
+            "kLeftKnee.q",
+            "kLeftAnklePitch.q",
+            "kLeftAnkleRoll.q",
+            "kRightHipPitch.q",
+            "kRightHipRoll.q",
+            "kRightHipYaw.q",
+            "kRightKnee.q",
+            "kRightAnklePitch.q",
+            "kRightAnkleRoll.q",
+            "kWaistYaw.q",
+            "kWaistRoll.q",
+            "kWaistPitch.q",
+            "kLeftShoulderPitch.q",
+            "kLeftShoulderRoll.q",
+            "kLeftShoulderYaw.q",
+            "kLeftElbow.q",
+            "kLeftWristRoll.q",
+            "kLeftWristPitch.q",
+            "kLeftWristyaw.q",
+            "kRightShoulderPitch.q",
+            "kRightShoulderRoll.q",
+            "kRightShoulderYaw.q",
+            "kRightElbow.q",
+            "kRightWristRoll.q",
+            "kRightWristPitch.q",
+            "kRightWristYaw.q"
+          ]
+        },
+        {
+          "key": "observation.state.wbc",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float32",
+          "shape": [
+            23
+          ],
+          "names": [
+            "pivot_vx",
+            "pivot_vy",
+            "pivot_vyaw",
+            "pivot_roll",
+            "pivot_pitch",
+            "pivot_yaw",
+            "pivot_height",
+            "left_ee_x",
+            "left_ee_y",
+            "left_ee_z",
+            "left_ee_roll",
+            "left_ee_pitch",
+            "left_ee_yaw",
+            "right_ee_x",
+            "right_ee_y",
+            "right_ee_z",
+            "right_ee_roll",
+            "right_ee_pitch",
+            "right_ee_yaw",
+            "left_trigger",
+            "left_squeeze",
+            "right_trigger",
+            "right_squeeze"
+          ]
+        }
+      ],
+      "channels": {
+        "joint_position": "PRESENT_DECLARED_MEASURED",
+        "joint_velocity": "NOT_PRESENT",
+        "joint_torque": "NOT_PRESENT",
+        "joint_target": "NOT_PRESENT (action = commanded end-effector poses, pivot and gripper controls)"
+      },
+      "units_declared": null,
+      "timestamp_origin_declared": "Episode-relative, 30 Hz grid; original UTC times in meta/source_segments.json (per card)",
+      "per_episode_success_field": null,
+      "notes": [
+        "Card: annotated demonstrations from robot 'Charlie'; state = 29 measured joint positions (names '<joint>.q').",
+        "Card: language_persistent holds a main-task and subtask timeline per episode (usable for segment boundaries).",
+        "No license in the card or tags; the RoboColosseum-25K card states its license equals that of the demonstration datasets (Apache 2.0). Unconfirmed for this repository.",
+        "Card does not state that recording used a physical robot."
+      ]
+    },
+    {
+      "source_id": "RoboColosseum/RoboColosseum-25K:fine-tune/g1-carry-box-galaxea-evals",
+      "revision": "92ce78c1e34068547a8a7759736671081373316b",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "e9ae26bde23a65d1aa16cb2d4c271998050036d8eaf801d48fc67896f6391bce",
+          "bytes": 16596
+        },
+        {
+          "path": "fine-tune/g1-carry-box-galaxea-evals/meta/info.json",
+          "sha256": "ec4bfc6eb5b42efe43abf39d5b4f72246946c8f1562887c36bda95fc8da3f48a",
+          "bytes": 9924
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 25,
+      "total_frames": 33931,
+      "fps": 30,
+      "video_keys": [
+        "observation.images.head",
+        "observation.images.left_wrist",
+        "observation.images.right_wrist"
+      ],
+      "bookkeeping_fields": [
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index"
+      ],
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float64",
+          "shape": [
+            29
+          ],
+          "names": null
+        },
+        {
+          "key": "observation.velocity",
+          "dtype": "float64",
+          "shape": [
+            29
+          ],
+          "names": null
+        },
+        {
+          "key": "observation.state_fresh",
+          "dtype": "bool",
+          "shape": [
+            1
+          ],
+          "names": null
+        },
+        {
+          "key": "observation.velocity_valid",
+          "dtype": "bool",
+          "shape": [
+            1
+          ],
+          "names": null
+        },
+        {
+          "key": "observation.image_reused",
+          "dtype": "bool",
+          "shape": [
+            1
+          ],
+          "names": null
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float64",
+          "shape": [
+            39
+          ],
+          "names": [
+            "base.vx",
+            "base.vy",
+            "base.ang_z",
+            "base.yaw",
+            "base.pitch",
+            "base.roll",
+            "base.height",
+            "arm_q.0",
+            "arm_q.1",
+            "arm_q.2",
+            "arm_q.3",
+            "arm_q.4",
+            "arm_q.5",
+            "arm_q.6",
+            "arm_q.7",
+            "arm_q.8",
+            "arm_q.9",
+            "arm_q.10",
+            "arm_q.11",
+            "arm_q.12",
+            "arm_q.13",
+            "arm_tau.0",
+            "arm_tau.1",
+            "arm_tau.2",
+            "arm_tau.3",
+            "arm_tau.4",
+            "arm_tau.5",
+            "arm_tau.6",
+            "arm_tau.7",
+            "arm_tau.8",
+            "arm_tau.9",
+            "arm_tau.10",
+            "arm_tau.11",
+            "arm_tau.12",
+            "arm_tau.13",
+            "grip.left_trigger",
+            "grip.left_squeeze",
+            "grip.right_trigger",
+            "grip.right_squeeze"
+          ]
+        },
+        {
+          "key": "action.valid",
+          "dtype": "bool",
+          "shape": [
+            1
+          ],
+          "names": null
+        }
+      ],
+      "channels": {
+        "joint_position": "PRESENT_DECLARED_MEASURED (measured_q on command rows)",
+        "joint_velocity": "PRESENT (observation.velocity, 29)",
+        "joint_torque": "NOT_PRESENT (arm_tau in action is a feedforward command, not a measurement)",
+        "joint_target": "PRESENT (action arm_q[14] accepted by transport; not proof of execution)"
+      },
+      "units_declared": null,
+      "timestamp_origin_declared": "Irregular event timestamps; use source.relative_time_s; fps=30 is nominal (eval_trace)",
+      "per_episode_success_field": null,
+      "notes": [
+        "Representative of 26 G1 fine-tune folders (653 trials, 5 tasks x models incl. galaxea, groot, lingbot, molmoact2, pi05).",
+        "25K card: real-world policy evaluation trials in real rooms; for G1 fine-tune folders 'per-trial scores are not included'.",
+        "eval_trace: zeros are storage placeholders where the validity mask is false; observation.state names are not declared.",
+        "Model and checkpoint per episode are in meta/episodes/ (not read in this probe)."
+      ]
     }
   ],
   "cross_source_findings": [
-    "No reviewed dataset declares joint velocity or torque channels; S03 torque/velocity metrics would need derivation or other sources.",
+    "No Unitree dataset reviewed declares joint velocity or torque channels. RoboColosseum G1 evaluation folders include joint velocity and feedforward arm torque commands, but no measured torque.",
     "No reviewed dataset declares angle units, timestamp origin, or a per-episode success field.",
     "G1_Dex1/Dex3/Brainco arm names follow WristRoll, WristPitch, WristYaw (URDF order); G1_WBT arm names follow wrist_yaw, wrist_roll, wrist_pitch. Mapping must be confirmed against the source before S02.",
-    "No reviewed dataset card states that recording used a physical robot; the teleoperation stack (xr_teleoperate) also drives the unitree_sim_isaaclab simulator."
-  ]
+    "No reviewed dataset card states that recording used a physical robot; the teleoperation stack (xr_teleoperate) also drives the unitree_sim_isaaclab simulator.",
+    "RoboColosseum G1 demonstration datasets declare measured joint positions and end-effector pose commands, and carry per-episode subtask timelines; they declare no license and no success label.",
+    "unitree.com/data is rendered client-side; a static fetch returned no catalog entries, so third-party entries listed there were not reviewed."
+  ],
+  "listing_snapshot_robocolosseum": {
+    "source": "https://huggingface.co/api/datasets?author=RoboColosseum&full=true",
+    "retrieved_at": "2026-12-18",
+    "datasets_total": 21,
+    "g1_datasets": 5,
+    "sha256": "d551dc82dc9e3f494c90c76e2628ece9fe24f78479bce543dd852ab82b6e0d02"
+  }
 }
