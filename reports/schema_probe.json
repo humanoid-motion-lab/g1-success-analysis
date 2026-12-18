@@ -9262,10 +9262,10 @@
         "auto_all_pass": "True"
       }
     ],
-    "human_review": "PASS 10/10 by team member 2 on 2026-12-18",
+    "human_review": "9/10 by team member 2 on 2026-12-18; mncai episode 36 FAILURE (missed grasp before picking up the bag)",
     "decision": {
       "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1": "REAL_G1_SUCCESS (all 105 episodes, dataset level)",
-      "mncai/G1_Dex3_Trash_LocoManipulation": "REAL_G1_SUCCESS for episodes 0-80; 81-117 UNKNOWN (failure-and-recovery, REAL_G1_FAILURE segment candidates)"
+      "mncai/G1_Dex3_Trash_LocoManipulation": "UNKNOWN for episodes 0-80 (REAL_G1_SUCCESS withdrawn 2026-12-18: sample 36 failed; full review or exclusion pending); 81-117 UNKNOWN (failure-and-recovery)"
     },
     "files": {
       "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1@2feff19:data/chunk-000/episode_000000.parquet": {
@@ -9348,7 +9348,8 @@
         "sha256": "1693f5f3129dc90695e0cd01cf79c178d7f75e256a769c887bcafe567dc9dc68",
         "bytes": 14747239
       }
-    }
+    },
+    "episode_labels_sha256": "f843d46b67468b7971c03247d21dfd51b948c7d1d7502b9f373e4452ed83b28d"
   },
   "wholebody_search2": {
     "run_id": "S01-20261218-wholebody-search2",
