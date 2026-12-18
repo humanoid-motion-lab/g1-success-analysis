@@ -20,9 +20,11 @@
     "findings": {
       "timestamp": "starts at 0 per episode, exact 1/30 s spacing, no NaN; relative timeline, raw clock not provided",
       "arm_joint_units": "values within about +-1.6, consistent with rad (not declared)",
-      "gripper_hand_units": "Dex1 gripper 0-5.4, BrainCo fingers 0-1; undeclared",
+      "gripper_hand_units": "Dex1 gripper = motor position in rad, 0 closed .. 5.4 open; command clipped to state +-0.18 rad per step (xr_teleoperate@7e5026e robot_hand_unitree.py; 99.6-100% of sample frames within 0.18; direction checked on video). BrainCo fingers = normalized 0 fully open .. 1 fully closed (robot_hand_brainco.py; raw ranges thumb 0-1.52, thumb-aux 0-1.05, others 0-1.47 rad). Recording-time code version not declared.",
       "action_vs_state": "mean |action[t]-state[t+k]| smallest at k=2-3 frames; action read as joint target, state as following position (measurement not declared)",
-      "transfer_note": "data file has a single row group, so the whole file (50-67 MB) was transferred in memory; only episodes 0-1 were written to disk"
+      "transfer_note": "data file has a single row group, so the whole file (50-67 MB) was transferred in memory; only episodes 0-1 were written to disk",
+      "dense_review": "Whole episodes at 1 s spacing (2 s for Assemble_Stool): no visible drop; longest idle <= 1.1 s; Make_Sandwich ep 1 has a person reaching onto the table at 0-1 s before robot motion.",
+      "unrecorded_motion": "Fold_Clothes head camera view shifts strongly at 0:07-0:09 while state has arms and grippers only; waist/head motion not recorded."
     },
     "samples": [
       {
@@ -47,9 +49,11 @@
         "environment_observed": "real_indoor",
         "label_draft": {
           "label": "SUCCESS_CANDIDATE",
-          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "basis": "final state (8 frames + last) and dense review (1 s; 2 s for Assemble_Stool)",
           "labeler": "claude-assisted",
-          "human_review": "PENDING"
+          "human_review": "PENDING",
+          "intervention_flag": "none",
+          "max_idle_s": 0.3
         }
       },
       {
@@ -74,9 +78,11 @@
         "environment_observed": "real_indoor",
         "label_draft": {
           "label": "SUCCESS_CANDIDATE",
-          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "basis": "final state (8 frames + last) and dense review (1 s; 2 s for Assemble_Stool)",
           "labeler": "claude-assisted",
-          "human_review": "PENDING"
+          "human_review": "PENDING",
+          "intervention_flag": "none",
+          "max_idle_s": 1.1
         }
       },
       {
@@ -101,9 +107,11 @@
         "environment_observed": "real_indoor",
         "label_draft": {
           "label": "SUCCESS_CANDIDATE",
-          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "basis": "final state (8 frames + last) and dense review (1 s; 2 s for Assemble_Stool)",
           "labeler": "claude-assisted",
-          "human_review": "PENDING"
+          "human_review": "PENDING",
+          "intervention_flag": "none",
+          "max_idle_s": 0.3
         }
       },
       {
@@ -128,9 +136,11 @@
         "environment_observed": "real_indoor",
         "label_draft": {
           "label": "SUCCESS_CANDIDATE",
-          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "basis": "final state (8 frames + last) and dense review (1 s; 2 s for Assemble_Stool)",
           "labeler": "claude-assisted",
-          "human_review": "PENDING"
+          "human_review": "PENDING",
+          "intervention_flag": "none",
+          "max_idle_s": 0.2
         }
       },
       {
@@ -155,9 +165,11 @@
         "environment_observed": "real_indoor",
         "label_draft": {
           "label": "SUCCESS_CANDIDATE",
-          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "basis": "final state (8 frames + last) and dense review (1 s; 2 s for Assemble_Stool)",
           "labeler": "claude-assisted",
-          "human_review": "PENDING"
+          "human_review": "PENDING",
+          "intervention_flag": "none",
+          "max_idle_s": 0.1
         }
       },
       {
@@ -182,16 +194,18 @@
         "environment_observed": "real_indoor",
         "label_draft": {
           "label": "SUCCESS_CANDIDATE",
-          "basis": "visual_final_state, 8 evenly spaced frames + last frame",
+          "basis": "final state (8 frames + last) and dense review (1 s; 2 s for Assemble_Stool)",
           "labeler": "claude-assisted",
-          "human_review": "PENDING"
+          "human_review": "PENDING",
+          "intervention_flag": "human_reach_before_start",
+          "max_idle_s": 0.2
         }
       }
     ],
     "limitations": [
       "2 of 1000 episodes per dataset",
-      "labels judged from final state only; intermediate failures not checked",
-      "Make_Sandwich video shows an identifiable person; media stay out of Git"
+      "Make_Sandwich video shows an identifiable person; media stay out of Git",
+      "dense review at 1-2 s spacing; shorter events may be missed"
     ]
   },
   "listing_snapshot": {
