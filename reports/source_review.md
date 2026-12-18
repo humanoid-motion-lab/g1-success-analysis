@@ -1,0 +1,198 @@
+# S01 조사 보고서 — G1 실측 정상 후보 및 성공 근거
+
+- Issue: [#1](https://github.com/humanoid-motion-lab/g1-success-analysis/issues/1) · 담당 팀원 2 · 검토자 팀원 3, 팀원 4
+- 조사일: 2026-12-18 · 브랜치 `analysis/issue-1-source-review`
+- 계약: `motion-contracts` v0.1.0 DRAFT, commit `fd49afbbb3975577de5612ca28d481f4104acdb5` (임시 고정, 승인 전)
+- 데이터 상태: 공개 문서와 메타데이터만 조사했습니다. 데이터 파일과 영상은 읽거나 내려받지 않았습니다.
+  합성 입력은 사용하지 않았습니다.
+
+## 1. 결론
+
+| 항목 | 결과 |
+| --- | --- |
+| `REAL_G1_SUCCESS` 분류 | **0건.** Issue #1의 실측 기준(6번)과 성공 기준(8번)을 모두 문서로 확인한 출처가 없습니다. |
+| 최우선 후보 | Unitree 공식 `G1_Dex1_Assemble_Stool`, `G1_Dex1_Fold_Clothes`, `G1_Brainco_Make_Sandwich`. 카드에 "미완료 작업 에피소드 제외" 선별 절차가 명시된 유일한 3종입니다. |
+| 실측 여부 | Unitree 공식 G1 데이터셋 카드 어디에도 "실제 로봇에서 기록"이라는 명시가 없습니다. 같은 원격조작 도구가 시뮬레이터에도 연결되므로 원격조작 수집만으로는 실측을 단정할 수 없습니다. |
+| 관측 채널 | 검토한 12개 데이터셋 모두 관절 속도·토크 채널이 없고, 각도 단위·타임스탬프 기준도 선언하지 않았습니다. |
+| 표본 스키마 확인 | **BLOCKED.** 승인된 외부 저장 경로가 없어 표본 파일을 확보하지 않았습니다. |
+| S01 상태 | 조사·분류 완료, 실측·성공 확정은 BLOCKED. 재개 조건은 7절에 있습니다. S02는 착수하지 않습니다. |
+
+## 2. 조사 방법
+
+1. Hugging Face API로 `unitreerobotics` 데이터셋 목록 전체(478개, 이 중 G1 462개)를 받았습니다.
+   응답 스냅숏 SHA-256은 `4278f7ac66fbbdc8e9585a3997e818a2210db3ce323fedce35c6e81f66e9cebd`입니다.
+2. G1 데이터셋 카드(README.md)를 각 리비전에 고정해 461개를 읽었습니다. 1개는 HTTP 404였습니다.
+   카드에서 선별(Curation), 시뮬레이션, 작업 목표, 실측, 성공·실패 문구를 검색했습니다.
+3. 계열별 대표, 선별 절차 명시, 시뮬레이션 데이터셋 12개는 카드와 `meta/info.json`을 리비전 고정으로 다시 읽고
+   SHA-256을 기록했습니다(`schema_probe.json`).
+4. Unitree GitHub 저장소(xr_teleoperate, unifolm-decoupled-wbt, unitree_lerobot, unitree_sim_isaaclab, unitree_ros)의
+   README·라이선스와 G1 URDF 관절 정의를 확인했습니다.
+5. 연구기관 자료는 웹 검색과 arXiv 초록, 공개 저장소로 확인했습니다(ASAP, LocoMan).
+
+## 3. 분류 기준 (Issue #1 요약)
+
+- `provenance=robot_measured`: 실제 물리 로봇 기록 명시, G1 구성 식별, 측정/명령 신호 구분, 시간축·단위,
+  정책·컨트롤러 식별을 **모두** 문서로 확인했을 때만 씁니다. 하나라도 빠지면 `unknown`입니다.
+- `REAL_G1_SUCCESS`: 위 실측 기준 + 정책·명령·작업 완료 기준 + 관측 근거가 있을 때만 씁니다.
+- `access_status`: 로그를 입수하고 해시까지 확인하면 `VERIFIED_LOG`, 논문·영상뿐이면 `EVIDENCE_ONLY`,
+  공개되어 있지만 아직 입수·검증하지 않았으면 `UNVERIFIED`입니다.
+
+## 4. 후보 요약
+
+`g1_manifest.csv` 13행과 같은 순서입니다. 리비전은 Hugging Face 데이터셋 commit입니다.
+
+| # | 출처 (리비전) | 에피소드 | 카드상 로봇 | 분류 | 핵심 근거·미확인 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `G1_Dex1_Assemble_Stool` (`9e760de`) | 1000 | Unitree_G1_Dex1, 7-DoF 양팔 | UNKNOWN / unknown / UNVERIFIED | 선별 절차 명시. 실측 명시·에피소드별 성공 라벨 없음 |
+| 2 | `G1_Dex1_Fold_Clothes` (`f617b90`) | 1000 | Unitree_G1_Dex1 | 동일 | 선별 절차 명시 |
+| 3 | `G1_Brainco_Make_Sandwich` (`e396c49`) | 1000 | Unitree_G1_Brainco | 동일 | 선별 절차 명시 |
+| 4 | `G1_Dex3_BlockStacking_Dataset` (`57faa2c`) | 301 | Unitree_G1, 3지 손 | UNKNOWN / unknown / UNVERIFIED | 작업 목표만 명시, 선별·성공 정보 없음 |
+| 5 | `G1_Brainco_GraspOreo_Dataset` (`ad16b54`) | 201 | Unitree_G1_Brainco | 동일 | 작업 설명 없음 |
+| 6 | `G1_WBT_Inspire_Put_Sink_Towel` (`dc6c87a`) | 100 | unitree_g1_inspire, 전신 | 동일 | 전신 29관절, 손목 순서가 URDF와 다름 |
+| 7 | `G1_WBT_Brainco_Collect_Plates_Into_Dishwasher` (`fa3ebd4`) | 300 | unitree_g1_brainco | 동일 | 동일 |
+| 8 | `G1_WBT_Dex1_Put_Clothes_into_Washing_Machine` (`9f160f0`) | 154 | unitree_g1_dex1 | 동일 | 동일 |
+| 9 | `G1_WBT_SMPL_Inspire_Wipe_Toilet_With_Towel` (`8280fcc`) | 70 | unitree_g1_inspire | 동일 | 관절 이름 `q_0..` 순서 미선언, 인간 SMPL 기준 동작 포함 |
+| 10 | `G1_Dex1_PickPlaceCylinder_Dataset_Sim` (`6228802`) | 204 | Unitree_G1_Gripper | UNKNOWN / **simulated** / UNVERIFIED | 카드에 unitree_sim_isaaclab 수집 명시 |
+| 11 | `G1_Dex1_StackRygBlock_Dataset_Sim` (`7227bbf`) | 204 | Unitree_G1_Dex1_Sim | UNKNOWN / **simulated** / UNVERIFIED | 동일 |
+| 12 | `G1_Dex1_PickPlaceRedBlock_Dataset_Sim` (`77684d6`) | 216 | Unitree_G1_Gripper | UNKNOWN / unknown / UNVERIFIED | 이름의 `_Sim`만 근거, 카드에 시뮬레이터 미기재 |
+| 13 | ASAP 실기 rollout (arXiv:2502.01143) | — | Unitree G1 | UNKNOWN / unknown / **EVIDENCE_ONLY** | 논문은 실기 데이터 수집을 기술. 로그는 미공개 |
+
+시뮬레이션 행이 `SIM_SUCCESS`가 아닌 `UNKNOWN`인 이유: 계약상 `SIM_SUCCESS`는 `outcome=SUCCESS`와 성공 근거가
+필요한데, 에피소드별 성공 정보가 없습니다. 계약에는 "시뮬, 결과 미확인" 범주가 따로 없어
+`data_category=UNKNOWN, provenance=simulated`로 표기했습니다(8절 팀원 3 확인 요청).
+
+## 5. 출처별 상세
+
+### 5.1 Unitree 공식 Hugging Face G1 데이터셋 (462개)
+
+| 계열 | 개수 | 갱신 기간 | 형태 |
+| --- | --- | --- | --- |
+| `G1_Dex1_*` | 149 (이 중 `_Sim` 3) | 2025-08 ~ 2026-11 | 양팔 7-DoF + 그리퍼, 상체만 |
+| `G1_Dex3_*` | 13 | 2025-09 | 양팔 + 3지 손 |
+| `G1_Brainco_*` | 9 | 2025-09 ~ 2026-11 | 양팔 + BrainCo 손 |
+| `G1_WBT_Inspire_*` / `G1_WBT_Brainco_*` / `G1_WBT_Dex1_*` | 29 / 29 / 1 | 2026-03 ~ 2026-10 | 전신 원격조작(다리·허리·팔·손, 베이스 자세) |
+| `G1_WBT_SMPL_*` | 232 | 2026-11 ~ 2026-12 | 전신, 인간 SMPL 모션을 기준 입력으로 사용 |
+
+- **실측 근거:** 카드 461개에서 "real robot", "physical robot", "real-world", "real G1"을 검색한 결과 0건입니다.
+  - 정황 근거는 있습니다. 실물 구매 링크(Dex3 카드), 실제 카메라 구성, `unitree_lerobot`의
+    "the dataset we have already recorded", 원격조작 도구가 실제 G1을 지원한다는 점입니다.
+  - 그러나 `unitree_sim_isaaclab` README에 따르면 시뮬레이터는 실제 로봇과 같은 DDS 토픽을 쓰고
+    `xr_teleoperate`로 원격조작 데이터를 수집할 수 있습니다. 따라서 실측 기준 1번을 충족하지 못합니다.
+- **성공 근거:** `Curation` 절이 있는 카드는 3개뿐입니다(후보 1~3). 내용은 다음과 같습니다.
+  > Every episode was checked by rules (data integrity, length, motion, repeated recordings) and by a
+  > vision-language model asked concrete questions about the final frames; episodes with visible signs of an
+  > unfinished task were excluded. … a random sample of the selection was reviewed by eye.
+
+  데이터셋 단위 선별이며 에피소드별 성공 라벨·판정 기준·오판율은 공개되지 않았습니다. 나머지 카드에는
+  선별이나 성공·실패 문구가 없습니다. `unitree_lerobot` README는 사용자에게 실패 에피소드 삭제를 권하지만,
+  공개 데이터셋에 적용했는지는 기재되지 않았습니다.
+- **정책·명령:** 원격조작(XR 기기)으로 수집되었고 `action`은 "Robot's next action"(다음 목표값)입니다.
+  WBT 계열의 하체는 `unifolm-decoupled-wbt` README상 RL 정책이 다리·허리를, 외부 명령이 양팔을 제어합니다.
+  다만 데이터셋별로 어떤 컨트롤러 버전을 썼는지는 기재되지 않았습니다.
+- **메타데이터 불일치:** Dex3_BlockStacking 카드는 codebase v2.0, RedBlock_Sim 카드는 v2.1로 표시하지만
+  두 데이터셋의 `meta/info.json`은 모두 v3.0입니다. `G1_WBT_SMPL_Brainco_Pick_Up_The_Parcel_On_The_Ground_And_Place_It_On_The_Conveyor_Belt`는
+  카드가 404이고 라이선스 태그가 없습니다.
+
+### 5.2 연구기관 자료
+
+- **ASAP** (CMU LeCAR Lab·NVIDIA, RSS 2025, [arXiv:2502.01143](https://arxiv.org/abs/2502.01143),
+  [LeCAR-Lab/ASAP](https://github.com/LeCAR-Lab/ASAP) `df5320c`, 코드 MIT)
+  - 초록에 실제 Unitree G1 배치와 실기 데이터 수집(delta action model 학습용)이 명시되어 있습니다.
+  - 저장소 README는 실기 데이터 수집 데모 코드(`sim2real/rl_policy/listener_deltaa.py`)만 제공합니다.
+    실기 rollout 로그는 공개되지 않았습니다. → `EVIDENCE_ONLY`
+  - 공개된 "ASAP motion datasets"는 AMASS·영상 기반 리타게팅 G1 모션입니다. → `HUMAN_MOTION_RETARGETED`.
+    AMASS 약관이 적용되므로 실측 후보에서 제외하고 매니페스트에 넣지 않았습니다.
+- **LocoMan** ([arXiv:2612.01678](https://arxiv.org/abs/2612.01678), 2026-12-01): 전신 원격조작 시연 14,510개,
+  3D Gaussian Splatting 장면 렌더링과 sim-to-real 평가를 다룹니다. 초록만으로는 로봇 기종과 실측/시뮬
+  구분, 데이터 공개 여부를 확인할 수 없어 매니페스트에 넣지 않았습니다. **추가 조사 필요.**
+- 그 밖에 검색된 G1 sim-to-real 연구(Humanoid World, RESET, DexIC, Zero-Tracker 등)는 실기 성공률을 보고하지만,
+  검색 결과로는 관절 로그 공개를 확인하지 못했습니다. 후속 조사 대상입니다.
+
+### 5.3 참조 자료 (데이터셋 아님)
+
+| 출처 | 용도 | 라이선스 |
+| --- | --- | --- |
+| [unitree_ros](https://github.com/unitreerobotics/unitree_ros) `42af079` `robots/g1_description/` | G1 URDF/MJCF 35종(23/29 DoF, rev_1_0, 손 구성별). `g1_29dof_rev_1_0.urdf` SHA-256 `c0ae739c…ee5c8`, 가동 관절 29개 | BSD-3-Clause |
+| [xr_teleoperate](https://github.com/unitreerobotics/xr_teleoperate) `7e5026e` | 원격조작 수집 도구. G1 23/29 DoF, Dex1·Dex3·Inspire 지원 | Apache-2.0 (LICENSE 파일, GitHub 표시는 NOASSERTION) |
+| [unifolm-decoupled-wbt](https://github.com/unitreerobotics/unifolm-decoupled-wbt) `f52d284` | WBT 컨트롤러 설명. 명령 단위 rad, N·m, m/s | Apache-2.0 |
+| [unitree_sim_isaaclab](https://github.com/unitreerobotics/unitree_sim_isaaclab) `b093145` | 시뮬레이션 수집 환경 | GitHub 표시 NOASSERTION, 미확인 |
+| [unitree_lerobot](https://github.com/unitreerobotics/unitree_lerobot) `41c2805` | 데이터 로딩·변환 | GitHub 표시 NOASSERTION, 미확인 |
+| Unitree 공식 LAFAN1 리타게팅 데이터셋 | `unitreerobotics/LAFAN1_Retargeting_Dataset` HTTP 401로 접근 불가 | 확인 불가. 비공식 미러는 사용하지 않음 |
+
+## 6. 라이선스 판정
+
+Unitree 공식 G1 데이터셋 461개(카드 404 1개 제외)는 Hugging Face 태그와 카드 머리말이 `apache-2.0`입니다.
+
+| 항목 | 판정 | 근거·조건 |
+| --- | --- | --- |
+| 연구 목적 사용 | 허용 | Apache-2.0 |
+| 내부 가공(파생물) | 허용 | 변경 사실 고지 |
+| 팀 내 공유 | 허용 | 라이선스·고지 동봉 |
+| 원본 재배포 | 허용 | 라이선스 사본·고지 유지. 단 팀 정책상 원본은 승인된 외부 저장소에만 둡니다 |
+| 파생물 재배포 | 허용 | 변경 고지 |
+| 상업적 이용 | 허용 | Apache-2.0 |
+| 확인 필요 | — | 라이선스는 업로더 선언입니다. 영상에 사람·실내 환경이 찍혔을 가능성(초상·개인정보)은 영상을 보지 않아 확인하지 못했습니다 |
+
+ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT). ASAP 리타게팅 모션은 AMASS 약관을 따르며 S01 범위 밖입니다.
+
+## 7. 블로커와 재개 조건
+
+| 블로커 | 영향 | 재개 조건 |
+| --- | --- | --- |
+| 실측 명시 근거 없음 | `robot_measured` 확정 불가 | Unitree에 수집 환경(실기/시뮬)을 서면 문의하여 회신을 받거나, 승인된 표본 영상으로 실제 환경임을 확인하고 근거를 기록 |
+| 에피소드별 성공 라벨 없음 | `REAL_G1_SUCCESS` 확정 불가 | 선별 3종의 판정 기준·오판율을 제공자에게 확인하거나, 팀이 승인한 성공 판정 절차로 에피소드를 검수 |
+| 승인된 저장 경로 없음 | 표본 스키마 확인 BLOCKED | 관리자가 외부 저장 경로를 승인하고 Issue에서 1~2개 파일 표본을 승인 |
+| 각도 단위·시간 기준 미선언 | S02 표준화 불가 | 표본 값 범위와 Unitree 문서로 단위 확인 |
+| 관절 순서 불일치(WBT 손목) | 매핑 오류 위험 | 팀원 3과 원본 순서 확인 후 `g1-joint-map` 등록 |
+| 공통 계약 DRAFT | 결과가 임시 기준 | C01 승인 후 매니페스트 재검증 |
+
+## 8. 협업 확인 요청
+
+**팀원 3**
+1. 데이터셋 단위 행을 `episode_id=segment_id=DATASET_LEVEL`로 임시 표기했습니다. 구간 입력 기준에 맞는 표기를 확인해 주세요.
+2. 결과 미확인 시뮬레이션을 `UNKNOWN/simulated`로 표기했습니다. 별도 범주가 필요한지 C01에서 검토해 주세요.
+3. S 단계 run 기록에 `team-run`을 사용해도 되는지 확인해 주세요(`run.schema`의 `analysis_id`에 S01 없음).
+4. G1 관절 매핑: 계열별 원본 이름(`kLeftWristRoll` 등 / `wrist_yaw` 등 / `q_0..`)과 URDF 관절의 대응, WBT 손목 순서 차이를 검토해 주세요.
+
+**팀원 4**
+1. 정상·실패 비교의 동일 조건 후보: 선별 3종(조립·옷 개기·샌드위치)은 작업 목표가 명시되어 있습니다.
+   같은 작업의 실패 에피소드가 Unitree 데이터에 있는지(선별 전 원본 포함) 실패 조사에서 확인해 주세요.
+2. 관측 신호: 위치·목표값만 있고 속도·토크가 없습니다. 공통 그래프 프로필의 신호 선택에 반영해 주세요.
+3. sim-to-real 대응 쌍: `_Sim` 데이터셋의 작업(실린더·빨간 블록 집기, 블록 쌓기)에 대응하는 실기 데이터셋은
+   이번 조사에서 확인하지 못했습니다.
+
+## 9. 재현 방법
+
+매니페스트 계약 검증(저장소 루트, `../motion-contracts`가 `fd49afb`일 때):
+
+```bash
+uv run --isolated --no-project --python 3.12 --with 'jsonschema>=4.26,<5' \
+  python -I - reports/g1_manifest.csv ../motion-contracts <<'PYTHON'
+import csv, json, subprocess, sys
+from importlib.metadata import version
+from pathlib import Path
+manifest, contracts = Path(sys.argv[1]), Path(sys.argv[2])
+head = subprocess.check_output(["git", "-C", contracts, "rev-parse", "HEAD"], text=True)
+assert head.startswith("fd49afb"), head
+sys.path.insert(0, str(contracts / "src"))
+from motion_contracts.validation import validate
+def parse(key, value):
+    if value == "":
+        return None
+    if key in {"start_s", "end_s", "fps"}:
+        return float(value)
+    if key in {"units", "transformations"}:
+        return json.loads(value)
+    return value
+rows = list(csv.DictReader(manifest.open(encoding="utf-8")))
+for row in rows:
+    validate("manifest", {key: parse(key, value) for key, value in row.items()})
+keys = [(r["dataset_id"], r["episode_id"], r["segment_id"]) for r in rows]
+assert len(keys) == len(set(keys)), "duplicate manifest key"
+print(f"OK {len(rows)} rows (jsonschema {version('jsonschema')})")
+PYTHON
+```
+
+메타데이터 재확인: `schema_probe.json`의 각 `source_id`·`revision`에 대해
+`https://huggingface.co/datasets/<source_id>/resolve/<revision>/meta/info.json`(README.md도 동일)을 받아
+`metadata_files`의 SHA-256과 비교합니다. 목록 스냅숏은 시점에 따라 달라지므로 이번 run 식별용입니다.
