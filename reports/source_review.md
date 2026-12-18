@@ -190,6 +190,25 @@
 - **추가 관찰:** 옷 개기 0:07~0:09에 머리 카메라 시야가 크게 움직입니다. 하지만 데이터에는 팔 14관절과 그리퍼만 있어 허리·머리 움직임이 기록되지 않았습니다(S02 확인 필요).
 - **개인정보:** `G1_Brainco_Make_Sandwich` 영상에 얼굴을 알아볼 수 있는 사람이 찍혀 있습니다. 프레임과 영상은 저장소·PR·Issue에 올리지 않습니다.
 
+### 5.7 관절 매핑 초안 (선별 3종)
+
+`reports/joint_map/`에 계약 `g1-joint-map` 형식의 초안을 두었습니다(상태 `DRAFT`, 팀원 3 검토 대기, run `S01-20261218-joint-map-draft`).
+
+| 파일 | 대상 | URDF (unitree_ros `42af079`) |
+| --- | --- | --- |
+| `g1_joint_map.dex1.draft.json` | `G1_Dex1_Assemble_Stool`, `G1_Dex1_Fold_Clothes` 팔 14관절 | `g1_29dof_mode_15_with_dex1_1.urdf` |
+| `g1_joint_map.brainco.draft.json` | `G1_Brainco_Make_Sandwich` 팔 14관절 | `g1_29dof_rev_1_0.urdf` (BrainCo 손 URDF 없음, 팔 관절 정의는 두 URDF가 같음) |
+| `unmapped_channels.draft.json` | Dex1 그리퍼, BrainCo 손, 기록되지 않은 관절 | — |
+
+- **팔 14관절:** `kLeftShoulderPitch` → `left_shoulder_pitch_joint`처럼 이름이 1:1로 대응하고 순서도 URDF와 같습니다. 부호 +1, 배율 1, 오프셋 0입니다.
+  - 근거: `xr_teleoperate` `7e5026e`의 `robot_arm.py`는 URDF로 푼 IK 각도를 변환 없이 모터 15~28번에 보내며, 모터 번호가 URDF 29관절 순서와 같습니다.
+  - 표본 6개의 팔 값은 14관절 모두 URDF 관절 범위 안에 있습니다(100%). 어깨 roll은 왼쪽이 양수, 오른쪽이 음수로 URDF 범위의 좌우 비대칭과 맞습니다.
+- **매핑하지 않은 채널:** 계약은 rad 단위와 URDF 회전 관절을 요구합니다.
+  - Dex1 그리퍼는 모터 rad이고 URDF는 직선 관절 2개(m)입니다. 변환식은 코드 주석끼리 달라 미확정입니다.
+  - BrainCo 손은 URDF가 없습니다. 각도 배율 후보(1.52 / 1.05 / 1.47 rad)가 있지만, 데이터 이름 순서(Thumb, ThumbAux)와 코드 순서(0번 thumb-aux)가 같은지 확인이 필요합니다.
+  - 다리·허리·머리는 데이터에 없습니다.
+- **한계:** 부호는 코드 경로와 값 범위로 확인했고, 실제 동작 보정 시험은 하지 않았습니다.
+
 ## 6. 라이선스 판정
 
 Unitree 공식 G1 데이터셋 461개(카드 404 1개 제외)는 Hugging Face 태그와 카드 머리말이 `apache-2.0`입니다.
@@ -221,7 +240,7 @@ ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT).
 | 에피소드별 성공 라벨 없음 | `REAL_G1_SUCCESS` 확정 불가 | 표본 6개에 성공 후보 라벨 초안을 붙였습니다. 팀원 검수와 성공 판정 절차 승인이 필요합니다. 표본 확대는 별도 승인 필요 |
 | 공유 저장 경로 없음 | 표본이 개인 로컬 경로에만 있어 팀원 간 공유 불가 | 팀 외부 저장소(결정 요청 A안)가 정해지면 이전 |
 | 시간 원점 미선언, 그리퍼·손 단위는 코드 근거만 있음 | S02 표준화 일부 불확실 | 팔은 rad, Dex1 그리퍼는 rad(0 닫힘~5.4 열림), BrainCo는 0~1로 코드와 표본에서 확인(5.6절). 녹화 당시 코드 버전과 원시 시계는 Unitree 문서 또는 제공자 확인 |
-| 관절 순서 불일치(WBT 손목) | 매핑 오류 위험 | 팀원 3과 원본 순서 확인 후 `g1-joint-map` 등록 |
+| 관절 매핑 미승인, WBT 손목 순서 불일치 | 매핑 오류 위험 | 선별 3종 팔 매핑 초안(5.7절)을 팀원 3이 검토. WBT 계열은 원본 순서 확인 후 별도 매핑 |
 | RoboColosseum G1 시행별 점수 미포함 | 실제 환경 평가 653건의 성공·실패 판정 불가 | 제공자에게 G1 점수 공개 여부 문의(HF discussion) 후 회신 기록 |
 | RoboColosseum 시연 라이선스 미기재 | 시연 5종 사용 범위 미확정 | 제공자 확인 또는 팀 승인 전까지 메타데이터 검토로 한정 |
 | 공통 계약 DRAFT | 결과가 임시 기준 | C01 승인 후 매니페스트 재검증 |
@@ -232,7 +251,7 @@ ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT).
 1. 데이터셋 단위 행을 `episode_id=segment_id=DATASET_LEVEL`로 임시 표기했습니다. 구간 입력 기준에 맞는 표기를 확인해 주세요.
 2. 결과 미확인 시뮬레이션을 `UNKNOWN/simulated`로 표기했습니다. 별도 범주가 필요한지 C01에서 검토해 주세요.
 3. S 단계 run 기록에 `team-run`을 사용해도 되는지 확인해 주세요(`run.schema`의 `analysis_id`에 S01 없음).
-4. G1 관절 매핑: 계열별 원본 이름(`kLeftWristRoll` 등 / `wrist_yaw` 등 / `q_0..`)과 URDF 관절의 대응, WBT 손목 순서 차이를 검토해 주세요. RoboColosseum 시연은 URDF 순서이며 이름 오기(`kLeftWristyaw`)가 있습니다.
+4. G1 관절 매핑: 계열별 원본 이름(`kLeftWristRoll` 등 / `wrist_yaw` 등 / `q_0..`)과 URDF 관절의 대응, WBT 손목 순서 차이를 검토해 주세요. RoboColosseum 시연은 URDF 순서이며 이름 오기(`kLeftWristyaw`)가 있습니다. 선별 3종 초안은 `reports/joint_map/`에 있습니다(5.7절).
 5. RoboColosseum 시연의 `language_persistent` 하위 작업 타임라인을 S02 구간 경계 후보로 쓸 수 있는지 검토해 주세요.
 
 **팀원 4**
