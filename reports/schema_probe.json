@@ -7661,6 +7661,456 @@
       "notes": [
         "Simulation (Isaac Lab SDG). Single zip file, no LeRobot meta at repo root; card: only successful episodes exported, 200 Hz physics."
       ]
+    },
+    {
+      "source_id": "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1",
+      "revision": "2feff19571390ef34e996d40362cdedca156fded",
+      "license_declared": "apache-2.0",
+      "probe_level": "SAMPLE_CHECKED",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "7416ac3954db4c9ceaeef8aef7dcc45b14ad130e827f075068e96c0e4344cfc5",
+          "bytes": 13342
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "042410dc87b85238a41037d6a7b81b71ff7be8c0a473955411c27ddadf5eb9ca",
+          "bytes": 12615
+        }
+      ],
+      "lerobot_codebase_version": "v2.1",
+      "robot_type_declared": null,
+      "total_episodes": 105,
+      "total_frames": 70680,
+      "fps": 50,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float64",
+          "shape": [
+            43
+          ],
+          "names": [
+            "left_hip_pitch_joint",
+            "left_hip_roll_joint",
+            "left_hip_yaw_joint",
+            "left_knee_joint",
+            "left_ankle_pitch_joint",
+            "left_ankle_roll_joint",
+            "right_hip_pitch_joint",
+            "right_hip_roll_joint",
+            "right_hip_yaw_joint",
+            "right_knee_joint",
+            "right_ankle_pitch_joint",
+            "right_ankle_roll_joint",
+            "waist_yaw_joint",
+            "waist_roll_joint",
+            "waist_pitch_joint",
+            "left_shoulder_pitch_joint",
+            "left_shoulder_roll_joint",
+            "left_shoulder_yaw_joint",
+            "left_elbow_joint",
+            "left_wrist_roll_joint",
+            "left_wrist_pitch_joint",
+            "left_wrist_yaw_joint",
+            "left_hand_index_0_joint",
+            "left_hand_index_1_joint",
+            "left_hand_middle_0_joint",
+            "left_hand_middle_1_joint",
+            "left_hand_thumb_0_joint",
+            "left_hand_thumb_1_joint",
+            "left_hand_thumb_2_joint",
+            "right_shoulder_pitch_joint",
+            "right_shoulder_roll_joint",
+            "right_shoulder_yaw_joint",
+            "right_elbow_joint",
+            "right_wrist_roll_joint",
+            "right_wrist_pitch_joint",
+            "right_wrist_yaw_joint",
+            "right_hand_index_0_joint",
+            "right_hand_index_1_joint",
+            "right_hand_middle_0_joint",
+            "right_hand_middle_1_joint",
+            "right_hand_thumb_0_joint",
+            "right_hand_thumb_1_joint",
+            "right_hand_thumb_2_joint"
+          ]
+        }
+      ],
+      "candidate_tier": "A",
+      "notes": [
+        "Card (README.md sha256 7416ac3954db4c9ceaeef8aef7dcc45b14ad130e827f075068e96c0e4344cfc5): 'Each episode is one successful pick: approach -> grasp (grip) -> lift and hold. Failed runs were discarded during collection / manual review.'; '105 episodes of real-robot demonstration'. Samples ep 0-1 checked (S01-20261218-wholebody-probe): real scene, task completed, 29 joints within URDF limits. Pending S01 sampling review (>=5 episodes) before REAL_G1_SUCCESS."
+      ]
+    },
+    {
+      "source_id": "mncai/G1_Dex3_Trash_LocoManipulation",
+      "revision": "353a0bfd9c375685de3076f60012db5425779005",
+      "license_declared": "apache-2.0",
+      "probe_level": "SAMPLE_CHECKED",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "b0fe6406e65112442dfc1bc0a85ad175fa0af99fb756fe69497d8d8cce50c5f7",
+          "bytes": 6232
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "cf314630ab62784a4a71e19f3011476e7b9ff2ea49a30516e48cef980116350e",
+          "bytes": 14784
+        }
+      ],
+      "lerobot_codebase_version": "v2.1",
+      "robot_type_declared": "unitree_g1_dex3",
+      "total_episodes": 118,
+      "total_frames": 183000,
+      "fps": 50,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float64",
+          "shape": [
+            43
+          ],
+          "names": [
+            "left_hip_pitch_joint",
+            "left_hip_roll_joint",
+            "left_hip_yaw_joint",
+            "left_knee_joint",
+            "left_ankle_pitch_joint",
+            "left_ankle_roll_joint",
+            "right_hip_pitch_joint",
+            "right_hip_roll_joint",
+            "right_hip_yaw_joint",
+            "right_knee_joint",
+            "right_ankle_pitch_joint",
+            "right_ankle_roll_joint",
+            "waist_yaw_joint",
+            "waist_roll_joint",
+            "waist_pitch_joint",
+            "left_shoulder_pitch_joint",
+            "left_shoulder_roll_joint",
+            "left_shoulder_yaw_joint",
+            "left_elbow_joint",
+            "left_wrist_roll_joint",
+            "left_wrist_pitch_joint",
+            "left_wrist_yaw_joint",
+            "left_hand_index_0_joint",
+            "left_hand_index_1_joint",
+            "left_hand_middle_0_joint",
+            "left_hand_middle_1_joint",
+            "left_hand_thumb_0_joint",
+            "left_hand_thumb_1_joint",
+            "left_hand_thumb_2_joint",
+            "right_shoulder_pitch_joint",
+            "right_shoulder_roll_joint",
+            "right_shoulder_yaw_joint",
+            "right_elbow_joint",
+            "right_wrist_roll_joint",
+            "right_wrist_pitch_joint",
+            "right_wrist_yaw_joint",
+            "right_hand_index_0_joint",
+            "right_hand_index_1_joint",
+            "right_hand_middle_0_joint",
+            "right_hand_middle_1_joint",
+            "right_hand_thumb_0_joint",
+            "right_hand_thumb_1_joint",
+            "right_hand_thumb_2_joint"
+          ]
+        }
+      ],
+      "candidate_tier": "A",
+      "notes": [
+        "Card (README.md sha256 b0fe6406e65112442dfc1bc0a85ad175fa0af99fb756fe69497d8d8cce50c5f7): teleoperated whole-body loco-manipulation (walk, kneel, grasp, stand, turn, carry, drop). meta/episodes.jsonl source_dataset: trash_5phase = 81 normal episodes (0-80); recover_* = 37 episodes (81-117) where the operator deliberately fails the grasp then recovers. phase_boundaries_s per episode. Samples ep 0-1 checked: real scene, task completed. Pending S01 sampling review before REAL_G1_SUCCESS; recovery episodes are REAL_G1_FAILURE segment candidates."
+      ]
+    },
+    {
+      "source_id": "ETHRC-humanoid/red_cube_cardbox_all_cleaned_01_ood_filtered",
+      "revision": "cc6db785834c337c12b5d971191473c31fdd32b8",
+      "license_declared": null,
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "db15e7b075bbcacc8fbfbda316bfdaf22cd5f5fa4e5547b0293e3e467ab9445f",
+          "bytes": 1495
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "785b57333c33e3f0a981dea5685a5a1030ef4894c24173c7ba917f1b64937953",
+          "bytes": 13890
+        }
+      ],
+      "lerobot_codebase_version": "v2.1",
+      "robot_type_declared": null,
+      "total_episodes": 207,
+      "total_frames": 391196,
+      "fps": 50,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float64",
+          "shape": [
+            43
+          ],
+          "names": [
+            "left_hip_pitch_joint",
+            "left_hip_roll_joint",
+            "left_hip_yaw_joint",
+            "left_knee_joint",
+            "left_ankle_pitch_joint",
+            "left_ankle_roll_joint",
+            "right_hip_pitch_joint",
+            "right_hip_roll_joint",
+            "right_hip_yaw_joint",
+            "right_knee_joint",
+            "right_ankle_pitch_joint",
+            "right_ankle_roll_joint",
+            "waist_yaw_joint",
+            "waist_roll_joint",
+            "waist_pitch_joint",
+            "left_shoulder_pitch_joint",
+            "left_shoulder_roll_joint",
+            "left_shoulder_yaw_joint",
+            "left_elbow_joint",
+            "left_wrist_roll_joint",
+            "left_wrist_pitch_joint",
+            "left_wrist_yaw_joint",
+            "left_hand_index_0_joint",
+            "left_hand_index_1_joint",
+            "left_hand_middle_0_joint",
+            "left_hand_middle_1_joint",
+            "left_hand_thumb_0_joint",
+            "left_hand_thumb_1_joint",
+            "left_hand_thumb_2_joint",
+            "right_shoulder_pitch_joint",
+            "right_shoulder_roll_joint",
+            "right_shoulder_yaw_joint",
+            "right_elbow_joint",
+            "right_wrist_roll_joint",
+            "right_wrist_pitch_joint",
+            "right_wrist_yaw_joint",
+            "right_hand_index_0_joint",
+            "right_hand_index_1_joint",
+            "right_hand_middle_0_joint",
+            "right_hand_middle_1_joint",
+            "right_hand_thumb_0_joint",
+            "right_hand_thumb_1_joint",
+            "right_hand_thumb_2_joint"
+          ]
+        }
+      ],
+      "candidate_tier": "B",
+      "notes": [
+        "Card (README.md sha256 db15e7b075bbcacc8fbfbda316bfdaf22cd5f5fa4e5547b0293e3e467ab9445f): quality/OOD-filtered copy of alaintis/red_cube_cardbox_all_cleaned_01 (G1 whole-body teleop, GR00T Sonic); 20 of 227 episodes removed incl. frozen/truncated and likely failed grasps. Filter is not an explicit success label. License not declared."
+      ]
+    },
+    {
+      "source_id": "MLeggiero/g1-inspire-pipette-tip",
+      "revision": "a3a81f9b057daf1e26ed787270365f2c574734ec",
+      "license_declared": "mit",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "f26253017280bfe02bada3b9b3051701b1a691f199936bd2741cb8af55953d36",
+          "bytes": 9118
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "b75cacebb0d528f4cb82794528d947cc7a0e1ce6e2657144b1660f406fa5ed65",
+          "bytes": 5989
+        }
+      ],
+      "lerobot_codebase_version": "v2.1",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 68,
+      "total_frames": 61609,
+      "fps": 60.0,
+      "whole_body_joints_declared": false,
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            63
+          ],
+          "names": [
+            "left_arm_shoulder_pitch",
+            "left_arm_shoulder_roll",
+            "left_arm_shoulder_yaw",
+            "left_arm_elbow",
+            "left_arm_wrist_roll",
+            "left_arm_wrist_pitch",
+            "left_arm_wrist_yaw",
+            "right_arm_shoulder_pitch",
+            "right_arm_shoulder_roll",
+            "right_arm_shoulder_yaw",
+            "right_arm_elbow",
+            "right_arm_wrist_roll",
+            "right_arm_wrist_pitch",
+            "right_arm_wrist_yaw",
+            "left_hand_pinky",
+            "left_hand_ring",
+            "left_hand_middle",
+            "left_hand_index",
+            "left_hand_thumb_pitch",
+            "left_hand_thumb_yaw",
+            "right_hand_pinky",
+            "right_hand_ring",
+            "right_hand_middle",
+            "right_hand_index",
+            "right_hand_thumb_pitch",
+            "right_hand_thumb_yaw",
+            "waist_yaw",
+            "waist_roll",
+            "waist_pitch",
+            "tactile_L_little_tip",
+            "tactile_L_little_nail",
+            "tactile_L_little_pad",
+            "tactile_L_ring_tip",
+            "tactile_L_ring_nail",
+            "tactile_L_ring_pad",
+            "tactile_L_middle_tip",
+            "tactile_L_middle_nail",
+            "tactile_L_middle_pad",
+            "tactile_L_index_tip",
+            "tactile_L_index_nail",
+            "tactile_L_index_pad",
+            "tactile_L_thumb_tip",
+            "tactile_L_thumb_nail",
+            "tactile_L_thumb_middle",
+            "tactile_L_thumb_pad",
+            "tactile_L_palm",
+            "tactile_R_little_tip",
+            "tactile_R_little_nail",
+            "tactile_R_little_pad",
+            "tactile_R_ring_tip",
+            "tactile_R_ring_nail",
+            "tactile_R_ring_pad",
+            "tactile_R_middle_tip",
+            "tactile_R_middle_nail",
+            "tactile_R_middle_pad",
+            "tactile_R_index_tip",
+            "tactile_R_index_nail",
+            "tactile_R_index_pad",
+            "tactile_R_thumb_tip",
+            "tactile_R_thumb_nail",
+            "tactile_R_thumb_middle",
+            "tactile_R_thumb_pad",
+            "tactile_R_palm"
+          ]
+        }
+      ],
+      "candidate_tier": "B",
+      "notes": [
+        "Card (README.md sha256 f26253017280bfe02bada3b9b3051701b1a691f199936bd2741cb8af55953d36): per-episode success flag in meta/episodes.jsonl; all 68 episodes labelled success (no negatives). Real teleop rig (G1 + Inspire, onboard D435). observation.state has arms, waist, hands and tactile but no leg joints (legs only in observation.effort), so it does not meet the whole-body requirement."
+      ]
+    },
+    {
+      "source_id": "birbirll/g1-inspire-piston-pick-place",
+      "revision": "16cec25189c4b4b942b26b2e9a71e301f49b1dbb",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "f03a394906f60e54ab161fe906632c72bb0b4aa89277e16e8695d2d47060aeab",
+          "bytes": 1408
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "16fb93ee6ff93679c46f1f12a0a0f98ce09db2656976fbed9be2796c2a4b2937",
+          "bytes": 7491
+        }
+      ],
+      "lerobot_codebase_version": "v2.1",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 102,
+      "total_frames": 27143,
+      "fps": 50.0,
+      "whole_body_joints_declared": false,
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            63
+          ],
+          "names": [
+            "left_arm_shoulder_pitch",
+            "left_arm_shoulder_roll",
+            "left_arm_shoulder_yaw",
+            "left_arm_elbow",
+            "left_arm_wrist_roll",
+            "left_arm_wrist_pitch",
+            "left_arm_wrist_yaw",
+            "right_arm_shoulder_pitch",
+            "right_arm_shoulder_roll",
+            "right_arm_shoulder_yaw",
+            "right_arm_elbow",
+            "right_arm_wrist_roll",
+            "right_arm_wrist_pitch",
+            "right_arm_wrist_yaw",
+            "left_hand_pinky",
+            "left_hand_ring",
+            "left_hand_middle",
+            "left_hand_index",
+            "left_hand_thumb_pitch",
+            "left_hand_thumb_yaw",
+            "right_hand_pinky",
+            "right_hand_ring",
+            "right_hand_middle",
+            "right_hand_index",
+            "right_hand_thumb_pitch",
+            "right_hand_thumb_yaw",
+            "waist_yaw",
+            "waist_roll",
+            "waist_pitch",
+            "tactile_L_little_tip",
+            "tactile_L_little_nail",
+            "tactile_L_little_pad",
+            "tactile_L_ring_tip",
+            "tactile_L_ring_nail",
+            "tactile_L_ring_pad",
+            "tactile_L_middle_tip",
+            "tactile_L_middle_nail",
+            "tactile_L_middle_pad",
+            "tactile_L_index_tip",
+            "tactile_L_index_nail",
+            "tactile_L_index_pad",
+            "tactile_L_thumb_tip",
+            "tactile_L_thumb_nail",
+            "tactile_L_thumb_middle",
+            "tactile_L_thumb_pad",
+            "tactile_L_palm",
+            "tactile_R_little_tip",
+            "tactile_R_little_nail",
+            "tactile_R_little_pad",
+            "tactile_R_ring_tip",
+            "tactile_R_ring_nail",
+            "tactile_R_ring_pad",
+            "tactile_R_middle_tip",
+            "tactile_R_middle_nail",
+            "tactile_R_middle_pad",
+            "tactile_R_index_tip",
+            "tactile_R_index_nail",
+            "tactile_R_index_pad",
+            "tactile_R_thumb_tip",
+            "tactile_R_thumb_nail",
+            "tactile_R_thumb_middle",
+            "tactile_R_thumb_pad",
+            "tactile_R_palm"
+          ]
+        }
+      ],
+      "candidate_tier": "B",
+      "notes": [
+        "Card (README.md sha256 f03a394906f60e54ab161fe906632c72bb0b4aa89277e16e8695d2d47060aeab): 'success-filtered' 102 of 123 episodes; 21 dropped for replay-fidelity mismatch (not task failure). observation.state has no leg joints."
+      ]
     }
   ],
   "cross_source_findings": [
@@ -7670,7 +8120,7 @@
     "No reviewed dataset card states that recording used a physical robot; the teleoperation stack (xr_teleoperate) also drives the unitree_sim_isaaclab simulator.",
     "RoboColosseum G1 demonstration datasets declare measured joint positions and end-effector pose commands, and carry per-episode subtask timelines; they declare no license and no success label.",
     "unitree.com/data is rendered client-side; a static fetch returned no catalog entries, so third-party entries listed there were not reviewed.",
-    "Whole-body coverage: Unitree G1_Dex1_*/G1_Dex3_*/G1_Brainco_* (non-WBT, 171 of 462) record arms 14 + hand only; G1_WBT_* and G1_WBT_SMPL_* (291) record legs, waist and arms. RoboColosseum G1 demos record 29 measured joints incl. legs; 25K evals record 29 unnamed joints. The three selected datasets and the six labeled samples are upper-body only."
+    "Whole-body coverage (corrected 2026-12-18): of 462 Unitree G1 datasets, 33 record upper body only (Dex1 11 incl. the two selected Dex1 sets and 3 _Sim, Dex3 13, BrainCo 9). 425 record legs and waist: Dex1 138 (129 split format with observation.state.lower_body = legs 12 + waist 3, 9 with observation.body = 29 named joints), WBT 56 (55 named, 1 robot_q_current 36 unnamed), WBT_SMPL 231 (robot_q_current 36 unnamed). 4 have no meta/info.json. The earlier statement '171 non-WBT upper-body only' checked observation.state alone and missed the split formats. None of the 138 whole-body Dex1 cards has a Curation section."
   ],
   "listing_snapshot_robocolosseum": {
     "source": "https://huggingface.co/api/datasets?author=RoboColosseum&full=true",
@@ -7703,8 +8153,84 @@
         "next_done",
         "*.score"
       ],
-      "finding": "next.done marks episode end only. Explicit success evidence appears only in simulation datasets (Pierezza/g1-arena-box*, raresense/g1_pick_place, dhruv1672/crossbot-g1-tray-delivery-rgbd, kiteml/g1-sonic-tables-apple*, hiwe0305/denso-hackrathon-g1-pick-and-place). No real-robot G1 dataset with a per-episode success field was found."
+      "finding": "next.done marks episode end only. In meta/info.json, explicit success fields appear only in simulation datasets (Pierezza/g1-arena-box*, raresense/g1_pick_place, dhruv1672/crossbot-g1-tray-delivery-rgbd, kiteml/g1-sonic-tables-apple*, hiwe0305/denso-hackrathon-g1-pick-and-place). Card and meta/episodes.jsonl reading (wholebody_rescan) found real-robot success evidence outside info.json: cloudwalk-research grab-bottle 105ep (card), mncai trash loco-manipulation (source_dataset), MLeggiero pipette-tip (episodes.jsonl success flag)."
     },
     "note": "info.json read from main; listing changes over time, hashes identify this run only."
+  },
+  "wholebody_rescan": {
+    "run_id": "S01-20261218-wholebody-probe",
+    "method": "observation.* feature names in 979 meta/info.json (hip|knee|ankle >= 6 -> leg-named); cards at listed revision for 185 Unitree whole-body-format and 272 non-Unitree candidates",
+    "leg_named_datasets": 345,
+    "tiers": {
+      "A": "real robot (card text and video) + whole-body 29 joints + success evidence",
+      "B": "success or quality evidence but missing license or leg state",
+      "C": "real whole-body without success evidence"
+    },
+    "tier_C_examples": [
+      "LCAD-UFES/prometheus-g1-dex3-* (26, cc-by-4.0, raw VR teleop, legs measured)",
+      "unitreerobotics G1_Dex1 whole-body format (138, no Curation)",
+      "SII-ZhangYiFei/G1-WholeBody-PickPlaceToy (128, apache-2.0)"
+    ],
+    "excluded": [
+      "RoboCOIN/Galbot_G1_* (Galbot G1, not Unitree)",
+      "TacVerse/xtac-umi-g1-* (handheld UMI gripper)",
+      "AbdullahRasul/g1_live_tracking_restored (MuJoCo simulation per card)"
+    ]
+  },
+  "wholebody_sample_probe": {
+    "status": "DONE_PENDING_REVIEW",
+    "storage": "~/g1-data/<org>/<dataset>/<revision>/ (local path option B, not in Git)",
+    "episodes": {
+      "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1": [
+        0,
+        1
+      ],
+      "mncai/G1_Dex3_Trash_LocoManipulation": [
+        0,
+        1
+      ]
+    },
+    "findings": [
+      "observation.state 43 = legs 12 + waist 3 + left arm 7 + left hand 7 + right arm 7 + right hand 7; the 29 joint names equal g1_29dof_rev_1_0.urdf (unitree_ros@42af079).",
+      "All 29 joints within URDF limits in 100% of frames in all 4 episodes; legs 12/12 and waist 3/3 move (range > 0.01 rad).",
+      "Video frames equal parquet rows (cloudwalk 600/612, mncai 1616/1609); timestamps 0.02 s (50 Hz) uniform.",
+      "mncai knee max 1.549 / 1.744 rad (kneeling); episodes.jsonl gives 5 subtask phases with phase_boundaries_s.",
+      "cloudwalk hand state channels constant 0 in both samples (Inspire mapped into Dex3 layout).",
+      "Contact sheets: real indoor scenes, task completed in all 4, no faces visible."
+    ],
+    "files": {
+      "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1@2feff19:data/chunk-000/episode_000000.parquet": {
+        "sha256": "4d0a66b2967a04b6044b80f1bfd533b9b420300a176885561684ffd06d2dd8b7",
+        "bytes": 699130
+      },
+      "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1@2feff19:videos/chunk-000/observation.images.ego_view/episode_000000.mp4": {
+        "sha256": "5f21af1113a378b36c392ba82a1b50b98ca3103d86deb3258dc2c5ae5eb223f0",
+        "bytes": 884574
+      },
+      "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1@2feff19:data/chunk-000/episode_000001.parquet": {
+        "sha256": "81b846d6e8499b10a196db81e5f02714f746b4fc4a322618f69423a70695a8f1",
+        "bytes": 717744
+      },
+      "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1@2feff19:videos/chunk-000/observation.images.ego_view/episode_000001.mp4": {
+        "sha256": "924bbc438acd337956ca386763122350052460d1d098215a9f422695f098b827",
+        "bytes": 938527
+      },
+      "mncai/G1_Dex3_Trash_LocoManipulation@353a0bf:data/chunk-000/episode_000000.parquet": {
+        "sha256": "b07b4001059e2eee9b620e9209ea1859a8f0045d71aaa200b6c3eba45eb58cc5",
+        "bytes": 1972434
+      },
+      "mncai/G1_Dex3_Trash_LocoManipulation@353a0bf:videos/chunk-000/observation.images.ego_view/episode_000000.mp4": {
+        "sha256": "2beda82f733ed166697507fd991d203f428d029d107bfb7eb26750027d1d3e83",
+        "bytes": 18645599
+      },
+      "mncai/G1_Dex3_Trash_LocoManipulation@353a0bf:data/chunk-000/episode_000001.parquet": {
+        "sha256": "9efaa1454e7f111432383d4222a446affc196289911ade32cc0a09ebf69c2eb5",
+        "bytes": 2083161
+      },
+      "mncai/G1_Dex3_Trash_LocoManipulation@353a0bf:videos/chunk-000/observation.images.ego_view/episode_000001.mp4": {
+        "sha256": "7bfe14cf54a78087f56f4184d7609d8a06652f40751688638aae7914a3e99a21",
+        "bytes": 17297810
+      }
+    }
   }
 }
