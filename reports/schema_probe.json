@@ -4069,6 +4069,3598 @@
         "eval_trace: zeros are storage placeholders where the validity mask is false; observation.state names are not declared.",
         "Model and checkpoint per episode are in meta/episodes/ (not read in this probe)."
       ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_Brainco_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher",
+      "revision": "6255fb96f9d9de4a9ca7f4de5959773980b3e1af",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "6e8405f06d1cb94ad0110f20980998acbfb4e82e72ddc5f157505df41dc42be0",
+          "bytes": 3093
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "03a85f927e6e82c08a92e826128c475f58b764909845e3294a3bc220728bac86",
+          "bytes": 16653
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 200,
+      "total_frames": 363567,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.lower_body",
+          "dtype": "float32",
+          "shape": [
+            15
+          ],
+          "names": [
+            "left_hip_pitch",
+            "left_hip_roll",
+            "left_hip_yaw",
+            "left_knee",
+            "left_ankle_pitch",
+            "left_ankle_roll",
+            "right_hip_pitch",
+            "right_hip_roll",
+            "right_hip_yaw",
+            "right_knee",
+            "right_ankle_pitch",
+            "right_ankle_roll",
+            "waist_yaw",
+            "waist_roll",
+            "waist_pitch"
+          ]
+        },
+        {
+          "key": "observation.state.left_arm",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "shoulder_pitch",
+            "shoulder_roll",
+            "shoulder_yaw",
+            "elbow",
+            "wrist_yaw",
+            "wrist_roll",
+            "wrist_pitch"
+          ]
+        },
+        {
+          "key": "observation.state.right_arm",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "shoulder_pitch",
+            "shoulder_roll",
+            "shoulder_yaw",
+            "elbow",
+            "wrist_yaw",
+            "wrist_roll",
+            "wrist_pitch"
+          ]
+        },
+        {
+          "key": "observation.state.left_leg",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "hip_pitch",
+            "hip_roll",
+            "hip_yaw",
+            "knee",
+            "ankle_pitch",
+            "ankle_roll"
+          ]
+        },
+        {
+          "key": "observation.state.right_leg",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "hip_pitch",
+            "hip_roll",
+            "hip_yaw",
+            "knee",
+            "ankle_pitch",
+            "ankle_roll"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "observation.state.left_ee_pose_gripper_base",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.right_ee_pose_gripper_base",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.state_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.state_d435",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.left_ee_pose_gripper_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.right_ee_pose_gripper_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.state_base_pose",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "qx",
+            "qy",
+            "qz",
+            "qw"
+          ]
+        },
+        {
+          "key": "observation.state.waist_state_joint",
+          "dtype": "float32",
+          "shape": [
+            3
+          ],
+          "names": [
+            "yaw",
+            "roll",
+            "pitch"
+          ]
+        },
+        {
+          "key": "observation.state.left_fig6d",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "thumb_oc",
+            "thumb_lat",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "key": "observation.state.right_fig6d",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "thumb_oc",
+            "thumb_lat",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "key": "observation.state.recomputed_ee_valid",
+          "dtype": "int8",
+          "shape": [
+            1
+          ],
+          "names": [
+            "valid"
+          ]
+        },
+        {
+          "key": "observation.state.state_base_rot",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "gx",
+            "gy",
+            "gz",
+            "wx",
+            "wy",
+            "wz"
+          ]
+        },
+        {
+          "key": "observation.state.state_base_rot_quat",
+          "dtype": "float32",
+          "shape": [
+            4
+          ],
+          "names": [
+            "qx",
+            "qy",
+            "qz",
+            "qw"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.lower_body",
+          "dtype": "float32",
+          "shape": [
+            15
+          ],
+          "names": [
+            "left_hip_pitch",
+            "left_hip_roll",
+            "left_hip_yaw",
+            "left_knee",
+            "left_ankle_pitch",
+            "left_ankle_roll",
+            "right_hip_pitch",
+            "right_hip_roll",
+            "right_hip_yaw",
+            "right_knee",
+            "right_ankle_pitch",
+            "right_ankle_roll",
+            "waist_yaw",
+            "waist_roll",
+            "waist_pitch"
+          ]
+        },
+        {
+          "key": "action.left_arm",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "shoulder_pitch",
+            "shoulder_roll",
+            "shoulder_yaw",
+            "elbow",
+            "wrist_yaw",
+            "wrist_roll",
+            "wrist_pitch"
+          ]
+        },
+        {
+          "key": "action.right_arm",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "shoulder_pitch",
+            "shoulder_roll",
+            "shoulder_yaw",
+            "elbow",
+            "wrist_yaw",
+            "wrist_roll",
+            "wrist_pitch"
+          ]
+        },
+        {
+          "key": "action.left_leg",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "hip_pitch",
+            "hip_roll",
+            "hip_yaw",
+            "knee",
+            "ankle_pitch",
+            "ankle_roll"
+          ]
+        },
+        {
+          "key": "action.right_leg",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "hip_pitch",
+            "hip_roll",
+            "hip_yaw",
+            "knee",
+            "ankle_pitch",
+            "ankle_roll"
+          ]
+        },
+        {
+          "key": "action.hand_cmd",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.left_ee_pose_gripper_base",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.right_ee_pose_gripper_base",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.action_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.action_d435",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.left_ee_pose_gripper_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.right_ee_pose_gripper_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.action_base_pose",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "qx",
+            "qy",
+            "qz",
+            "qw"
+          ]
+        },
+        {
+          "key": "action.base_command",
+          "dtype": "float32",
+          "shape": [
+            4
+          ],
+          "names": [
+            "vx",
+            "vy",
+            "angle_z",
+            "height"
+          ]
+        },
+        {
+          "key": "action.waist_action_joint",
+          "dtype": "float32",
+          "shape": [
+            3
+          ],
+          "names": [
+            "yaw",
+            "roll",
+            "pitch"
+          ]
+        },
+        {
+          "key": "action.left_fig6d",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "thumb_oc",
+            "thumb_lat",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "key": "action.right_fig6d",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "thumb_oc",
+            "thumb_lat",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "key": "action.action_base_rot",
+          "dtype": "float32",
+          "shape": [
+            4
+          ],
+          "names": [
+            "qx",
+            "qy",
+            "qz",
+            "qw"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT family: named lower_body (legs 12 + waist 3), left/right arm 7 each; wrist order yaw-roll-pitch differs from URDF; card has no real-robot, curation or success statement."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher",
+      "revision": "56e28880a4be491ec305d502cc6dc42489832ebb",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "6e8405f06d1cb94ad0110f20980998acbfb4e82e72ddc5f157505df41dc42be0",
+          "bytes": 3093
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "0d44aea1488a9f53a6a04380289bb50b71a259a63a20117300ae448e93c32370",
+          "bytes": 16653
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_inspire",
+      "total_episodes": 374,
+      "total_frames": 553432,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.lower_body",
+          "dtype": "float32",
+          "shape": [
+            15
+          ],
+          "names": [
+            "left_hip_pitch",
+            "left_hip_roll",
+            "left_hip_yaw",
+            "left_knee",
+            "left_ankle_pitch",
+            "left_ankle_roll",
+            "right_hip_pitch",
+            "right_hip_roll",
+            "right_hip_yaw",
+            "right_knee",
+            "right_ankle_pitch",
+            "right_ankle_roll",
+            "waist_yaw",
+            "waist_roll",
+            "waist_pitch"
+          ]
+        },
+        {
+          "key": "observation.state.left_arm",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "shoulder_pitch",
+            "shoulder_roll",
+            "shoulder_yaw",
+            "elbow",
+            "wrist_yaw",
+            "wrist_roll",
+            "wrist_pitch"
+          ]
+        },
+        {
+          "key": "observation.state.right_arm",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "shoulder_pitch",
+            "shoulder_roll",
+            "shoulder_yaw",
+            "elbow",
+            "wrist_yaw",
+            "wrist_roll",
+            "wrist_pitch"
+          ]
+        },
+        {
+          "key": "observation.state.left_leg",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "hip_pitch",
+            "hip_roll",
+            "hip_yaw",
+            "knee",
+            "ankle_pitch",
+            "ankle_roll"
+          ]
+        },
+        {
+          "key": "observation.state.right_leg",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "hip_pitch",
+            "hip_roll",
+            "hip_yaw",
+            "knee",
+            "ankle_pitch",
+            "ankle_roll"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "observation.state.left_ee_pose_gripper_base",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.right_ee_pose_gripper_base",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.state_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.state_d435",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.left_ee_pose_gripper_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.right_ee_pose_gripper_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "observation.state.state_base_pose",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "qx",
+            "qy",
+            "qz",
+            "qw"
+          ]
+        },
+        {
+          "key": "observation.state.waist_state_joint",
+          "dtype": "float32",
+          "shape": [
+            3
+          ],
+          "names": [
+            "yaw",
+            "roll",
+            "pitch"
+          ]
+        },
+        {
+          "key": "observation.state.left_fig6d",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "thumb_oc",
+            "thumb_lat",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "key": "observation.state.right_fig6d",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "thumb_oc",
+            "thumb_lat",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "key": "observation.state.recomputed_ee_valid",
+          "dtype": "int8",
+          "shape": [
+            1
+          ],
+          "names": [
+            "valid"
+          ]
+        },
+        {
+          "key": "observation.state.state_base_rot",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "gx",
+            "gy",
+            "gz",
+            "wx",
+            "wy",
+            "wz"
+          ]
+        },
+        {
+          "key": "observation.state.state_base_rot_quat",
+          "dtype": "float32",
+          "shape": [
+            4
+          ],
+          "names": [
+            "qx",
+            "qy",
+            "qz",
+            "qw"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.lower_body",
+          "dtype": "float32",
+          "shape": [
+            15
+          ],
+          "names": [
+            "left_hip_pitch",
+            "left_hip_roll",
+            "left_hip_yaw",
+            "left_knee",
+            "left_ankle_pitch",
+            "left_ankle_roll",
+            "right_hip_pitch",
+            "right_hip_roll",
+            "right_hip_yaw",
+            "right_knee",
+            "right_ankle_pitch",
+            "right_ankle_roll",
+            "waist_yaw",
+            "waist_roll",
+            "waist_pitch"
+          ]
+        },
+        {
+          "key": "action.left_arm",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "shoulder_pitch",
+            "shoulder_roll",
+            "shoulder_yaw",
+            "elbow",
+            "wrist_yaw",
+            "wrist_roll",
+            "wrist_pitch"
+          ]
+        },
+        {
+          "key": "action.right_arm",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "shoulder_pitch",
+            "shoulder_roll",
+            "shoulder_yaw",
+            "elbow",
+            "wrist_yaw",
+            "wrist_roll",
+            "wrist_pitch"
+          ]
+        },
+        {
+          "key": "action.left_leg",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "hip_pitch",
+            "hip_roll",
+            "hip_yaw",
+            "knee",
+            "ankle_pitch",
+            "ankle_roll"
+          ]
+        },
+        {
+          "key": "action.right_leg",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "hip_pitch",
+            "hip_roll",
+            "hip_yaw",
+            "knee",
+            "ankle_pitch",
+            "ankle_roll"
+          ]
+        },
+        {
+          "key": "action.hand_cmd",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.left_ee_pose_gripper_base",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.right_ee_pose_gripper_base",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.action_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.action_d435",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.left_ee_pose_gripper_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.right_ee_pose_gripper_torso",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "roll",
+            "pitch",
+            "yaw"
+          ]
+        },
+        {
+          "key": "action.action_base_pose",
+          "dtype": "float32",
+          "shape": [
+            7
+          ],
+          "names": [
+            "x",
+            "y",
+            "z",
+            "qx",
+            "qy",
+            "qz",
+            "qw"
+          ]
+        },
+        {
+          "key": "action.base_command",
+          "dtype": "float32",
+          "shape": [
+            4
+          ],
+          "names": [
+            "vx",
+            "vy",
+            "angle_z",
+            "height"
+          ]
+        },
+        {
+          "key": "action.waist_action_joint",
+          "dtype": "float32",
+          "shape": [
+            3
+          ],
+          "names": [
+            "yaw",
+            "roll",
+            "pitch"
+          ]
+        },
+        {
+          "key": "action.left_fig6d",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "thumb_oc",
+            "thumb_lat",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "key": "action.right_fig6d",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "thumb_oc",
+            "thumb_lat",
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ]
+        },
+        {
+          "key": "action.action_base_rot",
+          "dtype": "float32",
+          "shape": [
+            4
+          ],
+          "names": [
+            "qx",
+            "qy",
+            "qz",
+            "qw"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT family: named lower_body (legs 12 + waist 3), left/right arm 7 each; wrist order yaw-roll-pitch differs from URDF; card has no real-robot, curation or success statement."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Clothes_To_Basket_And_Carry_Basket_To_Cabinet",
+      "revision": "6450995131e2f0e2c60b88d21bac5172d5d268af",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "bf8240727a6a85a1b8da795832d0c85e8bbeba23dc67be0dda1673b8a5ad29dd",
+          "bytes": 7523
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 70,
+      "total_frames": 30698,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Fetch_Box_To_Trolley",
+      "revision": "3d6783519c6cdeb968f2a86d71ab9fca35d41987",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "bf975bb3e30b2724368e5baacd685ccb1e75c010f16246d182b54e5e5f584b12",
+          "bytes": 7526
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 180,
+      "total_frames": 266306,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Move_Clearing_Box_To_Dishwasher_Side",
+      "revision": "e6583b873e8869ff8bc36687a9c48f9b21ffe9db",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "2f2d5454e72af4c8b9012674ba815738cce58584e34086fe50de3e96a45adc30",
+          "bytes": 7523
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 70,
+      "total_frames": 79946,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Move_The_Box_To_The_Shelf",
+      "revision": "bec41ec024bcef2c55281ebd27db40aea06a52db",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "5f46528aa77584aa736360935f4e538b3f128133c8c00ec4064bd8708a092b35",
+          "bytes": 7526
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 270,
+      "total_frames": 179120,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Parcel_From_Ground_To_Conveyor_Belt",
+      "revision": "9268ed7e109cab89b373871431b10ceae1b08e0a",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "3e9caf4cd8ae976bbeec38b5ad60fac844f15d3737eb5aa8633710c48aa071a6",
+          "bytes": 7524
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 80,
+      "total_frames": 109978,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Pick_Up_The_Parcel_On_The_Ground_And_Place_It_On_The_Conveyor_Belt",
+      "revision": "8458c2e76b883d927ba813b7ee298f18da780f9a",
+      "license_declared": null,
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [],
+      "lerobot_codebase_version": null,
+      "robot_type_declared": null,
+      "total_episodes": null,
+      "total_frames": null,
+      "fps": null,
+      "whole_body_joints_declared": null,
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan).",
+        "Dataset card returns 404 and meta/info.json not found at this revision; no license tag."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Replace_Trash_Bag_And_Carry_To_Outdoor_Bin",
+      "revision": "482b1266ac19ff49007fa75dc76c5dbf81ef823d",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "ce3a3ed93874527d6674bb9bb22dc1f36c8b1050c920e54749c43bcb067c7327",
+          "bytes": 7526
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 140,
+      "total_frames": 153509,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Transfer_Hazard_Box",
+      "revision": "b62f3ee16dbc373f6270449d9a2a372ba8920a90",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "1043879ec09e22935121934f1c53e9543961a715ad7e29bacdbc3a18366e4a12",
+          "bytes": 7524
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 50,
+      "total_frames": 108310,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Walk_Around_Bed_Smooth_Comforter_One_Side",
+      "revision": "f9925d6e67627714c0554730e54ca09af66a6e77",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "3b0debf7c5cbf2f3aa138521ae9e592ebc3084858befbeb97a4c7e6447efb67d",
+          "bytes": 7523
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 70,
+      "total_frames": 84850,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Walk_To_Cabinet_Throw_Bottle_To_Trash_Close_Cabinet_Door",
+      "revision": "08eea3ca4bf00d7c1b25b615127f00e9cefd5108",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "4a4d0ef038cb2d2bae4d9d312959eb2b14fa39f3333f70c2e2170861405272cd",
+          "bytes": 7523
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 60,
+      "total_frames": 39171,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher",
+      "revision": "8896fdb283d41d606efd239cbb57f950aa144720",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "cae489a0f79454464bad9368d5ece124e1ceb763acd1c6f3716d32f5601a1640",
+          "bytes": 7526
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 200,
+      "total_frames": 280622,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Brainco_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0",
+      "revision": "b53e4a30ad2735dbf786c3f3998174933b513536",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "0f89415e78fbfbe9ab185d3abdc5861a42c75058d0faae15a6c158e04fbbe715",
+          "bytes": 7619
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_brainco",
+      "total_episodes": 200,
+      "total_frames": 280622,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Inspire_Walk_Sink_Pick_Cup_Put_Dishwasher_Close_Door",
+      "revision": "ae95dce11b26a311ba7599a5575b1192a1265105",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "29ed2ab9efc1b6af418c0b7c92a05087ce501bfd919b7f8ff5a0b296bab7fcdd",
+          "bytes": 7523
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_inspire",
+      "total_episodes": 70,
+      "total_frames": 75194,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher",
+      "revision": "e93531d21480a5fc9f58e380e4a5bb22610ddd64",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "3989cda77750741597eec54141292c46829777c8b3a3ed48d94bd824a77f398c",
+          "bytes": 7526
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_inspire",
+      "total_episodes": 400,
+      "total_frames": 509000,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0",
+      "revision": "8d9600ffcecdb5216ecaec00569f9c42646d581b",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "0248bd6d1ccab7ed2e4e90639bce7f989366af8e096ba804d69060fadf6c1f75",
+          "bytes": 2004
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "b1798872d805f121e564394ef5380841cf15b5ab3aaa381bbaaf0773109eb901",
+          "bytes": 7619
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1_inspire",
+      "total_episodes": 400,
+      "total_frames": 509000,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state.robot_q_current",
+          "dtype": "float32",
+          "shape": [
+            36
+          ],
+          "names": [
+            "q_0",
+            "q_1",
+            "q_2",
+            "q_3",
+            "q_4",
+            "q_5",
+            "q_6",
+            "q_7",
+            "q_8",
+            "q_9",
+            "q_10",
+            "q_11",
+            "q_12",
+            "q_13",
+            "q_14",
+            "q_15",
+            "q_16",
+            "q_17",
+            "q_18",
+            "q_19",
+            "q_20",
+            "q_21",
+            "q_22",
+            "q_23",
+            "q_24",
+            "q_25",
+            "q_26",
+            "q_27",
+            "q_28",
+            "q_29",
+            "q_30",
+            "q_31",
+            "q_32",
+            "q_33",
+            "q_34",
+            "q_35"
+          ]
+        },
+        {
+          "key": "observation.state.hand_state",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action.hand",
+          "dtype": "float32",
+          "shape": [
+            12
+          ],
+          "names": [
+            "finger_0",
+            "finger_1",
+            "finger_2",
+            "finger_3",
+            "finger_4",
+            "finger_5",
+            "finger_6",
+            "finger_7",
+            "finger_8",
+            "finger_9",
+            "finger_10",
+            "finger_11"
+          ]
+        },
+        {
+          "key": "action.robot_wrist_ref",
+          "dtype": "float32",
+          "shape": [
+            6
+          ],
+          "names": [
+            "human_76",
+            "human_77",
+            "human_78",
+            "human_79",
+            "human_80",
+            "human_81"
+          ]
+        },
+        {
+          "key": "action.frame_axis",
+          "dtype": "float32",
+          "shape": [
+            24,
+            3
+          ],
+          "names": [
+            "joint",
+            "axis"
+          ]
+        }
+      ],
+      "notes": [
+        "WBT_SMPL family: whole-body state robot_q_current (root 7 + 29 joints, names q_*); card has no real-robot, curation or success statement (S01 card scan)."
+      ]
+    },
+    {
+      "source_id": "nepyope/unitree_box_move_blue_full",
+      "revision": "7cbc4619475e7607701b2ddf37f695ef85f69ec3",
+      "license_declared": "apache-2.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "8a9fc3f28d023de86d364f16aef17038f33e4c8114a1f5c115ea133cc79b6d01",
+          "bytes": 4352
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "c90d184410fca62b500b49f254d6fd0d45b8ffd24049e529b8dba4c1fd117a57",
+          "bytes": 3863
+        }
+      ],
+      "lerobot_codebase_version": "v3.0",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 550,
+      "total_frames": 475206,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            29
+          ],
+          "names": [
+            "kLeftHipPitch.q",
+            "kLeftHipRoll.q",
+            "kLeftHipYaw.q",
+            "kLeftKnee.q",
+            "kLeftAnklePitch.q",
+            "kLeftAnkleRoll.q",
+            "kRightHipPitch.q",
+            "kRightHipRoll.q",
+            "kRightHipYaw.q",
+            "kRightKnee.q",
+            "kRightAnklePitch.q",
+            "kRightAnkleRoll.q",
+            "kWaistYaw.q",
+            "kWaistRoll.q",
+            "kWaistPitch.q",
+            "kLeftShoulderPitch.q",
+            "kLeftShoulderRoll.q",
+            "kLeftShoulderYaw.q",
+            "kLeftElbow.q",
+            "kLeftWristRoll.q",
+            "kLeftWristPitch.q",
+            "kLeftWristyaw.q",
+            "kRightShoulderPitch.q",
+            "kRightShoulderRoll.q",
+            "kRightShoulderYaw.q",
+            "kRightElbow.q",
+            "kRightWristRoll.q",
+            "kRightWristPitch.q",
+            "kRightWristYaw.q"
+          ]
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float32",
+          "shape": [
+            18
+          ],
+          "names": [
+            "kLeftShoulderPitch.q",
+            "kLeftShoulderRoll.q",
+            "kLeftShoulderYaw.q",
+            "kLeftElbow.q",
+            "kLeftWristRoll.q",
+            "kLeftWristPitch.q",
+            "kLeftWristyaw.q",
+            "kRightShoulderPitch.q",
+            "kRightShoulderRoll.q",
+            "kRightShoulderYaw.q",
+            "kRightElbow.q",
+            "kRightWristRoll.q",
+            "kRightWristPitch.q",
+            "kRightWristYaw.q",
+            "remote.lx",
+            "remote.ly",
+            "remote.rx",
+            "remote.ry"
+          ]
+        }
+      ],
+      "notes": [
+        "Single task 'move blue box back and forth between tables'. State 29 whole-body joints; action = 14 arm targets + remote.lx/ly/rx/ry (joystick locomotion command). Card has no real/sim, collection or success statement. Individual uploader."
+      ]
+    },
+    {
+      "source_id": "skyzos/Humanoid-Everyday-G1",
+      "revision": "86b38ff1eb9fe0523d54ebc4e4109e0e2c9fdbc9",
+      "license_declared": null,
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "meta/info.json",
+          "sha256": "0a1d95e10156d3d6db57f681aa78ff89eb432b97d635a1d18619e4ff6d550b69",
+          "bytes": 2216
+        }
+      ],
+      "lerobot_codebase_version": "v2.1",
+      "robot_type_declared": "g1",
+      "total_episodes": 4064,
+      "total_frames": 1779287,
+      "fps": 30,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.arm_joints",
+          "dtype": "float32",
+          "shape": [
+            -1
+          ],
+          "names": null
+        },
+        {
+          "key": "observation.leg_joints",
+          "dtype": "float32",
+          "shape": [
+            -1
+          ],
+          "names": null
+        },
+        {
+          "key": "observation.hand_joints",
+          "dtype": "float32",
+          "shape": [
+            -1
+          ],
+          "names": null
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float32",
+          "shape": [
+            -1
+          ],
+          "names": null
+        }
+      ],
+      "notes": [
+        "LeRobot copy of Humanoid Everyday (arXiv:2510.08807, real-world human-supervised teleoperation on G1 with Dex3). No dataset card, no license tag. Features observation.leg_joints / arm_joints / hand_joints (shape -1), next.done only; no per-episode success field. 247 tasks declared."
+      ]
+    },
+    {
+      "source_id": "Pierezza/g1-arena-box0607c",
+      "revision": "cdca695ac21f4eedcb67d1fed39d76b2d5c3ae91",
+      "license_declared": "cc-by-4.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "f8284face22b92fe03e28f476cbd2abf546df96f703835e37e4f8755420ba2f1",
+          "bytes": 1474
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "899ffc2e10673114c38ccf85b029d3acd42963410ba4b62119673226c9a2d269",
+          "bytes": 6833
+        }
+      ],
+      "lerobot_codebase_version": "v2.1",
+      "robot_type_declared": "unitree_g1",
+      "total_episodes": 247,
+      "total_frames": 215512,
+      "fps": 50,
+      "whole_body_joints_declared": true,
+      "state_fields": [
+        {
+          "key": "observation.state",
+          "dtype": "float32",
+          "shape": [
+            43
+          ],
+          "names": [
+            "left_hip_pitch_joint",
+            "left_hip_roll_joint",
+            "left_hip_yaw_joint",
+            "left_knee_joint",
+            "left_ankle_pitch_joint",
+            "left_ankle_roll_joint",
+            "right_hip_pitch_joint",
+            "right_hip_roll_joint",
+            "right_hip_yaw_joint",
+            "right_knee_joint",
+            "right_ankle_pitch_joint",
+            "right_ankle_roll_joint",
+            "waist_yaw_joint",
+            "waist_roll_joint",
+            "waist_pitch_joint",
+            "left_shoulder_pitch_joint",
+            "left_shoulder_roll_joint",
+            "left_shoulder_yaw_joint",
+            "left_elbow_joint",
+            "left_wrist_roll_joint",
+            "left_wrist_pitch_joint",
+            "left_wrist_yaw_joint",
+            "left_hand_index_0_joint",
+            "left_hand_index_1_joint",
+            "left_hand_middle_0_joint",
+            "left_hand_middle_1_joint",
+            "left_hand_thumb_0_joint",
+            "left_hand_thumb_1_joint",
+            "left_hand_thumb_2_joint",
+            "right_shoulder_pitch_joint",
+            "right_shoulder_roll_joint",
+            "right_shoulder_yaw_joint",
+            "right_elbow_joint",
+            "right_wrist_roll_joint",
+            "right_wrist_pitch_joint",
+            "right_wrist_yaw_joint",
+            "right_hand_index_0_joint",
+            "right_hand_index_1_joint",
+            "right_hand_middle_0_joint",
+            "right_hand_middle_1_joint",
+            "right_hand_thumb_0_joint",
+            "right_hand_thumb_1_joint",
+            "right_hand_thumb_2_joint"
+          ]
+        },
+        {
+          "key": "observation.eef_pose",
+          "dtype": "float64",
+          "shape": [
+            14
+          ],
+          "names": null
+        },
+        {
+          "key": "observation.img_state_delta",
+          "dtype": "float64",
+          "shape": [
+            1
+          ],
+          "names": null
+        }
+      ],
+      "action_fields": [
+        {
+          "key": "action",
+          "dtype": "float32",
+          "shape": [
+            43
+          ],
+          "names": [
+            "left_hip_pitch_joint",
+            "left_hip_roll_joint",
+            "left_hip_yaw_joint",
+            "left_knee_joint",
+            "left_ankle_pitch_joint",
+            "left_ankle_roll_joint",
+            "right_hip_pitch_joint",
+            "right_hip_roll_joint",
+            "right_hip_yaw_joint",
+            "right_knee_joint",
+            "right_ankle_pitch_joint",
+            "right_ankle_roll_joint",
+            "waist_yaw_joint",
+            "waist_roll_joint",
+            "waist_pitch_joint",
+            "left_shoulder_pitch_joint",
+            "left_shoulder_roll_joint",
+            "left_shoulder_yaw_joint",
+            "left_elbow_joint",
+            "left_wrist_roll_joint",
+            "left_wrist_pitch_joint",
+            "left_wrist_yaw_joint",
+            "left_hand_index_0_joint",
+            "left_hand_index_1_joint",
+            "left_hand_middle_0_joint",
+            "left_hand_middle_1_joint",
+            "left_hand_thumb_0_joint",
+            "left_hand_thumb_1_joint",
+            "left_hand_thumb_2_joint",
+            "right_shoulder_pitch_joint",
+            "right_shoulder_roll_joint",
+            "right_shoulder_yaw_joint",
+            "right_elbow_joint",
+            "right_wrist_roll_joint",
+            "right_wrist_pitch_joint",
+            "right_wrist_yaw_joint",
+            "right_hand_index_0_joint",
+            "right_hand_index_1_joint",
+            "right_hand_middle_0_joint",
+            "right_hand_middle_1_joint",
+            "right_hand_thumb_0_joint",
+            "right_hand_thumb_1_joint",
+            "right_hand_thumb_2_joint"
+          ]
+        },
+        {
+          "key": "action.eef_pose",
+          "dtype": "float64",
+          "shape": [
+            14
+          ],
+          "names": null
+        }
+      ],
+      "notes": [
+        "Simulation (Isaac Lab Arena, Isaac Lab Mimic). Card: every demo reached the task success check. 43-dim state incl. legs. next.reward/next.done present."
+      ]
+    },
+    {
+      "source_id": "nvidia/g1_locomanip_dataset",
+      "revision": "558da5ba581dfd4bf02a459c70b208f2ac5d1774",
+      "license_declared": "cc-by-4.0",
+      "probe_level": "METADATA_ONLY",
+      "metadata_files": [
+        {
+          "path": "README.md",
+          "sha256": "9812ffc52fcdcc4c7adc0c40c0de8e72ca0c7e9872f73192f9aa4ee120631a1f",
+          "bytes": 5307
+        }
+      ],
+      "lerobot_codebase_version": null,
+      "robot_type_declared": null,
+      "total_episodes": null,
+      "total_frames": null,
+      "fps": null,
+      "whole_body_joints_declared": null,
+      "notes": [
+        "Simulation (Isaac Lab SDG). Single zip file, no LeRobot meta at repo root; card: only successful episodes exported, 200 Hz physics."
+      ]
     }
   ],
   "cross_source_findings": [
@@ -4077,7 +7669,8 @@
     "G1_Dex1/Dex3/Brainco arm names follow WristRoll, WristPitch, WristYaw (URDF order); G1_WBT arm names follow wrist_yaw, wrist_roll, wrist_pitch. Mapping must be confirmed against the source before S02.",
     "No reviewed dataset card states that recording used a physical robot; the teleoperation stack (xr_teleoperate) also drives the unitree_sim_isaaclab simulator.",
     "RoboColosseum G1 demonstration datasets declare measured joint positions and end-effector pose commands, and carry per-episode subtask timelines; they declare no license and no success label.",
-    "unitree.com/data is rendered client-side; a static fetch returned no catalog entries, so third-party entries listed there were not reviewed."
+    "unitree.com/data is rendered client-side; a static fetch returned no catalog entries, so third-party entries listed there were not reviewed.",
+    "Whole-body coverage: Unitree G1_Dex1_*/G1_Dex3_*/G1_Brainco_* (non-WBT, 171 of 462) record arms 14 + hand only; G1_WBT_* and G1_WBT_SMPL_* (291) record legs, waist and arms. RoboColosseum G1 demos record 29 measured joints incl. legs; 25K evals record 29 unnamed joints. The three selected datasets and the six labeled samples are upper-body only."
   ],
   "listing_snapshot_robocolosseum": {
     "source": "https://huggingface.co/api/datasets?author=RoboColosseum&full=true",
@@ -4085,5 +7678,33 @@
     "datasets_total": 21,
     "g1_datasets": 5,
     "sha256": "d551dc82dc9e3f494c90c76e2628ece9fe24f78479bce543dd852ab82b6e0d02"
+  },
+  "lerobot_hub_scan": {
+    "retrieved_at": "2026-12-18",
+    "queries": [
+      "api/datasets?search=g1&filter=LeRobot (paged)",
+      "api/datasets?search=unitree&filter=LeRobot",
+      "api/datasets?search=humanoid&filter=LeRobot"
+    ],
+    "datasets_listed": 1097,
+    "info_json_read": 979,
+    "g1_related": 933,
+    "listing_sha256": {
+      "g1_paged_jsonl": "b51e64acab410f737e88523854bc58a2189359d050305f78a6e5aac2f440fe87",
+      "unitree": "4cd6f88b96c3e945542f27d540b8f339a9f3215708f82e7a46a15dbda72a9374",
+      "humanoid": "5b4dbfd81836c9aa7d247a11df82610faec189b14606abca6e38ead7d5ad49bb"
+    },
+    "success_like_features": {
+      "count": 12,
+      "fields": [
+        "next.done",
+        "next.reward",
+        "label.episode",
+        "next_done",
+        "*.score"
+      ],
+      "finding": "next.done marks episode end only. Explicit success evidence appears only in simulation datasets (Pierezza/g1-arena-box*, raresense/g1_pick_place, dhruv1672/crossbot-g1-tray-delivery-rgbd, kiteml/g1-sonic-tables-apple*, hiwe0305/denso-hackrathon-g1-pick-and-place). No real-robot G1 dataset with a per-episode success field was found."
+    },
+    "note": "info.json read from main; listing changes over time, hashes identify this run only."
   }
 }

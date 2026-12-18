@@ -12,6 +12,8 @@
 | --- | --- |
 | `REAL_G1_SUCCESS` 분류 | **0건(확정 기준).** Issue #1의 실측 기준(6번)과 성공 기준(8번)을 모두 확인한 출처가 없습니다. 선별 3종 표본 6개는 성공 후보이며 사람 검수 전입니다(5.6절). |
 | 최우선 후보 | ① Unitree 공식 `G1_Dex1_Assemble_Stool`, `G1_Dex1_Fold_Clothes`, `G1_Brainco_Make_Sandwich`: 카드에 "미완료 작업 에피소드 제외" 선별 절차가 명시된 유일한 3종입니다. ② RoboColosseum G1 시연 5종: 측정 관절 위치와 명령 신호가 구분되어 있고 에피소드별 하위 작업 타임라인이 있습니다. 라이선스는 미기재입니다. |
+| 전신 관절 | **선별 3종과 표본 6개는 상반신(팔 14관절 + 손)만 기록합니다.** 다리·허리가 있는 출처는 Unitree `G1_WBT_*`·`G1_WBT_SMPL_*` 계열(462개 중 291개), RoboColosseum G1 시연·평가, `nepyope/unitree_box_move_blue_full`, `skyzos/Humanoid-Everyday-G1`입니다(5.8절). |
+| 상자 운반·걷기 | 실측 성공으로 확정할 수 있는 출처는 없습니다. 상자 운반은 RoboColosseum `g1-carry-box`(전신 29관절, 100 에피소드)가 가장 가깝고, 걷기만 하는 실측 데이터는 찾지 못했습니다. 성공이 명시된 상자 운반 데이터는 시뮬레이션뿐입니다(5.9절). |
 | 실측 여부 | Unitree 공식 G1 데이터셋 카드 어디에도 "실제 로봇에서 기록"이라는 명시가 없습니다. 같은 원격조작 도구가 시뮬레이터에도 연결되므로 원격조작 수집만으로는 실측을 단정할 수 없습니다. 실제 환경이 명시된 출처는 RoboColosseum-25K의 G1 정책 평가 653건뿐인데, G1은 시행별 점수가 공개되지 않았습니다. 선별 3종 표본 6개의 영상은 실제 실내 환경으로 보이지만, 데이터셋 전체의 실측 근거로 일반화하지는 않습니다. |
 | 관측 채널 | Unitree 데이터셋 12개는 관절 속도·토크 채널이 없습니다. RoboColosseum G1 평가 데이터에는 관절 속도와 팔 피드포워드 토크 명령이 있지만 측정 토크는 없습니다. 각도 단위는 어느 출처도 선언하지 않았습니다. |
 | 표본 스키마 확인 | **완료(6 에피소드).** 팀장 승인에 따라 선별 3종의 에피소드 0·1을 로컬 임시 경로(결정 요청 B안)에서 확인했습니다. 시간축 30 Hz 상대 시간, 팔 관절값 rad 범위, state가 action을 약 3프레임 늦게 따라감. 그리퍼는 모터 위치(rad, 0 닫힘~5.4 열림), BrainCo 손은 0(폄)~1(쥠) 정규화값으로 Unitree 코드에서 확인했습니다. |
@@ -34,6 +36,9 @@
 7. unitree.com/data 카탈로그는 브라우저에서 그려지는 페이지라 정적 요청으로는 항목이 0건이었습니다.
    연결된 Hugging Face 컬렉션 14개는 1번 목록에 포함된 Unitree 데이터셋만 담고 있습니다. 카탈로그의
    "Third-party Data" 항목은 확인하지 못했습니다.
+8. 상자 운반·걷기 후보를 웹 검색과 Hugging Face 카드로 찾았고, 후보 21개의 카드·`meta/info.json`을 리비전 고정으로 읽었습니다.
+9. Hugging Face에서 LeRobot 태그가 붙은 데이터셋을 `g1`(페이지 전체), `unitree`, `humanoid`로 검색해 1,097개를 모으고,
+   979개의 `meta/info.json`을 읽어 성공 관련 필드와 다리 관절 유무를 확인했습니다(`schema_probe.json`의 `lerobot_hub_scan`).
 
 ## 3. 분류 기준 (Issue #1 요약)
 
@@ -45,29 +50,50 @@
 
 ## 4. 후보 요약
 
-`g1_manifest.csv` 19행과 같은 순서입니다. 리비전은 Hugging Face 데이터셋 commit입니다.
+`g1_manifest.csv` 40행과 같은 순서입니다. "관절 범위"는 `meta/info.json`의 state 필드 기준입니다. 리비전은 Hugging Face 데이터셋 commit입니다.
 
-| # | 출처 (리비전) | 에피소드 | 카드상 로봇 | 분류 | 핵심 근거·미확인 |
-| --- | --- | --- | --- | --- | --- |
-| 1 | `G1_Dex1_Assemble_Stool` (`9e760de`) | 1000 | Unitree_G1_Dex1, 7-DoF 양팔 | UNKNOWN / unknown / UNVERIFIED | 선별 절차 명시. 실측 명시·에피소드별 성공 라벨 없음 |
-| 2 | `G1_Dex1_Fold_Clothes` (`f617b90`) | 1000 | Unitree_G1_Dex1 | 동일 | 선별 절차 명시 |
-| 3 | `G1_Brainco_Make_Sandwich` (`e396c49`) | 1000 | Unitree_G1_Brainco | 동일 | 선별 절차 명시 |
-| 4 | `G1_Dex3_BlockStacking_Dataset` (`57faa2c`) | 301 | Unitree_G1, 3지 손 | UNKNOWN / unknown / UNVERIFIED | 작업 목표만 명시, 선별·성공 정보 없음 |
-| 5 | `G1_Brainco_GraspOreo_Dataset` (`ad16b54`) | 201 | Unitree_G1_Brainco | 동일 | 작업 설명 없음 |
-| 6 | `G1_WBT_Inspire_Put_Sink_Towel` (`dc6c87a`) | 100 | unitree_g1_inspire, 전신 | 동일 | 전신 29관절, 손목 순서가 URDF와 다름 |
-| 7 | `G1_WBT_Brainco_Collect_Plates_Into_Dishwasher` (`fa3ebd4`) | 300 | unitree_g1_brainco | 동일 | 동일 |
-| 8 | `G1_WBT_Dex1_Put_Clothes_into_Washing_Machine` (`9f160f0`) | 154 | unitree_g1_dex1 | 동일 | 동일 |
-| 9 | `G1_WBT_SMPL_Inspire_Wipe_Toilet_With_Towel` (`8280fcc`) | 70 | unitree_g1_inspire | 동일 | 관절 이름 `q_0..` 순서 미선언, 인간 SMPL 기준 동작 포함 |
-| 10 | `G1_Dex1_PickPlaceCylinder_Dataset_Sim` (`6228802`) | 204 | Unitree_G1_Gripper | UNKNOWN / **simulated** / UNVERIFIED | 카드에 unitree_sim_isaaclab 수집 명시 |
-| 11 | `G1_Dex1_StackRygBlock_Dataset_Sim` (`7227bbf`) | 204 | Unitree_G1_Dex1_Sim | UNKNOWN / **simulated** / UNVERIFIED | 동일 |
-| 12 | `G1_Dex1_PickPlaceRedBlock_Dataset_Sim` (`77684d6`) | 216 | Unitree_G1_Gripper | UNKNOWN / unknown / UNVERIFIED | 이름의 `_Sim`만 근거, 카드에 시뮬레이터 미기재 |
-| 13 | ASAP 실기 rollout (arXiv:2502.01143) | — | Unitree G1 | UNKNOWN / unknown / **EVIDENCE_ONLY** | 논문은 실기 데이터 수집을 기술. 로그는 미공개 |
-| 14 | `RoboColosseum/g1-plate-into-rack` (`27b32b7`) | 100 | unitree_g1, 29관절 | UNKNOWN / unknown / UNVERIFIED | 측정 관절 위치·EE 명령 구분, 하위 작업 타임라인. 라이선스 미기재 |
-| 15 | `RoboColosseum/g1-carry-box` (`b0e24f5`) | 100 | 동일 | 동일 | 동일. 데이터 품질 검증을 통과한 147건 중 100건 선택 |
-| 16 | `RoboColosseum/g1-fold-towel` (`4450b3f`) | 100 | 동일 | 동일 | 동일 |
-| 17 | `RoboColosseum/g1-load-clothes-washing-machine` (`7a3c76b`) | 100 | 동일 | 동일 | 동일. 109건 중 100건 |
-| 18 | `RoboColosseum/g1-hang-keys` (`aa4ec57`) | 100 | 동일 | 동일 | 동일. 118건 중 100건 |
-| 19 | `RoboColosseum-25K` `fine-tune/g1-*-evals` (`92ce78c`) | 653 (26개 폴더) | unitree_g1 | UNKNOWN / unknown / UNVERIFIED | 실제 환경 정책 평가로 명시. 정책·체크포인트 식별 가능. G1은 시행별 점수 미포함. fps 30은 공칭값이라 매니페스트에는 null |
+| # | 출처 (리비전) | 에피소드 | 카드상 로봇 | 관절 범위 | 분류 | 핵심 근거·미확인 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `G1_Dex1_Assemble_Stool` (`9e760de`) | 1000 | Unitree_G1_Dex1, 7-DoF 양팔 | 상반신(팔 14 + 그리퍼) | UNKNOWN / unknown / UNVERIFIED | 선별 절차 명시. 실측 명시·에피소드별 성공 라벨 없음 |
+| 2 | `G1_Dex1_Fold_Clothes` (`f617b90`) | 1000 | Unitree_G1_Dex1 | 상반신(팔 14 + 그리퍼) | 동일 | 선별 절차 명시 |
+| 3 | `G1_Brainco_Make_Sandwich` (`e396c49`) | 1000 | Unitree_G1_Brainco | 상반신(팔 14 + 손 12) | 동일 | 선별 절차 명시 |
+| 4 | `G1_Dex3_BlockStacking_Dataset` (`57faa2c`) | 301 | Unitree_G1, 3지 손 | 상반신(팔 14 + 손 14) | UNKNOWN / unknown / UNVERIFIED | 작업 목표만 명시, 선별·성공 정보 없음 |
+| 5 | `G1_Brainco_GraspOreo_Dataset` (`ad16b54`) | 201 | Unitree_G1_Brainco | 상반신(팔 14 + 손 12) | 동일 | 작업 설명 없음 |
+| 6 | `G1_WBT_Inspire_Put_Sink_Towel` (`dc6c87a`) | 100 | unitree_g1_inspire, 전신 | 전신 29 | 동일 | 전신 29관절, 손목 순서가 URDF와 다름 |
+| 7 | `G1_WBT_Brainco_Collect_Plates_Into_Dishwasher` (`fa3ebd4`) | 300 | unitree_g1_brainco | 전신 29 | 동일 | 동일 |
+| 8 | `G1_WBT_Dex1_Put_Clothes_into_Washing_Machine` (`9f160f0`) | 154 | unitree_g1_dex1 | 전신 29 | 동일 | 동일 |
+| 9 | `G1_WBT_SMPL_Inspire_Wipe_Toilet_With_Towel` (`8280fcc`) | 70 | unitree_g1_inspire | 전신 29(이름 `q_*`) | 동일 | 관절 이름 `q_0..` 순서 미선언, 인간 SMPL 기준 동작 포함 |
+| 10 | `G1_Dex1_PickPlaceCylinder_Dataset_Sim` (`6228802`) | 204 | Unitree_G1_Gripper | 상반신 | UNKNOWN / **simulated** / UNVERIFIED | 카드에 unitree_sim_isaaclab 수집 명시 |
+| 11 | `G1_Dex1_StackRygBlock_Dataset_Sim` (`7227bbf`) | 204 | Unitree_G1_Dex1_Sim | 상반신 | UNKNOWN / **simulated** / UNVERIFIED | 동일 |
+| 12 | `G1_Dex1_PickPlaceRedBlock_Dataset_Sim` (`77684d6`) | 216 | Unitree_G1_Gripper | 상반신 | UNKNOWN / unknown / UNVERIFIED | 이름의 `_Sim`만 근거, 카드에 시뮬레이터 미기재 |
+| 13 | ASAP 실기 rollout (arXiv:2502.01143) | — | Unitree G1 | — | UNKNOWN / unknown / **EVIDENCE_ONLY** | 논문은 실기 데이터 수집을 기술. 로그는 미공개 |
+| 14 | `RoboColosseum/g1-plate-into-rack` (`27b32b7`) | 100 | unitree_g1, 29관절 | 전신 29 | UNKNOWN / unknown / UNVERIFIED | 측정 관절 위치·EE 명령 구분, 하위 작업 타임라인. 라이선스 미기재 |
+| 15 | `RoboColosseum/g1-carry-box` (`b0e24f5`) | 100 | 동일 | 전신 29 | 동일 | 동일. 데이터 품질 검증을 통과한 147건 중 100건 선택 |
+| 16 | `RoboColosseum/g1-fold-towel` (`4450b3f`) | 100 | 동일 | 전신 29 | 동일 | 동일 |
+| 17 | `RoboColosseum/g1-load-clothes-washing-machine` (`7a3c76b`) | 100 | 동일 | 전신 29 | 동일 | 동일. 109건 중 100건 |
+| 18 | `RoboColosseum/g1-hang-keys` (`aa4ec57`) | 100 | 동일 | 전신 29 | 동일 | 동일. 118건 중 100건 |
+| 19 | `RoboColosseum-25K` `fine-tune/g1-*-evals` (`92ce78c`) | 653 (26개 폴더) | unitree_g1 | 29(이름 미선언) | UNKNOWN / unknown / UNVERIFIED | 실제 환경 정책 평가로 명시. 정책·체크포인트 식별 가능. G1은 시행별 점수 미포함. fps 30은 공칭값이라 매니페스트에는 null |
+| 20 | `G1_WBT_Brainco_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher` (`6255fb9`) | 200 | unitree_g1_brainco | 전신 29 | UNKNOWN / unknown / UNVERIFIED | WBT. 카드에 실측·선별·성공 정보 없음. 손목 순서가 URDF와 다름 |
+| 21 | `G1_WBT_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher` (`56e2888`) | 374 | unitree_g1_inspire | 전신 29 | UNKNOWN / unknown / UNVERIFIED | WBT. 카드에 실측·선별·성공 정보 없음. 손목 순서가 URDF와 다름 |
+| 22 | `G1_WBT_SMPL_Brainco_Clothes_To_Basket_And_Carry_Basket_To_Cabinet` (`6450995`) | 70 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 23 | `G1_WBT_SMPL_Brainco_Fetch_Box_To_Trolley` (`3d67835`) | 180 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 24 | `G1_WBT_SMPL_Brainco_Move_Clearing_Box_To_Dishwasher_Side` (`e6583b8`) | 70 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 25 | `G1_WBT_SMPL_Brainco_Move_The_Box_To_The_Shelf` (`bec41ec`) | 270 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 26 | `G1_WBT_SMPL_Brainco_Parcel_From_Ground_To_Conveyor_Belt` (`9268ed7`) | 80 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 27 | `G1_WBT_SMPL_Brainco_Pick_Up_The_Parcel_On_The_Ground_And_Place_It_On_The_Conveyor_Belt` (`8458c2e`) | — | — | 미확인 | UNKNOWN / unknown / UNVERIFIED | 카드 404, `meta/info.json` 없음, 라이선스 태그 없음 |
+| 28 | `G1_WBT_SMPL_Brainco_Replace_Trash_Bag_And_Carry_To_Outdoor_Bin` (`482b126`) | 140 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 29 | `G1_WBT_SMPL_Brainco_Transfer_Hazard_Box` (`b62f3ee`) | 50 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 30 | `G1_WBT_SMPL_Brainco_Walk_Around_Bed_Smooth_Comforter_One_Side` (`f9925d6`) | 70 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 31 | `G1_WBT_SMPL_Brainco_Walk_To_Cabinet_Throw_Bottle_To_Trash_Close_Cabinet_Door` (`08eea3c`) | 60 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 32 | `G1_WBT_SMPL_Brainco_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher` (`8896fdb`) | 200 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 33 | `G1_WBT_SMPL_Brainco_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0` (`b53e4a3`) | 200 | unitree_g1_brainco | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 34 | `G1_WBT_SMPL_Inspire_Walk_Sink_Pick_Cup_Put_Dishwasher_Close_Door` (`ae95dce`) | 70 | unitree_g1_inspire | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 35 | `G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher` (`e93531d`) | 400 | unitree_g1_inspire | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 36 | `G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0` (`8d9600f`) | 400 | unitree_g1_inspire | 전신 29(이름 `q_*`) | UNKNOWN / unknown / UNVERIFIED | WBT_SMPL. 카드에 실측·선별·성공 정보 없음 |
+| 37 | `nepyope/unitree_box_move_blue_full` (`7cbc461`) | 550 | unitree_g1 | 전신 29 | UNKNOWN / unknown / UNVERIFIED | "파란 상자를 테이블 사이로 왕복". action은 팔 14 + 조이스틱 4(이동 명령). 카드에 수집 환경·성공 정보 없음. 개인 업로드 |
+| 38 | `skyzos/Humanoid-Everyday-G1` (`86b38ff`) | 4064 | g1 | 다리·허리 15 + 팔 14 + 손 14 | UNKNOWN / unknown / UNVERIFIED | Humanoid Everyday(arXiv:2510.08807, 실제 G1 원격조작)의 LeRobot 사본. 카드·라이선스 없음. 성공 필드 없음(`next.done`만) |
+| 39 | `Pierezza/g1-arena-box0607c` (`cdca695`) | 247 | unitree_g1 | 전신 29 + 손 14 | **SIM_SUCCESS** / simulated / UNVERIFIED | Isaac Lab Arena 상자 집어 옮기기. 모든 데모가 성공 판정 통과(카드) |
+| 40 | `nvidia/g1_locomanip_dataset` (`558da5b`) | — | — | 미확인(zip 1개) | **SIM_SUCCESS** / simulated / UNVERIFIED | Isaac Lab 합성 이동 조작. 성공 에피소드만 수록(카드) |
 
 시뮬레이션 행이 `SIM_SUCCESS`가 아닌 `UNKNOWN`인 이유: 계약상 `SIM_SUCCESS`는 `outcome=SUCCESS`와 성공 근거가
 필요한데, 에피소드별 성공 정보가 없습니다. 계약에는 "시뮬, 결과 미확인" 범주가 따로 없어
@@ -209,6 +235,43 @@
   - 다리·허리·머리는 데이터에 없습니다.
 - **한계:** 부호는 코드 경로와 값 범위로 확인했고, 실제 동작 보정 시험은 하지 않았습니다.
 
+### 5.8 전신 관절 데이터 확인
+
+"WBT"는 Unitree의 전신 원격조작(Whole-Body Teleoperation) 계열입니다. 출처별로 `observation.state`에 다리·허리 관절이 있는지 확인했습니다.
+
+| 출처 | 관절 범위 | 비고 |
+| --- | --- | --- |
+| Unitree `G1_Dex1_*`, `G1_Dex3_*`, `G1_Brainco_*` (171개, 선별 3종 포함) | **상반신만**: 팔 14 + 그리퍼 2 / 손 12~14 | 다리·허리·베이스 없음. 표본 6개와 관절 매핑 초안도 이 범위입니다 |
+| Unitree `G1_WBT_*` (59개) | **전신**: 다리 12 + 허리 3 + 팔 14 + 손, 베이스 자세 | 관절 이름 있음. 손목 순서 yaw→roll→pitch(URDF와 다름) |
+| Unitree `G1_WBT_SMPL_*` (232개) | **전신**: 루트 7 + 29관절(`q_0..q_35`) + 손 | 관절 순서 미선언 |
+| RoboColosseum G1 시연 5종 | **전신 29** (측정 관절 위치, URDF 순서) | 라이선스 미기재 |
+| RoboColosseum-25K G1 평가 | 29 (이름 미선언), 속도 29 | 점수 미포함 |
+| `nepyope/unitree_box_move_blue_full` | **전신 29** | action은 팔 14 + 조이스틱 4 |
+| `skyzos/Humanoid-Everyday-G1` | 다리·허리 15 + 팔 14 + 손 14 | 카드·라이선스 없음 |
+
+결론: 전신 관절이 필요하면 선별 3종은 쓸 수 없습니다. 전신 후보 중 선별·성공 근거가 가장 많은 것은 RoboColosseum 시연이고(측정·명령 구분, 하위 작업 타임라인, 품질 검증 기록), 그다음이 Unitree WBT 계열입니다(규모가 크지만 실측·성공 정보 없음).
+
+### 5.9 상자 운반·걷기 후보 (추가 조사)
+
+- **상자 운반**
+  - RoboColosseum `g1-carry-box`(4절 15번): 로봇 "Charlie"의 주석 시연 100개, 전신 29관절. 시작부터 "end"까지 주석 구간이며 데이터 품질 검증만 있습니다.
+  - RoboColosseum-25K `g1-carry-box-*-evals`: 실제 환경 정책 평가지만 G1 점수가 없습니다.
+  - `nepyope/unitree_box_move_blue_full`(4절 37번): 550 에피소드, 작업 "move blue box back and forth between tables". 이동은 조이스틱 명령으로 보입니다. 수집 환경·성공 정보 없음.
+  - Unitree `G1_WBT_SMPL_*` 상자·소포·운반 계열 8개(4절 22~29번): 카드에 실측·성공 정보 없음.
+  - 시뮬레이션: `Pierezza/g1-arena-box0607c`(Isaac Lab Arena, 247개 모두 성공 판정 통과), `nvidia/g1_locomanip_dataset`(Isaac Lab 합성, 성공만 수록) → `SIM_SUCCESS`.
+- **걷기**
+  - 걷기만 하는 실측 G1 데이터는 찾지 못했습니다.
+  - 걷기가 포함된 작업: Unitree `*_Walk_*` 계열(4절), Humanoid Everyday의 이동 조작 범주([arXiv:2510.08807](https://arxiv.org/abs/2510.08807), 실제 G1 원격조작, 에피소드별 성공 라벨 없음).
+  - 걷기 모션 자체는 사람 모션캡처 리타게팅 자료뿐입니다(예: `Motion247/Motion247`, `openhe/g1-retargeted-motions`, `experientialtech/g1-moves`). 로봇 기록이 아니므로 매니페스트에 넣지 않았습니다.
+- `l2aggle/teleop_demo_data`(TrajBooster)는 실제 원격조작 4개 작업이지만 상자·걷기가 아니어서 제외했습니다. `CreeperZ/G1`은 HTTP 401로 확인하지 못했습니다.
+
+### 5.10 Hugging Face LeRobot 허브의 성공 데이터
+
+- LeRobot 태그 데이터셋 1,097개 중 979개의 `meta/info.json`을 읽었고, G1 관련은 933개였습니다.
+- 성공과 관련된 필드가 있는 G1 데이터셋은 12개였습니다. 다만 `next.done`은 에피소드 끝 표시일 뿐 성공을 뜻하지 않습니다.
+- 성공이 명시된 G1 데이터는 모두 **시뮬레이션**이었습니다: `Pierezza/g1-arena-box*`(상자, 전신), `raresense/g1_pick_place`, `dhruv1672/crossbot-g1-tray-delivery-rgbd`(`label.episode.success`), `kiteml/g1-sonic-tables-apple*`, `hiwe0305/denso-hackrathon-g1-pick-and-place`.
+- 실제 로봇 G1 데이터 중 에피소드별 성공 필드가 있는 것은 찾지 못했습니다. 따라서 LeRobot 허브에서는 **시뮬레이션 성공(`SIM_SUCCESS`)은 가져올 수 있지만, 실측 성공(`REAL_G1_SUCCESS`)은 바로 가져올 수 없습니다.**
+
 ## 6. 라이선스 판정
 
 Unitree 공식 G1 데이터셋 461개(카드 404 1개 제외)는 Hugging Face 태그와 카드 머리말이 `apache-2.0`입니다.
@@ -243,6 +306,7 @@ ASAP 실기 로그는 미공개라 판정 대상이 아닙니다(코드는 MIT).
 | 관절 매핑 미승인, WBT 손목 순서 불일치 | 매핑 오류 위험 | 선별 3종 팔 매핑 초안(5.7절)을 팀원 3이 검토. WBT 계열은 원본 순서 확인 후 별도 매핑 |
 | RoboColosseum G1 시행별 점수 미포함 | 실제 환경 평가 653건의 성공·실패 판정 불가 | 제공자에게 G1 점수 공개 여부 문의(HF discussion) 후 회신 기록 |
 | RoboColosseum 시연 라이선스 미기재 | 시연 5종 사용 범위 미확정 | 제공자 확인 또는 팀 승인 전까지 메타데이터 검토로 한정 |
+| 선별 3종이 상반신만 기록 | 전신 관절 요구를 충족하지 못함 | 전신 후보(RoboColosseum 시연, Unitree WBT 계열)에서 표본 확인 승인을 받아 같은 절차로 확인 |
 | 공통 계약 DRAFT | 결과가 임시 기준 | C01 승인 후 매니페스트 재검증 |
 
 ## 8. 협업 확인 요청
