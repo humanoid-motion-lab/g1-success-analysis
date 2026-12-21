@@ -9262,10 +9262,10 @@
         "auto_all_pass": "True"
       }
     ],
-    "human_review": "9/10 by team member 2 on 2026-12-18; mncai episode 36 FAILURE (missed grasp before picking up the bag)",
+    "human_review": "9/10 by team member 2 on 2026-12-18; mncai episode 36 FAILURE (missed grasp before picking up the bag). Additional mncai samples 3, 37, 38, 52, 77 reviewed by team member 2: 5/5 SUCCESS (run S01-20261218-mncai-resample)",
     "decision": {
       "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1": "REAL_G1_SUCCESS (all 105 episodes, dataset level)",
-      "mncai/G1_Dex3_Trash_LocoManipulation": "UNKNOWN for episodes 0-80 (REAL_G1_SUCCESS withdrawn 2026-12-18: sample 36 failed; full review or exclusion pending); 81-117 UNKNOWN (failure-and-recovery)"
+      "mncai/G1_Dex3_Trash_LocoManipulation": "REAL_G1_SUCCESS for episodes 0-80 except 36 (decided by team member 2 on 2026-12-21 after 9/10 samples passed); episode 36 REAL_G1_FAILURE (missed grasp); 81-117 UNKNOWN (failure-and-recovery)"
     },
     "files": {
       "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1@2feff19:data/chunk-000/episode_000000.parquet": {
@@ -9349,7 +9349,21 @@
         "bytes": 14747239
       }
     },
-    "episode_labels_sha256": "f843d46b67468b7971c03247d21dfd51b948c7d1d7502b9f373e4452ed83b28d"
+    "episode_labels_sha256": "f843d46b67468b7971c03247d21dfd51b948c7d1d7502b9f373e4452ed83b28d",
+    "mncai_resample": {
+      "run_id": "S01-20261218-mncai-resample",
+      "episodes": [
+        3,
+        37,
+        38,
+        52,
+        77
+      ],
+      "rule": "random.Random(20261218).sample(sorted(set(range(81)) - {0, 1, 36, 75, 80}), 5)",
+      "auto_checks": "5/5 PASS",
+      "human_review": "5/5 SUCCESS by team member 2",
+      "episode_labels_sha256": "40da795d507d0530fd6b84508cf2808b3e12c20872f0d3306f1f5bc902036d93"
+    }
   },
   "wholebody_search2": {
     "run_id": "S01-20261218-wholebody-search2",
