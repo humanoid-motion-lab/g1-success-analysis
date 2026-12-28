@@ -9265,7 +9265,7 @@
     "human_review": "9/10 by team member 2 on 2026-12-18; mncai episode 36 FAILURE (missed grasp before picking up the bag). Additional mncai samples 3, 37, 38, 52, 77 reviewed by team member 2: 5/5 SUCCESS (run S01-20261218-mncai-resample)",
     "decision": {
       "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1": "REAL_G1_SUCCESS (all 105 episodes, dataset level)",
-      "mncai/G1_Dex3_Trash_LocoManipulation": "REAL_G1_SUCCESS for episodes 0-80 except 36 (decided by team member 2 on 2026-12-21 after 9/10 samples passed); episode 36 REAL_G1_FAILURE (missed grasp); 81-117 UNKNOWN (failure-and-recovery)"
+      "mncai/G1_Dex3_Trash_LocoManipulation": "REAL_G1_SUCCESS for episodes 0-80 except 6, 7, 24, 36, 53, 73, 76 = 74 episodes (team member 2: 2026-12-21 after 9/10 samples passed, then full review of the 8 re-grasp-flagged episodes, run S01-20261221-mncai-regrasp: 6 FAILURE, 32 SUCCESS, 56 SUCCESS as a recovery exception on 2026-12-22); episodes 6, 7, 24, 36, 53, 73, 76 REAL_G1_FAILURE (missed grasp or drop); 81-117 UNKNOWN (failure-and-recovery)"
     },
     "files": {
       "cloudwalk-research/gr00t-g1-grab-bottle-right-hand-105ep-v1@2feff19:data/chunk-000/episode_000000.parquet": {
