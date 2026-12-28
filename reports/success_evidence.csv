@@ -376,7 +376,9 @@ S01-20261223-upper-overlap,18-usb,G1_Dex1_DisconnectEthernet,941,VERDICT_ONLY,,
 S01-20261223-upper-overlap,18-usb,G1_Dex1_Connect_The_Network_Port,46,VERDICT_ONLY,,
 S01-20261223-upper-overlap,18-usb,G1_Dex1_Connect_The_Network_Port,97,VERDICT_ONLY,,
 S01-20261223-upper-overlap,18-usb,G1_Dex1_Connect_The_Network_Port,252,VERDICT_ONLY,,
+S01-20261223-upper-overlap,19-squeeze,G1_Dex1_Squeeze_Dish_Soap,46,OUTCOME_UNSEEN,,펌프를 누르고 그릇을 놓았으나 세제 배출 여부는 영상에서 명확하지 않음.
 S01-20261223-upper-overlap,19-squeeze,G1_Dex1_Squeeze_Dish_Soap,97,VERDICT_ONLY,,
+S01-20261223-upper-overlap,19-squeeze,G1_Dex1_Squeeze_Dish_Soap,252,OUTCOME_UNSEEN,,펌프를 누르고 그릇을 놓았으나 세제 배출 여부는 영상에서 명확하지 않음.
 S01-20261223-upper-overlap,19-squeeze,Humanoid-Everyday-G1,3949,OUTCOME_UNSEEN,,손이 화면 밖에 있어 일부 구간의 쥐기·놓기와 세제 배출 여부는 확인하기 어려움.
 S01-20261223-upper-overlap,19-squeeze,Humanoid-Everyday-G1,3956,OUTCOME_UNSEEN,,초기 손 동작은 화면 밖이고 펌프 배출 여부도 확인되지 않아 미판정.
 S01-20261223-upper-overlap,19-squeeze,Humanoid-Everyday-G1,3975,OUTCOME_UNSEEN,,S01~S05 손 동작은 화면 밖이라 미확인. 펌프 배출 여부도 확인되지 않아 미판정.
