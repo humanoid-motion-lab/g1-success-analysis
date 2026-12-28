@@ -1,0 +1,384 @@
+run,page,dataset,episode,evidence_class,flags,note
+S01-20261218-mncai-resample,mncai-resample,G1_Dex3_Trash_LocoManipulation,3,END_SEEN,dataset_accepted_by_sample,한 번에 쥐고(헛손질 없음) 운반해 바구니에 넣음. 팀원 2 영상 검수
+S01-20261218-mncai-resample,mncai-resample,G1_Dex3_Trash_LocoManipulation,37,END_SEEN,dataset_accepted_by_sample,한 번에 쥐고(헛손질 없음) 운반해 바구니에 넣음. 팀원 2 영상 검수
+S01-20261218-mncai-resample,mncai-resample,G1_Dex3_Trash_LocoManipulation,38,END_SEEN,dataset_accepted_by_sample,한 번에 쥐고(헛손질 없음) 운반해 바구니에 넣음. 팀원 2 영상 검수
+S01-20261218-mncai-resample,mncai-resample,G1_Dex3_Trash_LocoManipulation,52,END_SEEN,dataset_accepted_by_sample,한 번에 쥐고(헛손질 없음) 운반해 바구니에 넣음. 팀원 2 영상 검수
+S01-20261218-mncai-resample,mncai-resample,G1_Dex3_Trash_LocoManipulation,77,END_SEEN,dataset_accepted_by_sample,한 번에 쥐고(헛손질 없음) 운반해 바구니에 넣음. 팀원 2 영상 검수
+S01-20261218-wholebody-review,wholebody-review,G1_Dex3_Trash_LocoManipulation,0,END_SEEN,dataset_accepted_by_sample,봉투로 걸어가 무릎 꿇고 집은 뒤 돌아서 바구니에 넣음. 마지막 장면에 봉투가 바구니 안
+S01-20261218-wholebody-review,wholebody-review,G1_Dex3_Trash_LocoManipulation,1,END_SEEN,dataset_accepted_by_sample,같은 흐름. 마지막 장면에 봉투가 바구니 안
+S01-20261218-wholebody-review,wholebody-review,G1_Dex3_Trash_LocoManipulation,75,END_SEEN,dataset_accepted_by_sample,같은 흐름. 마지막 장면에 봉투가 바구니 안
+S01-20261218-wholebody-review,wholebody-review,G1_Dex3_Trash_LocoManipulation,80,END_SEEN,dataset_accepted_by_sample,같은 흐름. 마지막 장면에 봉투가 바구니 안. 3번째 컷 위쪽에 살색 물체가 일부 보임(사람 신체 여부 확인 필요)
+S01-20261218-wholebody-review,wholebody-review,gr00t-g1-grab-bottle-right-hand-105ep-v1,0,END_SEEN,dataset_accepted_by_sample,마지막 장면에서 오른손이 병을 쥐고 테이블 위로 들어 올림
+S01-20261218-wholebody-review,wholebody-review,gr00t-g1-grab-bottle-right-hand-105ep-v1,1,END_SEEN,dataset_accepted_by_sample,마지막 장면에서 병을 쥐고 들어 올림
+S01-20261218-wholebody-review,wholebody-review,gr00t-g1-grab-bottle-right-hand-105ep-v1,3,END_SEEN,dataset_accepted_by_sample,마지막 장면에서 병을 쥐고 화면 위쪽으로 들어 올림
+S01-20261218-wholebody-review,wholebody-review,gr00t-g1-grab-bottle-right-hand-105ep-v1,51,END_SEEN,dataset_accepted_by_sample,다른 조명의 테이블. 마지막 프레임에서 병을 쥐고 테이블 위로 들어 올림
+S01-20261218-wholebody-review,wholebody-review,gr00t-g1-grab-bottle-right-hand-105ep-v1,104,END_SEEN,dataset_accepted_by_sample,병이 테이블 오른쪽 끝. 마지막 프레임에서 병을 쥐고 들어 올림
+S01-20261221-115ep-sample,115ep-sample,gr00t-g1-grab-bottle-right-hand-worst-positions-empty-115ep-v3,6,VERDICT_ONLY,,
+S01-20261221-115ep-sample,115ep-sample,gr00t-g1-grab-bottle-right-hand-worst-positions-empty-115ep-v3,9,VERDICT_ONLY,,
+S01-20261221-mncai-regrasp,mncai-regrasp,G1_Dex3_Trash_LocoManipulation,32,VERDICT_ONLY,,
+S01-20261221-mncai-regrasp,mncai-regrasp,G1_Dex3_Trash_LocoManipulation,56,RECOVERY,,놓침 12.5s (드롭 후 다시 잡아 완료한 회복 시연; 팀장 의견에 따라 2026-12-22 성공으로 재판정. 이전 판정 FAILURE 2026-12-21)
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,3,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,8,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,13,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,14,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,16,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,18,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,28,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,29,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,30,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,33,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,34,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,35,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,36,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,37,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,39,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,43,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,44,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,45,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,47,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,49,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,50,RECOVERY,,헛손질 12.5s
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,51,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,53,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,54,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,55,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,56,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,57,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,59,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,62,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,87,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,88,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,89,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,90,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,92,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,93,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,94,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,95,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,96,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,97,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,98,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,99,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,100,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,101,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,103,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,108,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,109,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,110,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,111,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,112,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,113,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,116,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,117,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,118,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,119,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,120,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,121,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,122,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,124,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,125,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,133,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,136,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,166,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,167,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,169,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,172,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,173,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,175,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,178,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,180,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,181,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,182,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,184,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,185,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,186,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,187,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,188,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,190,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,191,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,192,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,193,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,194,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,196,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,197,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,198,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,199,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,200,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,202,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,204,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,206,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,211,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,258,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,260,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,261,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,262,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,263,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,264,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,265,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,266,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,268,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,269,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,270,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,271,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,272,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,273,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,274,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,275,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,276,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,277,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,280,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,282,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,283,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,284,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,286,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,287,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,288,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,290,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,292,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,293,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,294,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,295,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,297,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,298,VERDICT_ONLY,,
+S01-20261221-wbt-review,1-pillow,G1_WBT_Brainco_Pickup_Pillow,299,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,0,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,1,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,3,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,6,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,7,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,8,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,9,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,11,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,12,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,14,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,16,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,17,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,18,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,19,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,20,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,21,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,23,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,24,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,25,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,26,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,30,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,31,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,33,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,34,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,37,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,38,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,39,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,40,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,43,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,44,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,45,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,46,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,47,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,48,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,49,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,50,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,52,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,57,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,58,VERDICT_ONLY,,
+S01-20261221-wbt-review,2-tidy-bed,G1_WBT_Brainco_Tidy_The_Bed,59,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,1-wheelchair,G1_WBT_Inspire_Push_Wheelchair,31,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,1-wheelchair,G1_WBT_Inspire_Push_Wheelchair,59,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,1-wheelchair,G1_WBT_Inspire_Push_Wheelchair,151,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,2-sickbed,G1_WBT_Brainco_Adjust_Sickbed,23,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,2-sickbed,G1_WBT_Brainco_Adjust_Sickbed,48,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,2-sickbed,G1_WBT_Brainco_Adjust_Sickbed,142,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,169,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,1158,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,2110,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,2124,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,2669,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,2676,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,2695,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,2709,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,2716,END_SEEN_PARTIAL,,오른손으로 트레이를 당김; 쥠 여부는 불명확
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,2735,END_SEEN_PARTIAL,,오른손으로 트레이를 당김; 쥠 여부는 불명확
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3149,OUTCOME_UNSEEN,,주전자를 왼손으로 들어 컵 위에 기울였으나 물 흐름과 컵 안은 가려져 확인하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3156,OUTCOME_UNSEEN,,주전자를 왼손으로 들어 컵 위에 기울였으나 물 흐름은 확인하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3175,OUTCOME_UNSEEN,,주전자를 왼손으로 들어 컵 위에 기울였으나 물 흐름과 컵 유입 여부는 확인하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3189,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3196,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3215,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3309,OUTCOME_UNSEEN,,포트 전원 상태는 영상에서 확인하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3316,OUTCOME_UNSEEN,,포트 전원 상태는 영상에서 확인하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3335,OUTCOME_UNSEEN,,포트 하단에 접촉했으나 전원 상태는 영상에서 확인하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3349,OUTCOME_UNSEEN,,스위치 쪽에 접촉했으나 조명이 켜졌는지는 영상에서 확인하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3356,OUTCOME_UNSEEN,,접촉부 일부가 화면 가장자리에 가려지고 조명 상태도 확인하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3375,OUTCOME_UNSEEN,,스위치 접촉과 조명 점등 여부를 영상만으로 확정하기 어려움
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3387,OUTCOME_UNSEEN,,버튼 접촉은 손에 가려지고 게이트 개방 여부는 화면에 보이지 않음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3388,OUTCOME_UNSEEN,,버튼 접촉이 손에 가려지며 게이트 개방 여부는 화면에 보이지 않음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3389,OUTCOME_UNSEEN,,버튼 접촉이 손에 가려지며 게이트 개방 여부는 화면에 보이지 않음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3390,OUTCOME_UNSEEN,,10.3초 클립 분리 확인; 최종 스트랩 회수는 화면 밖이라 판정 보류
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3391,OUTCOME_UNSEEN,,10.3초 클립 분리 확인; 최종 스트랩 회수는 화면 밖이라 판정 보류
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3393,END_SEEN,,양손으로 의자를 당겨 위치 이동 확인
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3394,END_SEEN,,왼손으로 의자를 잡아 앞으로 당김
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3395,TASK_MISMATCH,,의자 대신 커피 머신 상단을 오른손으로 조작하며 의자를 당기는 동작은 보이지 않음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3396,END_SEEN,,양손으로 의자를 밀어 책상 아래로 넣음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3397,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3398,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3399,END_REVERTED,,의자가 회전한 뒤 일부 되돌아감
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3400,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3401,END_REVERTED,,의자가 회전한 뒤 거의 원래 방향으로 되돌아감
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3402,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3403,VERDICT_ONLY,,
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3404,TASK_MISMATCH,,영상은 의자에 접근해 잡고 움직이는 장면으로 커피머신과 뚜껑 조작이 보이지 않음 (작업명 불일치)
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3405,END_SEEN,,왼손으로 버튼을 눌러 약 17초에 점등
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3406,END_SEEN,,왼손으로 버튼을 눌러 약 12.5초에 점등
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3407,END_SEEN,,왼손으로 버튼을 눌러 약 25초에 점등
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3408,END_SEEN,,왼손으로 소화기함 문을 닫음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3409,END_SEEN,,왼손으로 소화기함 문을 밀어 닫음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3410,END_SEEN,,왼손으로 소화기함 문을 밀어 닫음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3411,END_SEEN,,오른손으로 소화기함 문을 당겨 열고 놓음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3412,END_SEEN,,오른손으로 소화기함 문을 당겨 열고 놓음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3413,END_SEEN,,오른손으로 소화기함 문을 당겨 열고 놓음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3414,END_SEEN,,왼손으로 의자를 잡아 당겨 꺼냄
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3415,END_SEEN,,왼손으로 의자를 잡아 당겨 꺼냄
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3416,END_SEEN,,왼손으로 의자를 잡아 당겨 꺼냄
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3425,END_SEEN,,왼손으로 캐비닛 문을 밀어 닫음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3432,END_SEEN,,왼손으로 캐비닛 문을 밀어 닫음
+S01-20261222-diverse-autocheck,3-he-locomanip,Humanoid-Everyday-G1,3451,END_SEEN,,열린 캐비닛 문을 왼손으로 밀어 닫음
+S01-20261223-upper-overlap,01-pour,Humanoid-Everyday-G1,1083,OUTCOME_UNSEEN,,오른손으로 주전자를 들어 컵 위에서 기울인 뒤 약 21초에 내려놓음. 물줄기와 컵 수위 변화가 뚜렷하지 않아 실제 유입 여s부는 확인 불가.
+S01-20261223-upper-overlap,01-pour,Humanoid-Everyday-G1,1090,OUTCOME_UNSEEN,,오른손으로 주전자를 들어 9~10초 컵 위에서 기울인 뒤 복귀. 왼손 반복 신호는 물체 접촉이 없어 통합. 물줄기와 수위 변화 불명확.
+S01-20261223-upper-overlap,01-pour,Humanoid-Everyday-G1,1109,OUTCOME_UNSEEN,,오른손으로 주전자를 들어 6~9초 컵 위로 기울임. 주둥이가 컵을 가려 실제 물 유입은 확인하기 어려움.
+S01-20261223-upper-overlap,01-pour,Humanoid-Everyday-G1,1123,OUTCOME_UNSEEN,excluded_duplicate,컵 위에서 기울인 주전자를 13.5~17.3초 대체로 유지 후 재조정하고 내려놓음. 물줄기나 수위 변화가 불명확함.
+S01-20261223-upper-overlap,01-pour,Humanoid-Everyday-G1,1130,OUTCOME_UNSEEN,excluded_duplicate,오른손으로 주전자를 들어 9~10초 컵 위에서 기울인 뒤 복귀. 왼손 반복 신호는 물체 접촉이 없어 통합. 물줄기와 수위 변화 불명확.
+S01-20261223-upper-overlap,01-pour,Humanoid-Everyday-G1,1149,OUTCOME_UNSEEN,excluded_duplicate,오른손으로 주전자를 들어 6~9초 컵 위로 기울임. 주둥이가 컵을 가려 실제 물 유입은 확인하기 어려움.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Pour_Drink,98,END_SEEN,assisted,25.5~26.5초 사람이 잔을 잡아 줌. 이후 로봇이 잔을 세우고 왼손으로 붉은 음료를 부어 잔에 채움. 사람 보조 포함.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Pour_Drink,199,END_SEEN,,오른손으로 뚜껑을 돌려 분리하고 잔을 세움. 29~31초 왼손 병에서 갈색 음료가 흘러 잔에 차는 모습 확인.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Pour_Drink,516,END_SEEN,,처음에 사람 손이 화면에 보임. 로봇이 뚜껑을 분리하고 잔을 세운 뒤 37~40초 노란 음료가 잔에 차는 모습 확인.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Pour_From_Bottle,47,END_SEEN,,왼손으로 작은 용기를 준비한 뒤 오른손으로 큰 병을 기울임. 26~32초 노란 액체가 작은 용기에 차고 병을 다시 세움.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Pour_From_Bottle,98,END_SEEN,,오른손으로 병을 들어 기울이고 15~19초 작은 용기 안에 노란 액체가 차는 모습 확인. 이후 오른쪽으로 병을 옮김.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Pour_From_Bottle,253,END_SEEN,,왼손으로 용기를 정돈하고 오른손으로 큰 병을 기울임. 21~24초 작은 용기 쪽으로 이어지는 물줄기와 내용물 증가 확인.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Mix_Drinks,11,END_SEEN,,두 병의 음료를 차례로 컵에 부음. 숟가락을 왼손에서 오른손으로 넘겨 70~75초 컵 안을 젓고 꺼내 놓음.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Mix_Drinks,26,END_SEEN,,두 음료를 차례로 붓고 숟가락을 양손으로 넘겨 잡음. 75~81초 오른손으로 컵 안을 젓고 숟가락을 오른쪽에 놓음.
+S01-20261223-upper-overlap,01-pour,G1_Dex1_Mix_Drinks,66,END_SEEN,,노란 음료와 분홍색 음료를 같은 컵에 차례로 부음. 숟가락을 오른손으로 받아 75~80초 컵 안을 젓고 오른쪽에 내려놓음.
+S01-20261223-upper-overlap,01-pour,G1_Dex3_Pouring_Dataset,46,MOCK,,6.60~8.47초 컵 위에서 병을 기울인 뒤 다시 세워 내려놓음. 흰 뚜껑이 닫힌 상태로 보이고 물이 나오지 않아 실제 물 붓기 기준 실패. 모의 붓기 동작은 완료.
+S01-20261223-upper-overlap,01-pour,G1_Dex3_Pouring_Dataset,97,MOCK,,9~11초 흰 뚜껑이 닫힌 병을 컵 위에서 기울임. 물 유입이 보이지 않아 실제 붓기 기준 실패. 15.6초부터 병 위치를 조정한 뒤 놓음.
+S01-20261223-upper-overlap,01-pour,G1_Dex3_Pouring_Dataset,252,MOCK,,오른손으로 병을 집어 6~8초 컵 쪽으로 기울인 뒤 복귀. 흰 뚜껑이 닫혀 있고 물줄기가 보이지 않아 실제 물 붓기 기준 실패.
+S01-20261223-upper-overlap,02-unscrew,Humanoid-Everyday-G1,3547,END_SEEN,,왼손으로 병을 잡고 오른손으로 두 차례 다시 잡아 약 36.5초에 뚜껑 분리. 내려놓은 병이 옆으로 구름.
+S01-20261223-upper-overlap,02-unscrew,Humanoid-Everyday-G1,3554,END_SEEN,,오른손이 뚜껑에서 두 번 떨어진 뒤 다시 잡음. 약 29.5초에 분리하고 병과 뚜껑을 내려놓음.
+S01-20261223-upper-overlap,02-unscrew,Humanoid-Everyday-G1,3573,END_SEEN_PARTIAL,,약 17.6초에 뚜껑 분리. 20.4초경 병을 놓은 뒤 화면 아래로 굴러감. 낙하 여부는 확인 불가.
+S01-20261223-upper-overlap,02-unscrew,G1_Dex1_Open_Bottle_Cap,55,END_SEEN,,오프너를 오른손에 넘기고 왼손은 병을 다시 잡음. 약 14.2초에 빨간 뚜껑이 분리되고 병은 서 있음.
+S01-20261223-upper-overlap,02-unscrew,G1_Dex1_Open_Bottle_Cap,107,END_SEEN,,왼손으로 병을 다시 잡은 뒤 오른손으로 오프너를 들어 약 17초에 개봉. 병을 세워 두고 오프너를 놓음.
+S01-20261223-upper-overlap,02-unscrew,G1_Dex1_Open_Bottle_Cap,269,END_SEEN,,왼손에서 오른손으로 오프너를 넘긴 뒤 약 13초에 개봉. 오른손이 오프너를 놓고 왼손이 병을 놓음.
+S01-20261223-upper-overlap,03-plug,Humanoid-Everyday-G1,3587,END_SEEN,,오른손으로 충전기를 잡아 약 7.4초에 뽑고 멀티탭 오른쪽 탁자 위에 세워 놓음.
+S01-20261223-upper-overlap,03-plug,Humanoid-Everyday-G1,3594,END_SEEN_PARTIAL,,오른손으로 약 6.8초에 충전기를 뽑아 오른쪽에 눕혀 놓음. 왼손과 물체의 접촉은 보이지 않음.
+S01-20261223-upper-overlap,03-plug,Humanoid-Everyday-G1,3613,END_SEEN,,오른손이 충전기에 한 번 닿았다가 위치를 조정해 잡음. 약 7.6초에 뽑아 오른쪽에 놓고 손을 거둠.
+S01-20261223-upper-overlap,03-plug,G1_Dex1_PlugCharger,196,END_SEEN,,왼손으로 멀티탭을 가로로 정렬하고 오른손으로 충전기를 첫 번째 소켓에 눌러 꽂음. 양손을 뗀 뒤에도 고정됨.
+S01-20261223-upper-overlap,03-plug,G1_Dex1_PlugCharger,509,END_SEEN,,왼손으로 전선을 당긴 뒤 멀티탭을 다시 잡아 가로로 정렬함. 오른손으로 첫 번째 소켓에 충전기를 꽂고 양손을 거둠.
+S01-20261223-upper-overlap,03-plug,G1_Dex1_PlugCharger,953,END_SEEN,,오른손으로 멀티탭을 돌려 정렬하며 왼손으로 충전기를 옮김. 전선 쪽 첫 번째 소켓에 꽂은 뒤 양손을 떼도 고정됨.
+S01-20261223-upper-overlap,04-drawer,Humanoid-Everyday-G1,483,END_SEEN,,오른손으로 서랍 오른쪽 테두리를 잡고 7.6~8.6초에 당김. 손을 놓은 뒤에도 열린 상태 유지.
+S01-20261223-upper-overlap,04-drawer,Humanoid-Everyday-G1,490,END_SEEN,,오른손 위치를 맞춘 뒤 서랍을 잡아 8.3~9.13초에 당김. 손을 뗀 뒤 열린 상태로 유지됨.
+S01-20261223-upper-overlap,04-drawer,Humanoid-Everyday-G1,509,END_SEEN,,오른손으로 서랍 테두리를 잡고 앞으로 길게 당김. 약 8.3초에 손을 떼고도 서랍이 열린 상태 유지.
+S01-20261223-upper-overlap,04-drawer,Humanoid-Everyday-G1,723,END_SEEN,,오른손으로 앞면을 밀어 약 6.5초에 서랍을 닫음. 잠시 멈췄다가 팔을 거둔 뒤에도 닫힌 상태 유지.
+S01-20261223-upper-overlap,04-drawer,Humanoid-Everyday-G1,730,END_SEEN,,오른손으로 서랍을 밀어 약 5.7초에 닫음. 팔을 거두는 중 손가락이 움직이나 서랍을 다시 잡지 않음.
+S01-20261223-upper-overlap,04-drawer,Humanoid-Everyday-G1,749,END_SEEN,,오른손으로 서랍 앞면을 밀어 닫고 잠시 멈춘 뒤 손을 거둠. 서랍이 다시 열리지 않음.
+S01-20261223-upper-overlap,05-stapler,Humanoid-Everyday-G1,563,END_SEEN,,오른손으로 윗부분을 눌러 유지한 뒤 약 9.2초에 손을 뗌. 스테이플러가 다시 벌어짐.
+S01-20261223-upper-overlap,05-stapler,Humanoid-Everyday-G1,570,END_SEEN,,오른손으로 누르면서 본체가 비스듬히 돌아감. 약 7.4초에 손을 떼자 윗부분이 다시 올라옴.
+S01-20261223-upper-overlap,05-stapler,Humanoid-Everyday-G1,589,END_SEEN,,오른손으로 윗부분을 눌러 닫은 뒤 약 7.3초부터 손을 들어 올림. 윗부분이 원위치로 돌아옴.
+S01-20261223-upper-overlap,06-keyboard-mouse,Humanoid-Everyday-G1,3710,CONTACT_ONLY,,오른손으로 키보드 위에서 위치를 맞춘 뒤 하단 키를 누르고 약 7.8초에 손을 거둠.
+S01-20261223-upper-overlap,06-keyboard-mouse,Humanoid-Everyday-G1,3717,CONTACT_ONLY,,오른손 손끝을 키보드 아래쪽으로 옮겨 키를 누른 뒤 약 8.9초에 들어 올림.
+S01-20261223-upper-overlap,06-keyboard-mouse,Humanoid-Everyday-G1,3736,CONTACT_ONLY,,오른손으로 하단 키를 누른 뒤 약 6.8초에 손을 뗌. 이후 손가락 움직임은 키보드와 접촉하지 않음.
+S01-20261223-upper-overlap,06-keyboard-mouse,Humanoid-Everyday-G1,3750,CONTACT_ONLY,,휠 부근에 먼저 닿은 뒤 손끝을 옮겨 약 6.2초부터 왼쪽 버튼을 누르고 8초경 손을 뗌.
+S01-20261223-upper-overlap,06-keyboard-mouse,Humanoid-Everyday-G1,3757,CONTACT_ONLY,,오른손 손가락으로 마우스 왼쪽 버튼을 누르고 5.7초경 손을 뗌. 이후 다시 잡는 동작은 없음.
+S01-20261223-upper-overlap,06-keyboard-mouse,Humanoid-Everyday-G1,3776,CONTACT_ONLY,,오른손 손끝으로 마우스 왼쪽 버튼을 누르고 약 6.5초부터 손을 들어 거둠.
+S01-20261223-upper-overlap,07-laptop,Humanoid-Everyday-G1,84,END_SEEN,,약 3.5초에 덮개가 완전히 닫힘. 오른손을 잠시 댔다가 4.5초경 거둔 뒤에도 닫힌 상태 유지.
+S01-20261223-upper-overlap,07-laptop,Humanoid-Everyday-G1,91,END_SEEN,,오른손으로 덮개를 내려 약 3.1초에 닫음. 손끝을 잠시 얹은 뒤 손을 떼도 덮개가 다시 열리지 않음.
+S01-20261223-upper-overlap,07-laptop,Humanoid-Everyday-G1,110,END_SEEN,,오른손으로 덮개 오른쪽을 눌러 약 3.4초에 닫음. 4.2초경 손을 거둔 뒤 다시 접촉하지 않음.
+S01-20261223-upper-overlap,08-button,Humanoid-Everyday-G1,643,END_SEEN,,오른손으로 빨간 버튼을 누른 뒤 약 5.3초에 손을 떼자 버튼이 다시 올라옴.
+S01-20261223-upper-overlap,08-button,Humanoid-Everyday-G1,650,END_SEEN,,오른손 손끝이 약 3.6초에 버튼에 닿아 누르고 5초경 떨어짐. 버튼 복귀 확인.
+S01-20261223-upper-overlap,08-button,Humanoid-Everyday-G1,669,END_SEEN,,오른손으로 약 3.6초부터 버튼을 누르고 5.5초경 손을 거둠. 빨간 버튼이 원위치로 올라옴.
+S01-20261223-upper-overlap,08-button,G1_Dex1_Switch_Lamp_On,46,END_SEEN,,왼손으로 스위치를 들어 고정하고 오른손으로 눌러 5.43초에 램프가 켜짐. 내려놓은 뒤에도 켜진 상태 유지.
+S01-20261223-upper-overlap,08-button,G1_Dex1_Switch_Lamp_On,97,END_SEEN,,오른손으로 스위치를 고정하고 왼손으로 눌러 5.70초에 램프가 켜짐. 왼손부터 놓고 오른손으로 내려놓음.
+S01-20261223-upper-overlap,08-button,G1_Dex1_Switch_Lamp_On,261,END_SEEN,,양손으로 위치를 맞춘 뒤 오른손으로 눌러 7.27초에 램프가 켜짐. 스위치를 놓은 뒤에도 점등 유지.
+S01-20261223-upper-overlap,09-test-tube,G1_Dex1_ArrangeTestTubes,236,END_SEEN,,"오른손으로 두 개, 왼손으로 마지막 한 개를 옮김. 손을 뗀 뒤 세 개 모두 거치대에 세워져 있음."
+S01-20261223-upper-overlap,09-test-tube,G1_Dex1_ArrangeTestTubes,385,END_SEEN,,"오른손으로 첫 시험관을 놓았다가 다시 잡아 위치를 조정함. 두 번째는 오른손, 마지막은 왼손으로 넣어 세 개 모두 안착."
+S01-20261223-upper-overlap,09-test-tube,G1_Dex1_ArrangeTestTubes,868,END_SEEN,,오른손으로 첫 시험관을 다시 잡아 안착시킨 뒤 두 번째를 옮김. 왼손으로 마지막 시험관까지 넣고 양손을 거둠.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2151,END_SEEN,human_in_task,왼손으로 만두 인형을 받아 들었다가 사람 손바닥 위에서 놓고 빈손을 거둠.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2158,END_SEEN,human_in_task,4.47초부터 왼손으로 인형을 쥐고 옮김. 사람이 받친 뒤 손을 펴고 12.4초경 분리됨.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2177,END_SEEN,human_in_task,인형에 왼손을 뻗어 6초경 쥠. 사람 손 위에서 기다렸다가 13.93초부터 놓고 팔을 거둠.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2191,END_SEEN,human_in_task,왼손으로 도시락 가방 손잡이를 잡아 옮긴 뒤 사람에게 돌려줌. 12초경 손을 펴고 팔을 거둔 뒤 정지.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2198,END_SEEN,human_in_task,3.87초경 왼손으로 가방 손잡이를 쥠. 상대가 잡은 뒤 놓고 빈손으로 복귀함.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2217,END_SEEN,human_in_task,왼손을 뻗은 채 기다리다가 4.8초경 가방을 잡음. 10.5초부터 손잡이를 놓고 팔을 내림.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2231,END_SEEN,human_in_task,왼손을 봉지 손잡이에 넣은 뒤 5.93초경 쥠. 사람이 다시 잡자 손을 펴고 손잡이에서 빼냄.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2238,END_SEEN,human_in_task,5.23초경 왼손으로 봉지 손잡이를 잡아 잠시 유지한 뒤 옮김. 사람에게 돌려주고 빈손을 거둠.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2257,END_SEEN,human_in_task,왼손으로 봉지를 받아 옮긴 뒤 상대가 잡을 때까지 유지함. 12초경 놓은 뒤 팔을 내리고 정지.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2271,END_SEEN,human_in_task,왼손을 뻗고 잠시 기다린 뒤 휴지 심에 손가락을 넣어 쥠. 사람에게 돌려주고 손을 빼냄.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2278,END_SEEN,human_in_task,휴지 앞에서 손을 벌리고 기다리다가 6.47초경 왼손으로 잡음. 되돌려 준 뒤 손을 펴서 거둠.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2297,END_SEEN,human_in_task,휴지 심에 왼손을 맞춰 기다린 뒤 5.27초경 쥠. 상대가 받치자 10.5초부터 놓고 팔을 거둠.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2311,END_SEEN,human_in_task,세워진 삼각대 윗부분을 왼손으로 쥐고 옮김. 사람이 아래쪽을 잡은 뒤 7초경 놓고 팔을 거둠.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2318,END_SEEN,human_in_task,왼손을 삼각대에 맞춘 뒤 4.3초경 쥠. 들어서 사람에게 건네고 8초경 빈손으로 복귀 시작.
+S01-20261223-upper-overlap,10-hold,Humanoid-Everyday-G1,2337,END_SEEN,human_in_task,왼손으로 삼각대를 들어 건넴. 상대가 잡은 뒤 6.87초부터 손을 펴고 7.37초경 팔을 거둠.
+S01-20261223-upper-overlap,11-place-inside,Humanoid-Everyday-G1,1003,END_SEEN,,오른손으로 파란 큐브를 쥐고 들어 올려 가방 안에 놓음. 9.6초 이후 빈손을 거둠.
+S01-20261223-upper-overlap,11-place-inside,Humanoid-Everyday-G1,1010,END_SEEN,,오른손으로 큐브를 들어 가방 안에 넣음. 손을 펴고 빠져나올 때 다시 쥐지 않음.
+S01-20261223-upper-overlap,11-place-inside,Humanoid-Everyday-G1,1029,END_SEEN,,오른손으로 큐브를 집어 가방 안에 놓고 손을 뺌. 끝부분 손가락 움직임은 빈손 동작.
+S01-20261223-upper-overlap,11-place-inside,Humanoid-Everyday-G1,923,END_SEEN,human_in_task,사람이 건넨 공을 양손으로 받쳐 상자 위로 옮김. 6초경 두 손을 벌려 상자 안에 떨어뜨림.
+S01-20261223-upper-overlap,11-place-inside,Humanoid-Everyday-G1,930,END_SEEN,human_in_task,양손으로 공을 받아 상자 위로 내림. 5.53초부터 두 손을 벌려 공을 놓은 뒤 빈손으로 복귀함.
+S01-20261223-upper-overlap,11-place-inside,Humanoid-Everyday-G1,949,END_SEEN,human_in_task,양손으로 공을 받쳐 상자 위로 이동한 뒤 4초경 놓음. 이후 두 손을 거두고 정지.
+S01-20261223-upper-overlap,11-place-inside,G1_Dex1_Put_Items_Into_Cabinet,20,END_SEEN,,"왼쪽 위에 보라색 포장, 아래에 흰 용기 두 개를 넣고 위치를 조정함. 오른쪽 위에 인형, 아래에 그릇을 넣고 양쪽 문을 닫음."
+S01-20261223-upper-overlap,11-place-inside,G1_Dex1_Put_Items_Into_Cabinet,34,END_SEEN,,왼손으로 포장과 흰 용기 두 개를 수납한 뒤 오른손으로 인형과 그릇을 넣음. 오른쪽 문을 여러 번 조정해 닫고 양팔을 거둠.
+S01-20261223-upper-overlap,11-place-inside,G1_Dex1_Put_Items_Into_Cabinet,75,END_SEEN,,왼쪽 선반에 보라색 포장과 흰 용기 두 개를 넣고 미닫이문을 닫음. 오른손으로 인형과 금속 그릇을 차례로 수납한 뒤 문을 닫음.
+S01-20261223-upper-overlap,11-place-inside,G1_Dex1_Put_Pens_In_Box,25,END_SEEN,,왼손으로 펜 두 자루를 차례로 집어 오른손에 건넴. 오른손으로 각각 펜통에 넣고 양손을 거둠.
+S01-20261223-upper-overlap,11-place-inside,G1_Dex1_Put_Pens_In_Box,50,END_SEEN,,오른손으로 천을 치운 뒤 펜 두 자루를 각각 왼손에 넘겨 펜통에 넣음. 두 번째 인계에서 오른손을 펴고 왼손만 펜을 옮김.
+S01-20261223-upper-overlap,11-place-inside,G1_Dex1_Put_Pens_In_Box,138,END_SEEN,,첫 펜은 오른손으로 들어 올린 뒤 다시 잡아 펜통에 넣음. 두 번째 펜은 왼손에서 오른손으로 넘겨 수납함.
+S01-20261223-upper-overlap,12-rearrange,Humanoid-Everyday-G1,1431,END_SEEN,,오른손으로 작은 큐브를 들어 큰 큐브 위에 놓고 손을 거둠. 두 큐브가 쌓인 상태 유지.
+S01-20261223-upper-overlap,12-rearrange,Humanoid-Everyday-G1,1438,END_SEEN,,오른손으로 작은 큐브를 큰 큐브 위에 올림. 손을 뗀 뒤에도 위에 남아 있음.
+S01-20261223-upper-overlap,12-rearrange,Humanoid-Everyday-G1,1457,END_SEEN,,오른손으로 작은 큐브를 큰 큐브 위에 약간 비스듬히 올렸고 끝까지 유지됨. 왼손은 큐브에 닿지 않음.
+S01-20261223-upper-overlap,12-rearrange,Humanoid-Everyday-G1,1511,END_SEEN,,왼손으로 위쪽 큐브를 들어 왼쪽 탁자 위에 내려놓음. 두 큐브가 분리된 상태로 유지됨.
+S01-20261223-upper-overlap,12-rearrange,Humanoid-Everyday-G1,1518,END_SEEN,,왼손으로 작은 큐브를 들어 큰 큐브 왼쪽에 놓은 뒤 빈손을 거둠.
+S01-20261223-upper-overlap,12-rearrange,Humanoid-Everyday-G1,1537,END_SEEN,,왼손으로 위쪽 큐브를 잡고 들어 왼쪽으로 이동함. 7.4초경 놓고 팔을 거둠.
+S01-20261223-upper-overlap,12-rearrange,G1_Dex1_Organize_Desk,207,END_SEEN,,오른손으로 접시를 포개고 흰 물건을 올림. 왼손으로 안경을 케이스에 넣어 닫고 펜 두 자루를 차례로 컵에 꽂음.
+S01-20261223-upper-overlap,12-rearrange,G1_Dex1_Organize_Desk,520,END_SEEN,,왼손으로 펜 두 자루를 컵에 넣고 케이스를 당김. 오른손으로 안경을 넣고 왼손으로 뚜껑을 닫은 뒤 오른손으로 접시를 포개고 흰 물건을 올림.
+S01-20261223-upper-overlap,12-rearrange,G1_Dex1_Organize_Desk,972,END_SEEN,,왼손으로 펜을 두 번 집어 컵에 넣고 케이스를 당김. 오른손으로 안경을 넣고 왼손으로 뚜껑을 닫은 뒤 접시와 흰 물건을 정리함.
+S01-20261223-upper-overlap,12-rearrange,G1_Dex1_ArrangePlates,198,END_SEEN,,거치대를 돌려 정렬하고 분홍색과 연두색 접시를 오른손으로 꽂음. 파란 접시는 왼손에서 오른손으로 넘겨 마지막 칸에 꽂음.
+S01-20261223-upper-overlap,12-rearrange,G1_Dex1_ArrangePlates,530,END_SEEN,,거치대를 정렬한 뒤 분홍색과 연두색 접시는 왼손에서 오른손으로 넘겨 꽂음. 파란 접시는 오른손으로 직접 집어 왼쪽 칸에 꽂음.
+S01-20261223-upper-overlap,12-rearrange,G1_Dex1_ArrangePlates,974,END_SEEN,,거치대에 분홍색과 연두색 접시를 오른손으로 꽂고 파란 접시는 왼손에서 오른손으로 넘겨 꽂음. 세 접시가 모두 선 뒤 빈손을 거둠.
+S01-20261223-upper-overlap,13-take-out,G1_Dex1_Take_Food_Out_Oven,11,END_SEEN,,음식을 선반과 함께 오븐 앞쪽으로 꺼냄
+S01-20261223-upper-overlap,13-take-out,G1_Dex1_Take_Out_Hat,15,END_SEEN,,포장에서 모자를 꺼내 테이블에 놓음
+S01-20261223-upper-overlap,13-take-out,G1_Dex1_Take_Out_Hat,42,END_SEEN,,포장에서 모자를 꺼내 테이블에 놓음
+S01-20261223-upper-overlap,13-take-out,G1_Dex1_Take_Out_Hat,100,END_SEEN,,포장에서 모자를 꺼내 테이블에 놓음
+S01-20261223-upper-overlap,13-take-out,G1_Dex1_Take_Stationery,59,END_SEEN,,필통에서 필기구 두 개를 꺼내 테이블에 놓음
+S01-20261223-upper-overlap,13-take-out,G1_Dex1_Take_Stationery,110,END_SEEN,,필통에서 필기구 두 개를 꺼내 테이블에 놓음
+S01-20261223-upper-overlap,13-take-out,G1_Dex1_Take_Stationery,274,END_SEEN,,필통에서 필기구 두 개를 꺼내 테이블에 놓음
+S01-20261223-upper-overlap,14-door,Humanoid-Everyday-G1,124,VERDICT_ONLY,,
+S01-20261223-upper-overlap,14-door,Humanoid-Everyday-G1,131,VERDICT_ONLY,,
+S01-20261223-upper-overlap,14-door,Humanoid-Everyday-G1,150,VERDICT_ONLY,,
+S01-20261223-upper-overlap,14-door,Humanoid-Everyday-G1,164,VERDICT_ONLY,,
+S01-20261223-upper-overlap,14-door,Humanoid-Everyday-G1,172,VERDICT_ONLY,,
+S01-20261223-upper-overlap,14-door,Humanoid-Everyday-G1,191,VERDICT_ONLY,,
+S01-20261223-upper-overlap,14-door,G1_Dex1_Put_Food_In_Oven,58,VERDICT_ONLY,,
+S01-20261223-upper-overlap,14-door,G1_Dex1_Put_Food_In_Oven,137,VERDICT_ONLY,,
+S01-20261223-upper-overlap,14-door,G1_Dex1_Put_Food_In_Oven,357,VERDICT_ONLY,,
+S01-20261223-upper-overlap,15-shake,Humanoid-Everyday-G1,2511,VERDICT_ONLY,,
+S01-20261223-upper-overlap,15-shake,Humanoid-Everyday-G1,2518,VERDICT_ONLY,,
+S01-20261223-upper-overlap,15-shake,Humanoid-Everyday-G1,2537,VERDICT_ONLY,,
+S01-20261223-upper-overlap,16-liquid-transfer,G1_Dex1_SyringeWaterTransfer,156,OUTCOME_UNSEEN,,작은 컵에서 플런저를 밀어 물을 주입하는 동작이 확인되지 않음.
+S01-20261223-upper-overlap,16-liquid-transfer,G1_Dex1_SyringeWaterTransfer,273,OUTCOME_UNSEEN,,작은 컵에서 플런저를 밀어 물을 주입하는 동작이 확인되지 않음.
+S01-20261223-upper-overlap,16-liquid-transfer,G1_Dex1_SyringeWaterTransfer,605,OUTCOME_UNSEEN,,"왼손의 플런저 접촉이 불명확하고, 작은 컵에서 플런저를 밀어 물을 주입하는 동작도 확인되지 않음."
+S01-20261223-upper-overlap,17-wipe,Humanoid-Everyday-G1,3627,END_SEEN_PARTIAL,,먼지털이를 쥐고 테이블 표면을 왕복해 닦음. 말미 손과 도구의 접촉은 화면 가장자리에서 불명확.
+S01-20261223-upper-overlap,17-wipe,Humanoid-Everyday-G1,3634,END_SEEN_PARTIAL,,먼지털이로 테이블을 여러 차례 왕복해 닦음. 말미의 재접촉은 화면 밖에서 불명확.
+S01-20261223-upper-overlap,17-wipe,Humanoid-Everyday-G1,3653,END_SEEN_PARTIAL,,먼지털이로 테이블을 왕복해 닦음. 중간과 말미의 손·도구 접촉은 화면 밖이라 놓기 여부가 불명확.
+S01-20261223-upper-overlap,17-wipe,Humanoid-Everyday-G1,3667,END_SEEN_PARTIAL,,지우개로 테이블을 왕복해 닦음. 말미 놓는 순간은 화면 가장자리 밖이라 추정.
+S01-20261223-upper-overlap,17-wipe,Humanoid-Everyday-G1,3674,END_SEEN_PARTIAL,,지우개로 테이블을 닦음. 놓는 순간은 화면 가장자리라 시점 추정.
+S01-20261223-upper-overlap,17-wipe,Humanoid-Everyday-G1,3693,END_SEEN_PARTIAL,,지우개로 테이블을 왕복해 닦음. 말미 놓는 순간은 화면 밖이라 추정.
+S01-20261223-upper-overlap,17-wipe,G1_Dex1_Wipe_Board,186,VERDICT_ONLY,,
+S01-20261223-upper-overlap,17-wipe,G1_Dex1_Wipe_Board,388,VERDICT_ONLY,,
+S01-20261223-upper-overlap,17-wipe,G1_Dex1_Wipe_Board,1011,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_PlugInEthernet,99,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_PlugInEthernet,200,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_PlugInEthernet,677,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_DisconnectEthernet,194,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_DisconnectEthernet,505,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_DisconnectEthernet,941,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_Connect_The_Network_Port,46,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_Connect_The_Network_Port,97,VERDICT_ONLY,,
+S01-20261223-upper-overlap,18-usb,G1_Dex1_Connect_The_Network_Port,252,VERDICT_ONLY,,
+S01-20261223-upper-overlap,19-squeeze,G1_Dex1_Squeeze_Dish_Soap,46,OUTCOME_UNSEEN,,펌프를 누르고 그릇을 놓았으나 세제 배출 여부는 영상에서 명확하지 않음.
+S01-20261223-upper-overlap,19-squeeze,G1_Dex1_Squeeze_Dish_Soap,97,VERDICT_ONLY,,
+S01-20261223-upper-overlap,19-squeeze,G1_Dex1_Squeeze_Dish_Soap,252,OUTCOME_UNSEEN,,펌프를 누르고 그릇을 놓았으나 세제 배출 여부는 영상에서 명확하지 않음.
+S01-20261223-upper-overlap,19-squeeze,Humanoid-Everyday-G1,3949,OUTCOME_UNSEEN,,손이 화면 밖에 있어 일부 구간의 쥐기·놓기와 세제 배출 여부는 확인하기 어려움.
+S01-20261223-upper-overlap,19-squeeze,Humanoid-Everyday-G1,3956,OUTCOME_UNSEEN,,초기 손 동작은 화면 밖이고 펌프 배출 여부도 확인되지 않아 미판정.
+S01-20261223-upper-overlap,19-squeeze,Humanoid-Everyday-G1,3975,OUTCOME_UNSEEN,,S01~S05 손 동작은 화면 밖이라 미확인. 펌프 배출 여부도 확인되지 않아 미판정.
