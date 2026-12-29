@@ -8,7 +8,7 @@
  "status_values": {
   "DATA_BOUND": "upper/lower bound measured from the real G1 success data (basis gives the number)",
   "FROM_C1": "copied from the automatic checks C1 of success_criteria.md",
-  "PROPOSED": "proposed, not measured; to be fixed with the reward owner",
+  "PROPOSED": "proposed, not measured; to be fixed by the reward owner (team member 2, 2026-12-29)",
   "TBD": "no value yet; must be set in the simulator"
  },
  "state_variables": {
