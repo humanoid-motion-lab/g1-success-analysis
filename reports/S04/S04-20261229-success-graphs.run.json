@@ -2,8 +2,8 @@
  "schema_version": "0.1.0",
  "analysis_id": "S04",
  "run_id": "S04-20261229-success-graphs",
- "executed_at": "2026-12-29T05:37:50+00:00",
- "git_commit_sha": "d7d1682cd9407a4f7683b9d4bc77104d0b1e159b",
+ "executed_at": "2026-12-29T06:20:19+00:00",
+ "git_commit_sha": "b8e26d7567ddfac33da193a08fa5d684e9a7afd0",
  "data_category": "REAL_G1_SUCCESS",
  "inputs": [
   {
@@ -82,92 +82,40 @@
    "sha256": "146576cec8661286006df3fe95d1e68b018e4200b6db90a635bfeb9d1b1cfcdc"
   },
   {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/edges.csv",
-   "sha256": "a84d304bc3f2764fb5f36cb3bd266e83cc89e9625439fb705653a916655fba57"
-  },
-  {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/graph.gexf",
-   "sha256": "ef392876d4cdfa0d4c5e6b080903859d680e62481d8e157333594423b32d37c8"
-  },
-  {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/graph.json",
-   "sha256": "10bc8ef86690f879688829269359548ac9ac4cb2ea891a5d98a304c67ea75dc9"
-  },
-  {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/nodes.csv",
-   "sha256": "74ee771eaf63d3181c8275350b064e1960408192da7051c9b68a499151b8c151"
-  },
-  {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/gexf/success_normal64_B.gexf",
-   "sha256": "b79582df2565a3fd92bf0646bf3332129c3035dc97839e36fa6eb310e7a15128"
-  },
-  {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/group_communities.csv",
-   "sha256": "0fb045b89b58a2f9ed16ccd5876a5b2996beeaed31ffce697e3369eb79d1cd4d"
-  },
-  {
    "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/group_graph_features.csv",
    "sha256": "a3568b1808f7923529c37364ef667dd040b9e5ab72ff1767b8655f5702a703a5"
   },
   {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/group_r_success_normal64_B.csv",
-   "sha256": "e1af978ca95ee14d7a458133ab0ca3e44fedc8c47b095af879d05add011f3ca0"
-  },
-  {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/run.json",
-   "sha256": "82e8f8f9ba8a95e8758b083b83c150a47b0d2174c0d636120774652305f05c5d"
+   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/run.paths_masked.json",
+   "sha256": "1bd8381fed77a0dc70a6e3b9ad4ad4cf26cb96a7e3780b068e183ea4ef2f05c1"
   },
   {
    "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/summary.json",
    "sha256": "dded0547ea3f1275c19452ecb358f7296548cee502785271c0260d424fc7044c"
   },
   {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/window_features.csv",
-   "sha256": "f7eca679e4bb6c8a7aae43db6cd90a355ca73c81ff5b3c627707046838d6905d"
-  },
-  {
-   "path": "reports/S04/20261229T053625Z-success-graphs-n64-B-109c2071/windows.csv",
-   "sha256": "7450883a84b94d771505d1acaf94480b5d16127a4720bd381f92f65b04c057a4"
-  },
-  {
-   "path": "reports/S04/20261229T053641Z-success-graphs-n64-A-d7b8d98a/group_communities.csv",
-   "sha256": "aecd4b0937d623d9b317ce849a386d8998dc112f6af44f58dd0f1f471ffc14ea"
-  },
-  {
    "path": "reports/S04/20261229T053641Z-success-graphs-n64-A-d7b8d98a/group_graph_features.csv",
    "sha256": "23b4896e5b2f0a59707e4633c9691d6a5531ef28e501effb3750ec93964abba0"
   },
   {
-   "path": "reports/S04/20261229T053641Z-success-graphs-n64-A-d7b8d98a/run.json",
-   "sha256": "d8b68b0c8aa82397efe7a9a0a4a60dc127118c00d70e13be0f9846e006b5b685"
+   "path": "reports/S04/20261229T053641Z-success-graphs-n64-A-d7b8d98a/run.paths_masked.json",
+   "sha256": "b095cd9d0a305e137bb156ba0a1027c7296ce990e2700807dfbaa7754d6a9484"
   },
   {
    "path": "reports/S04/20261229T053641Z-success-graphs-n64-A-d7b8d98a/summary.json",
    "sha256": "63dec4f75fd1bb32a772effbf525907bf8591fb21f76298361eae279ef08d1e3"
   },
   {
-   "path": "reports/S04/20261229T053641Z-success-graphs-n64-A-d7b8d98a/windows.csv",
-   "sha256": "59c40bf6f8ac92dcdd77c7121cbd24cc4bb043417150708e309a67707068c31c"
-  },
-  {
-   "path": "reports/S04/20261229T053647Z-success-graphs-n63-B-13025998/group_communities.csv",
-   "sha256": "0fb045b89b58a2f9ed16ccd5876a5b2996beeaed31ffce697e3369eb79d1cd4d"
-  },
-  {
    "path": "reports/S04/20261229T053647Z-success-graphs-n63-B-13025998/group_graph_features.csv",
    "sha256": "7a594ec35fef1fbee826b0aa82564f463857b14cd6b9671afb5b10a0eaf075f9"
   },
   {
-   "path": "reports/S04/20261229T053647Z-success-graphs-n63-B-13025998/run.json",
-   "sha256": "146576cec8661286006df3fe95d1e68b018e4200b6db90a635bfeb9d1b1cfcdc"
+   "path": "reports/S04/20261229T053647Z-success-graphs-n63-B-13025998/run.paths_masked.json",
+   "sha256": "18148ecd320ebf3400333fb7fad436cbb3c09007709cd097361e95701b2be777"
   },
   {
    "path": "reports/S04/20261229T053647Z-success-graphs-n63-B-13025998/summary.json",
    "sha256": "f353b2527c8fecbd86a605935f93eaa9c1820d2ca23974215aa80be72d6e4e91"
-  },
-  {
-   "path": "reports/S04/20261229T053647Z-success-graphs-n63-B-13025998/windows.csv",
-   "sha256": "e4ac112c73cda297aaf49f39d2176e90dae9fbb442b9ff0831ed909d193a6771"
   }
  ],
  "tests": [

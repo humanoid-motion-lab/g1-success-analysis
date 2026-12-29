@@ -32,36 +32,36 @@
       "sha256": "bf3dec9726952c46defba265a8e16243ae9c08abf9ca426de32e6744b6989f65"
     },
     {
-      "source": "/home/user1/.local/share/humanoid-motion-lab/success-inputs/standardized_joint_series.parquet",
+      "source": "~/.local/share/humanoid-motion-lab/success-inputs/standardized_joint_series.parquet",
       "version": "a02_parquet",
       "sha256": "351859eb33d9abc71209619f5209626001c0d559c0103d3c5d3fbe94a1bdae86"
     },
     {
-      "source": "/home/user1/.local/share/humanoid-motion-lab/success-inputs/frame_channels.parquet",
+      "source": "~/.local/share/humanoid-motion-lab/success-inputs/frame_channels.parquet",
       "version": "frame_channels",
       "sha256": "9ce2a625db64cf7a0c54a98b6ea0ca86725eec7f903b0ec2775ab6844240b510"
     },
     {
-      "source": "/home/user1/.local/share/humanoid-motion-lab/success-inputs/episodes.jsonl",
+      "source": "~/.local/share/humanoid-motion-lab/success-inputs/episodes.jsonl",
       "version": "episodes_jsonl",
       "sha256": "681ffce093efb10c0d7d3edd751b8cb92a2040c457fae59d33b075bef63580c6"
     }
   ],
   "config": {
-    "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/configs/s04/success_graphs.json",
+    "path": "<g1-success-analysis>/configs/s04/success_graphs.json",
     "sha256": "1d61edc547cb8449ff765fdcef000deed47e3393f715f56ed71bae66db7beb80"
   },
   "command": [
-    "/home/user1/humanoid-motion-lab/g1-failure-analysis/.venv/bin/python",
+    "<g1-failure-analysis>/.venv/bin/python",
     "-m",
     "g1_failure",
     "success-graphs",
     "--config",
-    "/home/user1/humanoid-motion-lab/g1-success-analysis/configs/s04/success_graphs.json",
+    "<g1-success-analysis>/configs/s04/success_graphs.json",
     "--data-dir",
-    "/home/user1/.local/share/humanoid-motion-lab/success-inputs",
+    "~/.local/share/humanoid-motion-lab/success-inputs",
     "--output-root",
-    "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04"
+    "<g1-success-analysis>/outputs/S04"
   ],
   "environment": {
     "python": "3.12.16",
@@ -77,51 +77,51 @@
   },
   "generated_files": [
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/edges.csv",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/edges.csv",
       "sha256": "a84d304bc3f2764fb5f36cb3bd266e83cc89e9625439fb705653a916655fba57"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/graph.gexf",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/graph.gexf",
       "sha256": "ef392876d4cdfa0d4c5e6b080903859d680e62481d8e157333594423b32d37c8"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/graph.json",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/graph.json",
       "sha256": "10bc8ef86690f879688829269359548ac9ac4cb2ea891a5d98a304c67ea75dc9"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/nodes.csv",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gephi/success_normal64_B/nodes.csv",
       "sha256": "74ee771eaf63d3181c8275350b064e1960408192da7051c9b68a499151b8c151"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gexf/success_normal64_B.gexf",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/gexf/success_normal64_B.gexf",
       "sha256": "b79582df2565a3fd92bf0646bf3332129c3035dc97839e36fa6eb310e7a15128"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/group_communities.csv",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/group_communities.csv",
       "sha256": "0fb045b89b58a2f9ed16ccd5876a5b2996beeaed31ffce697e3369eb79d1cd4d"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/group_graph_features.csv",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/group_graph_features.csv",
       "sha256": "a3568b1808f7923529c37364ef667dd040b9e5ab72ff1767b8655f5702a703a5"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/group_r_success_normal64_B.csv",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/group_r_success_normal64_B.csv",
       "sha256": "e1af978ca95ee14d7a458133ab0ca3e44fedc8c47b095af879d05add011f3ca0"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/summary.json",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/summary.json",
       "sha256": "dded0547ea3f1275c19452ecb358f7296548cee502785271c0260d424fc7044c"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/window_edges.csv",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/window_edges.csv",
       "sha256": "4532ca55fb632449d4889f6cf1a2799d9019ed1621e0b3d510202697a48b8e75"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/window_features.csv",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/window_features.csv",
       "sha256": "f7eca679e4bb6c8a7aae43db6cd90a355ca73c81ff5b3c627707046838d6905d"
     },
     {
-      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/windows.csv",
+      "path": "<g1-success-analysis>/outputs/S04/A04/20261229T053625Z-success-graphs-n64-B-109c2071/windows.csv",
       "sha256": "7450883a84b94d771505d1acaf94480b5d16127a4720bd381f92f65b04c057a4"
     }
   ],
