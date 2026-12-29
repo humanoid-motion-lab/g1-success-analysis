@@ -37,18 +37,23 @@
 
 ## 3. 이 폴더의 파일
 
-- `<run ID>/run.json`: 명령이 만든 실행 기록입니다. 모든 출력 파일의 SHA-256이 들어 있습니다.
-- **주 실행(64·B):** 창별 엣지를 뺀 전부를 올렸습니다.
-  - `windows.csv`: 창 목록과 pick 경계
-  - `window_features.csv`: 창별 그래프 특성
-  - `group_r_*.csv`: 집단 그래프 29×29 행렬
-  - `group_graph_features.csv`, `group_communities.csv`: 집단 그래프 특성과 탐지 모듈
-  - `gephi/`: 공통 계약 형식(`nodes.csv`, `edges.csv`, `graph.gexf`, `graph.json`)
-  - `gexf/`: Gephi에서 바로 여는 그림용 파일
-  - `summary.json`
-- **민감도 실행:** `run.json`, `summary.json`, `windows.csv`, `group_graph_features.csv`, `group_communities.csv`만 올렸습니다.
-- **올리지 않은 것:** 창별 엣지 `window_edges.csv`(실행마다 약 2.5 MB)입니다. 로컬 `outputs/S04/A04/<run ID>/`에 있고, 해시는 각 `run.json`에 있습니다.
-- `S04-20261229-success-graphs.run.json`: 이 저장소의 실행 기록(`team-run` 계약)입니다. 입력 해시, 코드 커밋, 설정, 기대값 대조 결과가 들어 있습니다.
+이 저장소는 공개이므로 **요약 수치만** 둡니다. 팀 규칙에 따라, 창 목록·창별 특성·집단 그래프 같은 파생 데이터는 저장소 밖에 두고 경로와 SHA-256으로만 가리킵니다(PR #9 리뷰, 2026-12-29).
+
+| 파일 | 내용 |
+|---|---|
+| `<run ID>/summary.json` | 창 수, 노드·쌍 수, 집단 그래프 평균 \|r\|, 지표 요약 |
+| `<run ID>/group_graph_features.csv` | 집단 그래프의 전체 지표 |
+| `<run ID>/run.paths_masked.json` | 명령이 만든 `run.json`의 **경로를 가린 사본**입니다. 로컬 절대 경로를 `~/`, `<g1-success-analysis>`, `<g1-failure-analysis>`로 바꿨고, 해시와 나머지 값은 원본과 같습니다. 원본 `run.json`의 SHA-256은 2절 표에 있습니다 |
+| `S04-20261229-success-graphs.run.json` | 이 저장소의 실행 기록(`team-run` 계약)입니다. 입력 해시, 코드 커밋, 설정, 기대값 대조 결과가 들어 있습니다 |
+
+**저장소 밖에 둔 것** (로컬 `outputs/S04/A04/<run ID>/`, 파일별 SHA-256은 각 `run.json`의 `generated_files`에 있음)
+- 원본 `run.json`
+- `windows.csv`: 창 목록과 pick 경계
+- `window_edges.csv`: 창마다 406쌍의 r과 Fisher z
+- `window_features.csv`: 창별 그래프 특성
+- `group_r_*.csv`, `group_communities.csv`: 집단 그래프 행렬과 탐지 모듈
+- `gephi/`, `gexf/`: 공통 계약 형식과 Gephi 그림용 파일
+- 세 run 폴더는 통째로 팀원 4에게 따로 전달합니다. 묶음은 `s04_success_graphs_runs_2026-12-29.zip`, SHA-256 `50f1b76b…`입니다.
 
 ## 4. 해석할 때 주의할 점
 
@@ -82,5 +87,6 @@ done
 
 - 팀원 4에게 세 run ID와 `run.json` SHA-256을 전달합니다(위 표).
 - 팀원 4는 이 결과로 A05 상호작용 분석(11-2절 M1·M2)을 합니다.
-  - 정상 쪽 값은 `window_edges.csv`와 `window_features.csv`에서 나옵니다.
+  - 정상 쪽 값은 run 폴더의 `window_edges.csv`와 `window_features.csv`에서 나옵니다.
   - 시점 맞춤에는 `windows.csv`의 pick 경계 열을 씁니다.
+  - 팀원 4의 고정 config(`configs/a04_interaction_exploratory.json`, 04de905)는 64·B 폴더만 실행에 씁니다. 64·A와 63·B 폴더는 해시 대조만 합니다.
