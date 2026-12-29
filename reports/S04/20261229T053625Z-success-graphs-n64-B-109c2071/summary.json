@@ -1,0 +1,26 @@
+{
+  "status": "EXPLORATORY_BEFORE_PROFILE_AGREEMENT",
+  "normal_cohort": "64",
+  "primary_window": "B",
+  "n_windows": 64,
+  "n_windows_kept": 64,
+  "excluded_short": [],
+  "n_nodes": 29,
+  "n_pairs": 406,
+  "group_graph_mean_abs_r": 0.18222921441889867,
+  "group_graph_features": {
+    "mean_clustering": 0.1740279894514343,
+    "global_efficiency": 0.2313285352959944,
+    "detected_modularity": 0.10642571685146336,
+    "n_modules": 3,
+    "ari_vs_regions": 0.09446676579455218
+  },
+  "window_features_mean": {
+    "mean_clustering": 0.2904026776406788,
+    "global_efficiency": 0.37014744671934996,
+    "detected_modularity": 0.10145581220642505,
+    "n_modules": 2.515625,
+    "ari_vs_regions": 0.03567828639536271,
+    "template_distance": 0.36626898939706976
+  }
+}

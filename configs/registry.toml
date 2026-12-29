@@ -20,9 +20,9 @@ note = "mncai Trash: windows and tracking-deviation signal come from the team me
 
 [[stages]]
 id = "S04"
-status = "BLOCKED"
+status = "IN_REVIEW"
 issue = 8
-note = "success-graphs (g1-failure-analysis analysis/a04-failure-relations-exploratory) with configs/s04/*.json; blocked until the two intermediate files from team member 4 (shared drive) arrive"
+note = "mncai Trash: success-graphs (g1-failure-analysis analysis/a04-failure-relations-exploratory @b326e28) with configs/s04/*.json, runs 64-B (main), 64-A, 63-B all PASS and equal to team member 4 values; exploratory before profile agreement; reports/S04/"
 after = ["S03"]
 outputs = ["graph.json", "graph.gexf", "nodes.csv", "edges.csv"]
 

@@ -1,0 +1,152 @@
+{
+  "schema_version": "0.1.0",
+  "analysis_id": "A04",
+  "run_id": "20261229T053647Z-success-graphs-n63-B-13025998",
+  "executed_at": "2026-12-29T05:36:47.263391+00:00",
+  "git_commit_sha": "b326e2849673b6c23620b1b112254e5ef206051c",
+  "data_category": "UNKNOWN",
+  "inputs": [
+    {
+      "source": "configs/a04_failure_relations_exploratory.json",
+      "version": "real_config",
+      "sha256": "9468f51de69d2ab38fd286b59a4dafda89c0fffa4165bb944f8a9cf3cae66587"
+    },
+    {
+      "source": "configs/a04_graph_features_exploratory_v2.json",
+      "version": "graph_features_config",
+      "sha256": "2ce8947a018c4f0028e44527a421eab95b77521892ed5d2cecc8aed7c3abf5ac"
+    },
+    {
+      "source": "configs/t1_1_envelope_v4_frozen.json",
+      "version": "frozen_config",
+      "sha256": "de920f6c8775ce1e99b7f6c066a9259208def3bb4b1c078c384889e7836f0eb5"
+    },
+    {
+      "source": "configs/reference_split.json",
+      "version": "reference_split",
+      "sha256": "28a3cd5c2cae27492e020582b2dca2e3af235042b2b18d30dc846ae68ab812be"
+    },
+    {
+      "source": "configs/failure_application_v2.json",
+      "version": "failure_application_config",
+      "sha256": "bf3dec9726952c46defba265a8e16243ae9c08abf9ca426de32e6744b6989f65"
+    },
+    {
+      "source": "/home/user1/.local/share/humanoid-motion-lab/success-inputs/standardized_joint_series.parquet",
+      "version": "a02_parquet",
+      "sha256": "351859eb33d9abc71209619f5209626001c0d559c0103d3c5d3fbe94a1bdae86"
+    },
+    {
+      "source": "/home/user1/.local/share/humanoid-motion-lab/success-inputs/frame_channels.parquet",
+      "version": "frame_channels",
+      "sha256": "9ce2a625db64cf7a0c54a98b6ea0ca86725eec7f903b0ec2775ab6844240b510"
+    },
+    {
+      "source": "/home/user1/.local/share/humanoid-motion-lab/success-inputs/episodes.jsonl",
+      "version": "episodes_jsonl",
+      "sha256": "681ffce093efb10c0d7d3edd751b8cb92a2040c457fae59d33b075bef63580c6"
+    }
+  ],
+  "config": {
+    "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/configs/s04/success_graphs_n63.json",
+    "sha256": "aa5606eb40a4ed5274fec1394825f7a4b349d0d328c9ced13f3756bd9c89457e"
+  },
+  "command": [
+    "/home/user1/humanoid-motion-lab/g1-failure-analysis/.venv/bin/python",
+    "-m",
+    "g1_failure",
+    "success-graphs",
+    "--config",
+    "/home/user1/humanoid-motion-lab/g1-success-analysis/configs/s04/success_graphs_n63.json",
+    "--data-dir",
+    "/home/user1/.local/share/humanoid-motion-lab/success-inputs",
+    "--output-root",
+    "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04"
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "dependencies": {
+      "path": "uv.lock",
+      "sha256": "24ae6f90db610cafe17dafcfc21a27b50a6b90061de4e5a0051934fca1381d7d"
+    }
+  },
+  "results": {
+    "status": "PASS",
+    "summary": "EXPLORATORY (before profile agreement), success graphs: normal 63, window B, 63 windows kept, group mean |r| 0.1830"
+  },
+  "generated_files": [
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/gephi/success_normal63_B/edges.csv",
+      "sha256": "b43a4f5f788aebae173cf274ee4af3b32be4d8b7849ae3627d7cc80cc6365041"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/gephi/success_normal63_B/graph.gexf",
+      "sha256": "fc8b9e8588f37b8a4fa736cba133ab287bd7a0892b30e6ca2d0e1467ce935d2e"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/gephi/success_normal63_B/graph.json",
+      "sha256": "5543612314042420a8b66bd152f024e3f49cbb5765ef85fc45296a81ddb7e345"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/gephi/success_normal63_B/nodes.csv",
+      "sha256": "c26ebc76cca0c54128bef979a05ecef81827f79316790178df9a127fb134a391"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/gexf/success_normal63_B.gexf",
+      "sha256": "bd230bbd555b465c5667f7be037675ce0d68124349c56b0e7df49a473ba46390"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/group_communities.csv",
+      "sha256": "0fb045b89b58a2f9ed16ccd5876a5b2996beeaed31ffce697e3369eb79d1cd4d"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/group_graph_features.csv",
+      "sha256": "7a594ec35fef1fbee826b0aa82564f463857b14cd6b9671afb5b10a0eaf075f9"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/group_r_success_normal63_B.csv",
+      "sha256": "f9587c694c6e628b377d422d8646bdbcfc4ba8e07dc2eb34d50b528848efbab2"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/summary.json",
+      "sha256": "f353b2527c8fecbd86a605935f93eaa9c1820d2ca23974215aa80be72d6e4e91"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/window_edges.csv",
+      "sha256": "8b3361a9dc3fc5a26afe32b7f14912a9a5ddb778ca859b52c4e5f30ca921278a"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/window_features.csv",
+      "sha256": "b64aeda0b55348c4820718205286fde71d0cefa2f8f8a91bf5d36f682c7e7df1"
+    },
+    {
+      "path": "/home/user1/humanoid-motion-lab/g1-success-analysis/outputs/S04/A04/20261229T053647Z-success-graphs-n63-B-13025998/windows.csv",
+      "sha256": "e4ac112c73cda297aaf49f39d2176e90dae9fbb442b9ff0831ed909d193a6771"
+    }
+  ],
+  "tests": [
+    {
+      "name": "windows equal failure_relations.build_windows",
+      "status": "PASS",
+      "evidence": "63 windows"
+    },
+    {
+      "name": "406 pairs per window",
+      "status": "PASS",
+      "evidence": "406"
+    },
+    {
+      "name": "29 nodes",
+      "status": "PASS",
+      "evidence": "29"
+    }
+  ],
+  "limitations": [
+    "그래프 공통 프로필(팀원 2와 합의)이 아직 DRAFT일 때의 방법이다. 확인 결과로 쓰지 않고, 합의한 프로필로 다시 계산해야 한다.",
+    "정상 에피소드의 파지 구간은 영상 판정 근거로 SUCCESS지만, 에피소드 단위 결과는 근거가 없어 UNKNOWN이다. 공통 계약 파일의 outcome·data_category도 UNKNOWN으로 둔다.",
+    "실측 토크·접촉력이 없고 속도는 위치 미분값이다. 그래프 지표는 관측 특징이며 원인은 미확정이다.",
+    "파지 구간은 stream_mode 1(POSE)이며, 조작자 SMPL 전신 자세가 제어기 입력으로 보인다. 관절 사이 상관은 제어기 입력의 공변을 반영할 수 있다."
+  ],
+  "next_stage_ready": false
+}
