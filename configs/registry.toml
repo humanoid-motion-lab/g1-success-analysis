@@ -9,16 +9,20 @@ id = "S02"
 status = "NOT_STARTED"
 after = ["S01"]
 outputs = ["success_segments.parquet", "normalization_log.json"]
+note = "mncai Trash @353a0bf: reuses team member 4 A02 standardized_joint_series.parquet (sha256 351859eb...) and T1-0 frame_channels.parquet (9ce2a625...), pinned by hash (#8). Other datasets not started."
 
 [[stages]]
 id = "S03"
 status = "NOT_STARTED"
 after = ["S02"]
 outputs = ["metrics.csv", "summary.md"]
+note = "mncai Trash: windows and tracking-deviation signal come from the team member 4 A04 configs (same method as the failure side, #8). Other datasets not started."
 
 [[stages]]
 id = "S04"
-status = "NOT_STARTED"
+status = "BLOCKED"
+issue = 8
+note = "success-graphs (g1-failure-analysis analysis/a04-failure-relations-exploratory) with configs/s04/*.json; blocked until the two intermediate files from team member 4 (shared drive) arrive"
 after = ["S03"]
 outputs = ["graph.json", "graph.gexf", "nodes.csv", "edges.csv"]
 
