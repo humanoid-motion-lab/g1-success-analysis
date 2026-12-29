@@ -1,6 +1,6 @@
 {
  "criteria_id": "g1-reward-criteria",
- "version": "0.1.0-draft1",
+ "version": "0.1.0-draft2",
  "status": "DRAFT",
  "created": "2026-12-29",
  "author": "team-member-2-taeyang (02 real G1 success data)",
@@ -9,7 +9,9 @@
   "DATA_BOUND": "upper/lower bound measured from the real G1 success data (basis gives the number)",
   "FROM_C1": "copied from the automatic checks C1 of success_criteria.md",
   "PROPOSED": "proposed, not measured; to be fixed by the reward owner (team member 2, 2026-12-29)",
-  "TBD": "no value yet; must be set in the simulator"
+  "TBD": "no value yet; must be set in the simulator",
+  "FROM_SIM": "copied from the team lead's simulator labels (labels.py) so reward and failure labels use the same definition",
+  "DEFERRED": "not needed for the first task; set when that family has a simulator scene"
  },
  "state_variables": {
   "obj_pos[o]": "object o position in the world frame [m]",
@@ -78,17 +80,17 @@
   "T_hold_s": {
    "value": 1.5,
    "status": "DATA_BOUND",
-   "basis": "after the end state, real success videos run on for only 1.6-9.13 s (51 END_SEEN/END_SEEN_PARTIAL episodes with an end-state time, median 3.47 s; reports/end_state_windows.csv). A hold time above 1.6 s could not be checked on the real data. In simulation a longer window may be used, but then real data cannot validate it."
+   "basis": "POST-RELEASE persistence (families that end with a release). after the end state, real success videos run on for only 1.6-9.13 s (51 END_SEEN/END_SEEN_PARTIAL episodes with an end-state time, median 3.47 s; reports/end_state_windows.csv). A hold time above 1.6 s could not be checked on the real data. In simulation a longer window may be used, but then real data cannot validate it. Not used by the box squeeze-lift task, which is judged before the release (see tasks.box_squeeze_lift.lift_hold_s)."
   },
   "fall_tilt_max_deg": {
    "value": 75,
    "status": "FROM_C1",
-   "basis": "max base_tilt over the episode (C1, success_criteria.md 3)"
+   "basis": "max base_tilt over the episode (C1, success_criteria.md 3). REAL-DATA LABEL CHECK ONLY (C1). The reward fall event is per task (tasks.*.fall); a single tilt angle misreads kneeling as a fall (real Trash pick tilt median 38 deg, SIM_PENALTY_20261228.md 6)."
   },
   "fall_tilt_final_mean_deg": {
    "value": 15,
    "status": "FROM_C1",
-   "basis": "mean base_tilt over the last 1 s (C1)"
+   "basis": "mean base_tilt over the last 1 s (C1). REAL-DATA LABEL CHECK ONLY (C1). The reward fall event is per task (tasks.*.fall); a single tilt angle misreads kneeling as a fall (real Trash pick tilt median 38 deg, SIM_PENALTY_20261228.md 6)."
   },
   "joint_limit_tol_rad": {
    "value": 0.05,
@@ -97,38 +99,46 @@
   },
   "place_tol_m": {
    "value": null,
-   "status": "TBD",
-   "basis": "distance of the object to target_region; depends on object and container size"
+   "status": "DEFERRED",
+   "basis": "distance of the object to target_region; depends on object and container size; decision E: deferred until the scene exists (not used by the box squeeze-lift task)",
+   "status_value_before": "TBD"
   },
   "articulation_goal_frac": {
    "value": null,
-   "status": "TBD",
-   "basis": "fraction of the articulated joint range counted as open/closed"
+   "status": "DEFERRED",
+   "basis": "fraction of the articulated joint range counted as open/closed; decision E: deferred until the scene exists (not used by the box squeeze-lift task)",
+   "status_value_before": "TBD"
   },
   "fluid_min": {
    "value": null,
-   "status": "TBD",
-   "basis": "minimum transferred volume"
+   "status": "DEFERRED",
+   "basis": "minimum transferred volume; decision E: deferred until the scene exists (not used by the box squeeze-lift task)",
+   "status_value_before": "TBD"
   },
   "wipe_strokes_min": {
    "value": 2,
-   "status": "PROPOSED",
-   "basis": "success_criteria.md 4 (proposal); not counted from data yet"
+   "status": "DEFERRED",
+   "basis": "success_criteria.md 4 (proposal); not counted from data yet; decision E: deferred until the scene exists (not used by the box squeeze-lift task)",
+   "status_value_before": "PROPOSED"
   },
   "shake_cycles_min": {
    "value": 3,
-   "status": "PROPOSED",
-   "basis": "success_criteria.md 4 (proposal); not counted from data yet"
+   "status": "DEFERRED",
+   "basis": "success_criteria.md 4 (proposal); not counted from data yet; decision E: deferred until the scene exists (not used by the box squeeze-lift task)",
+   "status_value_before": "PROPOSED"
   },
   "drop_height_m": {
-   "value": null,
-   "status": "TBD",
-   "basis": "object height drop that counts as a drop when not inside target_region"
+   "value": {
+    "lifted_m": 0.05,
+    "dropped_m": 0.02
+   },
+   "status": "FROM_SIM",
+   "basis": "box squeeze-lift: drop = box was lifted > 0.05 m above rest, then falls below 0.02 m (labels.py LIFTED_M, DROPPED_M). Other tasks: set with their scene"
   },
   "time_limit_s": {
-   "value": null,
-   "status": "TBD",
-   "basis": "episode time limit; real success durations are in the handoff manifests"
+   "value": 19.0,
+   "status": "PROPOSED",
+   "basis": "box squeeze-lift: scripted phases settle 2 + raise 1.5 + reach 1.5 + descend 1 + squeeze 1.5 + lift 2 + hold 3 = 12.5 s to the end of hold (scenario.py PHASES, configs/sim_box_squeeze.json hold_s 3.0); x 1.5 = 18.75 s, rounded up to 19 s (decision F). Other tasks: set with their scene"
   }
  },
  "events": [
@@ -138,7 +148,7 @@
    "label_effect": "FAILURE (C3)",
    "detect_sim": "hand_closed(h) becomes true and attached(h,o) stays false for the task object within 0.5 s",
    "detect_real_data": "NOT possible from finger joints alone: on mncai the closure of 3 missed grasps (3.54-3.71 rad) overlaps the 17 held grasps (3.31-3.70 rad) (reports/grasp_closure_probe.csv). Contact or object tracking is required.",
-   "reward": "penalty (magnitude TBD); episode continues",
+   "reward": "penalty; start value -0.2 on the box task (decision D); episode continues",
    "examples": "mncai 6 (6.5 s), 7 (10.5 s), 36; pillow 207, 50 (recovery)"
   },
   {
@@ -147,7 +157,7 @@
    "label_effect": "FAILURE (C3)",
    "detect_sim": "attached(h,o) true -> false while obj_pos[o] not in target_region[o], or obj height falls by > drop_height_m",
    "detect_real_data": "not possible without object tracking; reviewer note times are in reports/outcome_events.csv",
-   "reward": "penalty larger than miss_grasp (magnitude TBD); stage progress after the grasp is reset",
+   "reward": "penalty larger than miss_grasp; start value -0.5 on the box task (decision D); stage progress after the grasp is reset",
    "examples": "mncai 24, 53, 73, 76, 56 (recovery); pillow 189, 213, 279"
   },
   {
@@ -168,7 +178,7 @@
    "id": "fall",
    "meaning": "robot falls",
    "label_effect": "excluded by C1",
-   "detect_sim": "base_tilt > fall_tilt_max_deg, or final 1 s mean > fall_tilt_final_mean_deg",
+   "detect_sim": "per task (tasks.*.fall); box squeeze-lift: pelvis_z < 0.5 m or tilt > 40 deg. The C1 tilt check (75 / 15 deg) is for real-data labels only",
    "reward": "terminal, large penalty"
   },
   {
@@ -315,5 +325,155 @@
    "flags"
   ]
  },
- "success_rule": "terminal success = family end_state predicate holds for T_hold_s AND no fall event; miss_grasp/drop are penalties, not terminal; label-only cases (label_vs_reward) never count as reward success"
+ "success_rule": "terminal success = family end_state predicate holds for T_hold_s AND no fall event; miss_grasp/drop are penalties, not terminal; label-only cases (label_vs_reward) never count as reward success; per-task rules in tasks.* take precedence (first task: tasks.box_squeeze_lift.success)",
+ "decisions": [
+  {
+   "id": "A",
+   "date": "2026-12-29",
+   "by": "team-member-2-taeyang (reward owner)",
+   "decision": "first RL task = the team lead's MuJoCo box squeeze-lift scene (the only scene that exists)"
+  },
+  {
+   "id": "B",
+   "date": "2026-12-29",
+   "by": "team-member-2-taeyang (reward owner)",
+   "decision": "event thresholds = labels.py values as they are (contact, one hand, lifted, drop, topple, success)"
+  },
+  {
+   "id": "C",
+   "date": "2026-12-29",
+   "by": "team-member-2-taeyang (reward owner)",
+   "decision": "fall is defined per task: box lift pelvis_z < 0.5 m or tilt > 40 deg; kneeling tasks (trash) pelvis height only. C1 75/15 deg stays as the real-data label check"
+  },
+  {
+   "id": "D",
+   "date": "2026-12-29",
+   "by": "team-member-2-taeyang (reward owner)",
+   "decision": "penalty magnitudes are start values to be tuned by RL experiments; only their order has a basis"
+  },
+  {
+   "id": "E",
+   "date": "2026-12-29",
+   "by": "team-member-2-taeyang (reward owner)",
+   "decision": "place_tol_m, articulation_goal_frac, fluid_min, wipe/shake counts deferred until those scenes exist"
+  },
+  {
+   "id": "F",
+   "date": "2026-12-29",
+   "by": "team-member-2-taeyang (reward owner)",
+   "decision": "time limit = scripted phase length to the end of hold x 1.5"
+  }
+ ],
+ "tasks": {
+  "box_squeeze_lift": {
+   "status": "FIRST_TASK (decision A)",
+   "family": 1,
+   "family_variant": "pick-only (lift and hold, no place)",
+   "source": "humanoid-motion-lab/g1-failure-analysis@f9e5d2fee372d5e28eca804d2711fe9f078cb879 (branch feat/sim-full-body-log)",
+   "scene": "MuJoCo, G1 + 3-finger hands, rigid box about 1 kg (jitter 0.7-1.3) on a 0.70 m table, both palms squeeze it, lift 0.15 m, hold 3 s; 9 perturbation families x 40 runs",
+   "state_variables": {
+    "box_z": "box height minus rest height [m]",
+    "f_L, f_R": "contact force of left / right hand on the box [N]",
+    "pelvis_z": "pelvis height [m]",
+    "tilt": "pelvis tilt from vertical [deg]",
+    "box_tilt": "box tilt [deg]"
+   },
+   "lift_m": {
+    "value": 0.15,
+    "status": "FROM_SIM",
+    "basis": "configs/sim_box_squeeze.json task.lift"
+   },
+   "lift_hold_s": {
+    "value": 3.0,
+    "status": "FROM_SIM",
+    "basis": "configs/sim_box_squeeze.json task.hold_s. HOLD WHILE GRASPED; different from T_hold_s (post-release persistence)"
+   },
+   "thresholds": {
+    "contact_N": 1.0,
+    "attached_per_hand_N": 0.5,
+    "one_hand_low_N": 0.5,
+    "one_hand_high_N": 2.0,
+    "one_hand_s": 0.5,
+    "lifted_m": 0.05,
+    "dropped_m": 0.02,
+    "box_topple_deg": 45.0,
+    "success_lift_fraction": 0.6,
+    "status": "FROM_SIM (decision B)",
+    "source": "humanoid-motion-lab/g1-failure-analysis@f9e5d2fee372d5e28eca804d2711fe9f078cb879 (branch feat/sim-full-body-log) src/g1_failure/simfail/labels.py"
+   },
+   "fall": {
+    "rule": "pelvis_z < 0.5 m OR tilt > 40 deg",
+    "status": "FROM_SIM (decision C)",
+    "source": "humanoid-motion-lab/g1-failure-analysis@f9e5d2fee372d5e28eca804d2711fe9f078cb879 (branch feat/sim-full-body-log) src/g1_failure/simfail/labels.py",
+    "terminal": true
+   },
+   "time_limit_s": 19.0,
+   "end_state": "box_z > 0.6 * lift_m AND f_L > 0.5 N AND f_R > 0.5 N",
+   "success": "end_state true continuously for lift_hold_s within time_limit_s and no fall. labels.py checks the end_state once at the end of a scripted hold; for a policy without scripted phases the continuous version is PROPOSED",
+   "events": {
+    "fall": {
+     "detect": "fall.rule",
+     "label": "FALL",
+     "reward": -1.0,
+     "terminal": true
+    },
+    "drop": {
+     "detect": "box_z > lifted_m, then box_z < dropped_m",
+     "label": "DROP",
+     "reward": -0.5,
+     "terminal": false
+    },
+    "one_hand": {
+     "detect": "one hand < 0.5 N while the other > 2 N for 0.5 s during lift or hold",
+     "label": "ONE_HAND",
+     "reward": -0.2,
+     "terminal": false,
+     "note": "labels.py treats it as transient when the run still succeeds"
+    },
+    "miss_grasp": {
+     "detect": "squeeze attempted and f_L + f_R stays < contact_N 1 N",
+     "label": "NO_CONTACT",
+     "reward": -0.2,
+     "terminal": false,
+     "note": "labels.py uses the scripted squeeze phase; for a policy the 'attempt' trigger (e.g. palms at the box sides) is not defined yet"
+    },
+    "lift_slip": {
+     "detect": "contact >= 1 N but box_z never > lifted_m",
+     "label": "LIFT_SLIP",
+     "reward": 0.0,
+     "note": "no extra penalty; no success is the cost"
+    },
+    "topple": {
+     "detect": "box_tilt > 45 deg",
+     "label": "TOPPLE",
+     "reward": 0.0,
+     "note": "start value 0 (transient in labels.py when the run still succeeds); revisit after the first RL runs"
+    },
+    "success": {
+     "detect": "success",
+     "label": "SUCCESS",
+     "reward": 1.0,
+     "terminal": true
+    }
+   },
+   "penalty_magnitudes": {
+    "status": "PROPOSED start values (decision D)",
+    "basis": "only the order fall > drop > one_hand = miss_grasp > 0 has a basis (success_criteria.md C3, labels.py PRIORITY); SIM_PENALTY_20261228.md concludes the magnitudes cannot be set from data and need RL experiments"
+   },
+   "team_lead_penalty_terms": {
+    "source": "humanoid-motion-lab/g1-failure-analysis@f9e5d2fee372d5e28eca804d2711fe9f078cb879 (branch feat/sim-full-body-log) docs/analysis/SIM_PENALTY_20261228.md",
+    "relation": "R1 in-hand slip and R2 contact-force loss are privileged dense terms close to drop and one_hand; R3 arm tracking residual and R4 empty grasp have real-data thresholds (Trash 0.150 rad, 0.189 rad) usable as real-data checks; R5 body tilt fires on 29/72 normal Trash episodes, so it is used only as the fall termination; R6 short grasp depends on the task (WBT 2.2-4.9 s, Trash 14.5 s)",
+    "use_now": "terminal and event terms above only; R1-R6 dense shaping to be added and tuned in the RL experiments"
+   }
+  },
+  "trash_kneeling": {
+   "status": "NO SCENE",
+   "fall": {
+    "rule": "pelvis height below a kneeling minimum (value TBD)",
+    "status": "TBD (decision C)",
+    "basis": "kneeling pick: pelvis tilt median 38 deg in normal real episodes, so tilt > 40 deg would fire; the real data has no pelvis position (base_pos not recorded), so the kneeling minimum must come from the scene",
+    "alternative": "SIM_PENALTY_20261228.md 6: keep tilt as the fall termination with a value above the normal maximum; compare with pelvis height when the scene exists"
+   }
+  }
+ }
 }
