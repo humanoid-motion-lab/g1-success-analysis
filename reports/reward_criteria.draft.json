@@ -1,0 +1,319 @@
+{
+ "criteria_id": "g1-reward-criteria",
+ "version": "0.1.0-draft1",
+ "status": "DRAFT",
+ "created": "2026-12-29",
+ "author": "team-member-2-taeyang (02 real G1 success data)",
+ "based_on": "reports/success_criteria.md (C1-C5, 9 behavior families); this file turns them into terms a simulator can compute",
+ "status_values": {
+  "DATA_BOUND": "upper/lower bound measured from the real G1 success data (basis gives the number)",
+  "FROM_C1": "copied from the automatic checks C1 of success_criteria.md",
+  "PROPOSED": "proposed, not measured; to be fixed with the reward owner",
+  "TBD": "no value yet; must be set in the simulator"
+ },
+ "state_variables": {
+  "obj_pos[o]": "object o position in the world frame [m]",
+  "obj_quat[o]": "object o orientation",
+  "obj_vel[o]": "object o linear speed [m/s]",
+  "target_region[o]": "goal region of object o (box, container interior, rack slot), defined per task",
+  "contact(h,o)": "true if hand h has contact with object o (simulator contact sensor)",
+  "attached(h,o)": "contact(h,o) on at least two opposing finger links or gripper pads, and obj_vel[o] follows the hand",
+  "hand_closed(h)": "teleop/policy hand command closed (or gripper position past half stroke)",
+  "articulation[j]": "joint position of an articulated object j (drawer, door, lid, button, switch) [m or rad]",
+  "device_state[j]": "discrete state of a device j (lamp on, button returned)",
+  "fluid_transferred": "liquid volume (or particle count) moved into the receiver",
+  "tool_path_on_surface": "tool contact path on the target surface; strokes = direction reversals along the main axis",
+  "base_tilt": "angle between the pelvis up axis and world up [deg]",
+  "q, dq, tau": "robot joint position, velocity, torque",
+  "t_since_release": "time since the last release of the task object [s]"
+ },
+ "label_vs_reward": [
+  {
+   "case": "END_SEEN / END_SEEN_PARTIAL",
+   "label": "SUCCESS (grade A/B)",
+   "reward": "success if the family end_state predicate holds for T_hold_s after release"
+  },
+  {
+   "case": "OUTCOME_UNSEEN (C4', grade U)",
+   "label": "SUCCESS with outcome_visibility=unseen",
+   "reward": "NOT a success condition. In simulation the outcome is observable: use the C4 end_state predicate only. C4' motion completion may be used only as a stage term (shaping), never as the terminal success."
+  },
+  {
+   "case": "MOCK (pouring with a closed bottle)",
+   "label": "SUCCESS (team decision, flagged)",
+   "reward": "NOT a success. Pouring success requires fluid_transferred > fluid_min. Use these episodes only as motion references."
+  },
+  {
+   "case": "RECOVERY (mncai 56, pillow 50)",
+   "label": "SUCCESS (only these two exceptions)",
+   "reward": "the drop / miss_grasp events are penalized as in every other episode; reaching the end state afterwards still earns the success term. Labels stay as decided."
+  },
+  {
+   "case": "CONTACT_ONLY (keyboard, mouse)",
+   "label": "SUCCESS (contact seen)",
+   "reward": "success needs the device state (key/button press registered) from the simulator; contact alone is a stage term"
+  },
+  {
+   "case": "assist (human holds the object, Pour_Drink 98)",
+   "label": "SUCCESS (flagged)",
+   "reward": "no human in simulation; external forces on task objects other than the robot are not allowed. Exclude from reward-model training or weight down."
+  },
+  {
+   "case": "human_in_task (handover, families 7)",
+   "label": "SUCCESS (task definition)",
+   "reward": "needs a scripted human/receiver in the simulator; success = object held by the receiver after release"
+  },
+  {
+   "case": "END_REVERTED (chair 3399, 3401)",
+   "label": "SUCCESS (to confirm)",
+   "reward": "fails the T_hold_s persistence condition"
+  },
+  {
+   "case": "regrasp inside the process without a drop (test tube 385, 868, bottle cap 107, 3547)",
+   "label": "SUCCESS",
+   "reward": "no event penalty; only the time cost applies"
+  }
+ ],
+ "parameters": {
+  "T_hold_s": {
+   "value": 1.5,
+   "status": "DATA_BOUND",
+   "basis": "after the end state, real success videos run on for only 1.6-9.13 s (51 END_SEEN/END_SEEN_PARTIAL episodes with an end-state time, median 3.47 s; reports/end_state_windows.csv). A hold time above 1.6 s could not be checked on the real data. In simulation a longer window may be used, but then real data cannot validate it."
+  },
+  "fall_tilt_max_deg": {
+   "value": 75,
+   "status": "FROM_C1",
+   "basis": "max base_tilt over the episode (C1, success_criteria.md 3)"
+  },
+  "fall_tilt_final_mean_deg": {
+   "value": 15,
+   "status": "FROM_C1",
+   "basis": "mean base_tilt over the last 1 s (C1)"
+  },
+  "joint_limit_tol_rad": {
+   "value": 0.05,
+   "status": "FROM_C1",
+   "basis": "URDF limit + 0.05 rad (C1); real data exceeds limits by <= 0.0486 rad"
+  },
+  "place_tol_m": {
+   "value": null,
+   "status": "TBD",
+   "basis": "distance of the object to target_region; depends on object and container size"
+  },
+  "articulation_goal_frac": {
+   "value": null,
+   "status": "TBD",
+   "basis": "fraction of the articulated joint range counted as open/closed"
+  },
+  "fluid_min": {
+   "value": null,
+   "status": "TBD",
+   "basis": "minimum transferred volume"
+  },
+  "wipe_strokes_min": {
+   "value": 2,
+   "status": "PROPOSED",
+   "basis": "success_criteria.md 4 (proposal); not counted from data yet"
+  },
+  "shake_cycles_min": {
+   "value": 3,
+   "status": "PROPOSED",
+   "basis": "success_criteria.md 4 (proposal); not counted from data yet"
+  },
+  "drop_height_m": {
+   "value": null,
+   "status": "TBD",
+   "basis": "object height drop that counts as a drop when not inside target_region"
+  },
+  "time_limit_s": {
+   "value": null,
+   "status": "TBD",
+   "basis": "episode time limit; real success durations are in the handoff manifests"
+  }
+ },
+ "events": [
+  {
+   "id": "miss_grasp",
+   "meaning": "hand closes on nothing (헛손질)",
+   "label_effect": "FAILURE (C3)",
+   "detect_sim": "hand_closed(h) becomes true and attached(h,o) stays false for the task object within 0.5 s",
+   "detect_real_data": "NOT possible from finger joints alone: on mncai the closure of 3 missed grasps (3.54-3.71 rad) overlaps the 17 held grasps (3.31-3.70 rad) (reports/grasp_closure_probe.csv). Contact or object tracking is required.",
+   "reward": "penalty (magnitude TBD); episode continues",
+   "examples": "mncai 6 (6.5 s), 7 (10.5 s), 36; pillow 207, 50 (recovery)"
+  },
+  {
+   "id": "drop",
+   "meaning": "held object leaves the hand outside target_region (놓침)",
+   "label_effect": "FAILURE (C3)",
+   "detect_sim": "attached(h,o) true -> false while obj_pos[o] not in target_region[o], or obj height falls by > drop_height_m",
+   "detect_real_data": "not possible without object tracking; reviewer note times are in reports/outcome_events.csv",
+   "reward": "penalty larger than miss_grasp (magnitude TBD); stage progress after the grasp is reset",
+   "examples": "mncai 24, 53, 73, 76, 56 (recovery); pillow 189, 213, 279"
+  },
+  {
+   "id": "regrasp",
+   "meaning": "the robot lets go and grasps the same object again to adjust it, without a drop",
+   "label_effect": "none (SUCCESS possible)",
+   "detect_sim": "attached false -> true again on the same object while the object stays supported (no drop event)",
+   "reward": "no penalty; time cost only"
+  },
+  {
+   "id": "assist",
+   "meaning": "a human moves or holds a task object",
+   "label_effect": "flag; user decision",
+   "detect_sim": "not applicable (no human); external wrench on task objects",
+   "reward": "not allowed"
+  },
+  {
+   "id": "fall",
+   "meaning": "robot falls",
+   "label_effect": "excluded by C1",
+   "detect_sim": "base_tilt > fall_tilt_max_deg, or final 1 s mean > fall_tilt_final_mean_deg",
+   "reward": "terminal, large penalty"
+  },
+  {
+   "id": "end_reverted",
+   "meaning": "end state reached and then lost",
+   "label_effect": "to confirm",
+   "detect_sim": "end_state predicate true then false within T_hold_s",
+   "reward": "success term not given"
+  },
+  {
+   "id": "knock_over",
+   "meaning": "non-target object displaced or toppled",
+   "label_effect": "not seen in labels yet",
+   "detect_sim": "non-target obj displacement > place_tol_m or tilt > 45 deg",
+   "reward": "penalty (TBD)"
+  }
+ ],
+ "families": [
+  {
+   "id": 1,
+   "name": "pick_and_place",
+   "examples": "mncai trash bag, cloudwalk bottle, WBT pillow, test tube, place inside, rearrange, take out",
+   "stages": [
+    "reach: min hand-object distance decreases",
+    "grasp: attached(h,o)",
+    "lift: obj height above support",
+    "transport: obj over target_region",
+    "place: obj in target_region",
+    "release: attached false",
+    "hold: end_state true for T_hold_s"
+   ],
+   "end_state": "obj_pos[o] in target_region[o] (within place_tol_m) AND NOT attached(*,o) AND obj_vel[o] < 0.05 for T_hold_s, for every task object; pick-only tasks: attached(h,o) AND obj lifted at episode end",
+   "real_phase_map": "mncai task_index 0 walk, 1 pick up, 2 turn, 3 carry, 4 put in bin -> stages reach/grasp/lift, transport, place/release"
+  },
+  {
+   "id": 2,
+   "name": "open_close",
+   "examples": "drawer, laptop lid, door, oven, cabinet, chair",
+   "stages": [
+    "contact with handle/surface",
+    "articulation moves toward goal",
+    "goal reached",
+    "release",
+    "hold"
+   ],
+   "end_state": "articulation[j] at goal (>= articulation_goal_frac of range toward open/closed) after release, for T_hold_s"
+  },
+  {
+   "id": 3,
+   "name": "press_switch",
+   "examples": "lamp switch, button, stapler, port, gate, keyboard, mouse",
+   "stages": [
+    "contact with the button",
+    "press depth reached",
+    "release"
+   ],
+   "end_state": "device_state[j] changed (lamp on / press registered) AND, for spring buttons, articulation returned after release"
+  },
+  {
+   "id": 4,
+   "name": "pour_transfer_squeeze",
+   "examples": "pour, syringe, dish soap, pump",
+   "stages": [
+    "grasp container",
+    "container over receiver",
+    "tilt or press",
+    "fluid flows",
+    "return upright / release"
+   ],
+   "end_state": "fluid_transferred >= fluid_min AND container upright or released without spilling outside the receiver"
+  },
+  {
+   "id": 5,
+   "name": "attach_detach",
+   "examples": "unscrew cap, plug, ethernet",
+   "stages": [
+    "grasp part",
+    "align",
+    "insert or pull",
+    "release"
+   ],
+   "end_state": "part fully inserted (connector joint at seat) or fully separated (distance > place_tol_m), after release, for T_hold_s"
+  },
+  {
+   "id": 6,
+   "name": "wipe_with_tool",
+   "examples": "wipe board, HE wipe",
+   "stages": [
+    "grasp tool",
+    "tool contacts surface",
+    "strokes",
+    "release tool"
+   ],
+   "end_state": "strokes on the target surface >= wipe_strokes_min while in contact, tool released at the end (cleanliness not required)"
+  },
+  {
+   "id": 7,
+   "name": "handover",
+   "examples": "hold and return, receive ball",
+   "stages": [
+    "grasp or receive",
+    "move to receiver",
+    "receiver holds",
+    "release"
+   ],
+   "end_state": "after release, object attached to the receiver (or inside the container for receive-and-drop) for T_hold_s"
+  },
+  {
+   "id": 8,
+   "name": "shake",
+   "examples": "shake protein can",
+   "stages": [
+    "grasp",
+    "shake cycles",
+    "hold"
+   ],
+   "end_state": "shake cycles >= shake_cycles_min with attached(h,o) throughout, no drop"
+  },
+  {
+   "id": 9,
+   "name": "whole_body_locomanip",
+   "examples": "WBT wheelchair, sickbed crank, mncai walking, HE locomotion",
+   "stages": [
+    "walk to target",
+    "manipulate",
+    "stop"
+   ],
+   "end_state": "target moved or changed state (wheelchair displacement, crank angle) AND no fall event AND base velocity ~0 at the end"
+  }
+ ],
+ "segment_outcome": {
+  "purpose": "staged rewards need per-segment results; manifest success copies the episode outcome",
+  "fields": {
+   "segment_outcome": "achieved / failed_event / not_assessed",
+   "event": "event id from events[]",
+   "t_s": "event time [s]"
+  },
+  "current_data": "reports/outcome_events.csv: 87 events from the notes of 82 episodes (72 SUCCESS, 10 FAILURE) (miss_grasp 4, drop 8, regrasp 9, assist 1, end_state 65), each mapped to the segment that contains its time",
+  "review_columns_to_add": [
+   "event (miss_grasp/drop/regrasp/assist)",
+   "event_t_s",
+   "end_state_t_s",
+   "outcome_visibility",
+   "flags"
+  ]
+ },
+ "success_rule": "terminal success = family end_state predicate holds for T_hold_s AND no fall event; miss_grasp/drop are penalties, not terminal; label-only cases (label_vs_reward) never count as reward success"
+}

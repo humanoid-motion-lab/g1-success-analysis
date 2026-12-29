@@ -1,0 +1,88 @@
+dataset,episode_id,episode_outcome,evidence_class,event,t_start_s,t_end_s,episode_duration_s,segments_at_t_start,persistence_noted,source,clause
+G1_Dex1_ArrangeTestTubes,episode_000385,SUCCESS,END_SEEN,regrasp,,,15.87,,,S01/S01-20261223-upper-overlap/reviewed/09-test-tube_episode_labels.csv,오른손으로 첫 시험관을 놓았다가 다시 잡아 위치를 조정함
+G1_Dex1_ArrangeTestTubes,episode_000868,SUCCESS,END_SEEN,regrasp,,,17.57,,,S01/S01-20261223-upper-overlap/reviewed/09-test-tube_episode_labels.csv,오른손으로 첫 시험관을 다시 잡아 안착시킨 뒤 두 번째를 옮김
+G1_Dex1_Mix_Drinks,episode_000011,SUCCESS,END_SEEN,end_state,70,75,78.83,S74:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,숟가락을 왼손에서 오른손으로 넘겨 70~75초 컵 안을 젓고 꺼내 놓음
+G1_Dex1_Mix_Drinks,episode_000026,SUCCESS,END_SEEN,end_state,75,81,84.47,S79:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,75~81초 오른손으로 컵 안을 젓고 숟가락을 오른쪽에 놓음
+G1_Dex1_Mix_Drinks,episode_000066,SUCCESS,END_SEEN,end_state,75,80,83.30,S87:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,숟가락을 오른손으로 받아 75~80초 컵 안을 젓고 오른쪽에 내려놓음
+G1_Dex1_Open_Bottle_Cap,episode_000055,SUCCESS,END_SEEN,regrasp,,,17.03,,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,오프너를 오른손에 넘기고 왼손은 병을 다시 잡음
+G1_Dex1_Open_Bottle_Cap,episode_000055,SUCCESS,END_SEEN,end_state,14.2,,17.03,S15:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,약 14.2초에 빨간 뚜껑이 분리되고 병은 서 있음
+G1_Dex1_Open_Bottle_Cap,episode_000107,SUCCESS,END_SEEN,regrasp,,,20.80,,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,왼손으로 병을 다시 잡은 뒤
+G1_Dex1_Open_Bottle_Cap,episode_000107,SUCCESS,END_SEEN,end_state,17,,20.80,S20:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,약 17초에 개봉
+G1_Dex1_Open_Bottle_Cap,episode_000269,SUCCESS,END_SEEN,end_state,13,,16.83,S17:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,왼손에서 오른손으로 오프너를 넘긴 뒤 약 13초에 개봉
+G1_Dex1_PlugCharger,episode_000509,SUCCESS,END_SEEN,regrasp,,,13.07,,,S01/S01-20261223-upper-overlap/reviewed/03-plug_episode_labels.csv,왼손으로 전선을 당긴 뒤 멀티탭을 다시 잡아 가로로 정렬함
+G1_Dex1_Pour_Drink,episode_000098,SUCCESS,END_SEEN,assist,25.5,26.5,44.47,S28:reach,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,25.5~26.5초 사람이 잔을 잡아 줌
+G1_Dex1_Pour_Drink,episode_000199,SUCCESS,END_SEEN,end_state,29,31,34.40,S28:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,29~31초 왼손 병에서 갈색 음료가 흘러 잔에 차는 모습 확인
+G1_Dex1_Pour_Drink,episode_000516,SUCCESS,END_SEEN,end_state,37,40,42.77,S49:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,로봇이 뚜껑을 분리하고 잔을 세운 뒤 37~40초 노란 음료가 잔에 차는 모습 확인
+G1_Dex1_Pour_From_Bottle,episode_000047,SUCCESS,END_SEEN,end_state,26,32,35.40,S23:hold,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,26~32초 노란 액체가 작은 용기에 차고 병을 다시 세움
+G1_Dex1_Pour_From_Bottle,episode_000098,SUCCESS,END_SEEN,end_state,15,19,23.40,S13:hold,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,오른손으로 병을 들어 기울이고 15~19초 작은 용기 안에 노란 액체가 차는 모습 확인
+G1_Dex1_Pour_From_Bottle,episode_000253,SUCCESS,END_SEEN,end_state,21,24,26.83,S15:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,21~24초 작은 용기 쪽으로 이어지는 물줄기와 내용물 증가 확인
+G1_Dex1_Put_Pens_In_Box,episode_000138,SUCCESS,END_SEEN,regrasp,,,13.93,,,S01/S01-20261223-upper-overlap/reviewed/11-place-inside_episode_labels.csv,첫 펜은 오른손으로 들어 올린 뒤 다시 잡아 펜통에 넣음
+G1_Dex1_Switch_Lamp_On,episode_000046,SUCCESS,END_SEEN,end_state,5.43,,8.10,S05:other,true,S01/S01-20261223-upper-overlap/reviewed/08-button_episode_labels.csv,왼손으로 스위치를 들어 고정하고 오른손으로 눌러 5.43초에 램프가 켜짐
+G1_Dex1_Switch_Lamp_On,episode_000097,SUCCESS,END_SEEN,end_state,5.7,,7.90,S06:other,,S01/S01-20261223-upper-overlap/reviewed/08-button_episode_labels.csv,오른손으로 스위치를 고정하고 왼손으로 눌러 5.70초에 램프가 켜짐
+G1_Dex1_Switch_Lamp_On,episode_000261,SUCCESS,END_SEEN,end_state,7.27,,9.63,A00:other,true,S01/S01-20261223-upper-overlap/reviewed/08-button_episode_labels.csv,양손으로 위치를 맞춘 뒤 오른손으로 눌러 7.27초에 램프가 켜짐
+G1_Dex3_Pouring_Dataset,episode_000046,SUCCESS,MOCK,end_state,6.6,8.47,13.53,S03:hold,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,6.60~8.47초 컵 위에서 병을 기울인 뒤 다시 세워 내려놓음
+G1_Dex3_Pouring_Dataset,episode_000097,SUCCESS,MOCK,end_state,15.6,,16.93,A00:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,15.6초부터 병 위치를 조정한 뒤 놓음
+G1_Dex3_Pouring_Dataset,episode_000252,SUCCESS,MOCK,end_state,6,8,12.43,S04:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,오른손으로 병을 집어 6~8초 컵 쪽으로 기울인 뒤 복귀
+G1_Dex3_Trash_LocoManipulation,episode_000006,FAILURE,FAILURE,miss_grasp,6.5,,33.00,P1-S03:crouch,,S01/S01-20261228-mncai-ep32/reviewed/episode_labels.csv,헛손질 6.5s
+G1_Dex3_Trash_LocoManipulation,episode_000007,FAILURE,FAILURE,miss_grasp,10.5,,33.78,P1-S02:crouch,,S01/S01-20261228-mncai-ep32/reviewed/episode_labels.csv,헛손질 10.5s
+G1_Dex3_Trash_LocoManipulation,episode_000024,FAILURE,FAILURE,drop,13,,32.30,P1-S02:crouch,,S01/S01-20261228-mncai-ep32/reviewed/episode_labels.csv,물건을 놓음 13s
+G1_Dex3_Trash_LocoManipulation,episode_000053,FAILURE,FAILURE,drop,14.5,,43.20,P1-S03:crouch,,S01/S01-20261228-mncai-ep32/reviewed/episode_labels.csv,놓침 14.5s
+G1_Dex3_Trash_LocoManipulation,episode_000056,SUCCESS,RECOVERY,drop,12.5,,38.50,P1-S04:release,,S01/S01-20261228-mncai-ep32/reviewed/episode_labels.csv,놓침 12.5s
+G1_Dex3_Trash_LocoManipulation,episode_000056,SUCCESS,RECOVERY,regrasp,14.84,,38.50,P1-S06:grasp,,S01/S01-20261228-mncai-ep32/reviewed/episode_labels.csv,"드롭 후 다시 잡아 완료한 회복 시연 (time = start of segment P1-S06 grasp_left, not written in the note)"
+G1_Dex3_Trash_LocoManipulation,episode_000073,FAILURE,FAILURE,drop,9,,35.72,P1-S03:release,,S01/S01-20261228-mncai-ep32/reviewed/episode_labels.csv,놓침 9s
+G1_Dex3_Trash_LocoManipulation,episode_000076,FAILURE,FAILURE,drop,9,,34.70,P1-S04:release,,S01/S01-20261228-mncai-ep32/reviewed/episode_labels.csv,놓침 9s
+G1_WBT_Brainco_Pickup_Pillow,episode_000050,SUCCESS,RECOVERY,miss_grasp,12.5,,27.73,S07:release,,S01/S01-20261221-wbt-review/reviewed/1-pillow_episode_labels.csv,헛손질 12.5s
+G1_WBT_Brainco_Pickup_Pillow,episode_000189,FAILURE,FAILURE,drop,12.5,,33.33,S08:release,,S01/S01-20261221-wbt-review/reviewed/1-pillow_episode_labels.csv,놓침 12.5s
+G1_WBT_Brainco_Pickup_Pillow,episode_000207,FAILURE,FAILURE,miss_grasp,12.3,,33.73,S07:release,,S01/S01-20261221-wbt-review/reviewed/1-pillow_episode_labels.csv,헛손질 12.3
+G1_WBT_Brainco_Pickup_Pillow,episode_000213,FAILURE,FAILURE,drop,20,,25.97,S09:arm_move_holding,,S01/S01-20261221-wbt-review/reviewed/1-pillow_episode_labels.csv,놓침 20s
+G1_WBT_Brainco_Pickup_Pillow,episode_000279,FAILURE,FAILURE,drop,13,,25.80,S06:crouch,,S01/S01-20261221-wbt-review/reviewed/1-pillow_episode_labels.csv,놓침 13s
+Humanoid-Everyday-G1,episode_000084,SUCCESS,END_SEEN,end_state,3.5,,9.03,S08:other,true,S01/S01-20261223-upper-overlap/reviewed/07-laptop_episode_labels.csv,약 3.5초에 덮개가 완전히 닫힘
+Humanoid-Everyday-G1,episode_000091,SUCCESS,END_SEEN,end_state,3.1,,6.13,S03:other,true,S01/S01-20261223-upper-overlap/reviewed/07-laptop_episode_labels.csv,오른손으로 덮개를 내려 약 3.1초에 닫음
+Humanoid-Everyday-G1,episode_000110,SUCCESS,END_SEEN,end_state,3.4,,7.53,S03:other,true,S01/S01-20261223-upper-overlap/reviewed/07-laptop_episode_labels.csv,오른손으로 덮개 오른쪽을 눌러 약 3.4초에 닫음
+Humanoid-Everyday-G1,episode_000483,SUCCESS,END_SEEN,end_state,7.6,8.6,15.97,S11:arm_move_holding,true,S01/S01-20261223-upper-overlap/reviewed/04-drawer_episode_labels.csv,오른손으로 서랍 오른쪽 테두리를 잡고 7.6~8.6초에 당김
+Humanoid-Everyday-G1,episode_000490,SUCCESS,END_SEEN,end_state,8.3,9.13,16.00,S09:arm_move_holding,true,S01/S01-20261223-upper-overlap/reviewed/04-drawer_episode_labels.csv,오른손 위치를 맞춘 뒤 서랍을 잡아 8.3~9.13초에 당김
+Humanoid-Everyday-G1,episode_000509,SUCCESS,END_SEEN,end_state,8.3,,11.27,S06:release,true,S01/S01-20261223-upper-overlap/reviewed/04-drawer_episode_labels.csv,약 8.3초에 손을 떼고도 서랍이 열린 상태 유지
+Humanoid-Everyday-G1,episode_000563,SUCCESS,END_SEEN,end_state,9.2,,13.07,S18:grasp;S20:arm_move,,S01/S01-20261223-upper-overlap/reviewed/05-stapler_episode_labels.csv,오른손으로 윗부분을 눌러 유지한 뒤 약 9.2초에 손을 뗌
+Humanoid-Everyday-G1,episode_000570,SUCCESS,END_SEEN,end_state,7.4,,11.13,S06:arm_move,,S01/S01-20261223-upper-overlap/reviewed/05-stapler_episode_labels.csv,약 7.4초에 손을 떼자 윗부분이 다시 올라옴
+Humanoid-Everyday-G1,episode_000589,SUCCESS,END_SEEN,end_state,7.3,,11.17,S04:arm_move,,S01/S01-20261223-upper-overlap/reviewed/05-stapler_episode_labels.csv,오른손으로 윗부분을 눌러 닫은 뒤 약 7.3초부터 손을 들어 올림
+Humanoid-Everyday-G1,episode_000643,SUCCESS,END_SEEN,end_state,5.3,,7.50,S06:other,,S01/S01-20261223-upper-overlap/reviewed/08-button_episode_labels.csv,오른손으로 빨간 버튼을 누른 뒤 약 5.3초에 손을 떼자 버튼이 다시 올라옴
+Humanoid-Everyday-G1,episode_000650,SUCCESS,END_SEEN,end_state,5,,7.57,S07:arm_move,,S01/S01-20261223-upper-overlap/reviewed/08-button_episode_labels.csv,약 3.6초에 버튼에 닿아 누르고 5초경 떨어짐. 버튼 복귀 확인
+Humanoid-Everyday-G1,episode_000669,SUCCESS,END_SEEN,end_state,5.5,,7.63,S06:arm_move,,S01/S01-20261223-upper-overlap/reviewed/08-button_episode_labels.csv,3.6초부터 버튼을 누르고 5.5초경 손을 거둠. 빨간 버튼이 원위치로 올라옴
+Humanoid-Everyday-G1,episode_000723,SUCCESS,END_SEEN,end_state,6.5,,12.70,A00:other,true,S01/S01-20261223-upper-overlap/reviewed/04-drawer_episode_labels.csv,오른손으로 앞면을 밀어 약 6.5초에 서랍을 닫음
+Humanoid-Everyday-G1,episode_000730,SUCCESS,END_SEEN,end_state,5.7,,11.03,S01:other,,S01/S01-20261223-upper-overlap/reviewed/04-drawer_episode_labels.csv,오른손으로 서랍을 밀어 약 5.7초에 닫음
+Humanoid-Everyday-G1,episode_000923,SUCCESS,END_SEEN,end_state,6,,8.13,S10:release,,S01/S01-20261223-upper-overlap/reviewed/11-place-inside_episode_labels.csv,6초경 두 손을 벌려 상자 안에 떨어뜨림
+Humanoid-Everyday-G1,episode_000930,SUCCESS,END_SEEN,end_state,5.53,,7.13,S02:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/11-place-inside_episode_labels.csv,5.53초부터 두 손을 벌려 공을 놓은 뒤 빈손으로 복귀함
+Humanoid-Everyday-G1,episode_000949,SUCCESS,END_SEEN,end_state,4,,6.47,S04:release;S05:release,,S01/S01-20261223-upper-overlap/reviewed/11-place-inside_episode_labels.csv,양손으로 공을 받쳐 상자 위로 이동한 뒤 4초경 놓음
+Humanoid-Everyday-G1,episode_001003,SUCCESS,END_SEEN,end_state,9.6,,13.13,S14:arm_move_holding;S18:arm_move,,S01/S01-20261223-upper-overlap/reviewed/11-place-inside_episode_labels.csv,9.6초 이후 빈손을 거둠
+Humanoid-Everyday-G1,episode_001083,SUCCESS,OUTCOME_UNSEEN,end_state,21,,22.60,S14:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,오른손으로 주전자를 들어 컵 위에서 기울인 뒤 약 21초에 내려놓음
+Humanoid-Everyday-G1,episode_001090,SUCCESS,OUTCOME_UNSEEN,end_state,9,10,17.40,S06:arm_move_holding;S11:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,오른손으로 주전자를 들어 9~10초 컵 위에서 기울인 뒤 복귀
+Humanoid-Everyday-G1,episode_001109,SUCCESS,OUTCOME_UNSEEN,end_state,6,9,13.73,S06:arm_move_holding;S13:release,,S01/S01-20261223-upper-overlap/reviewed/01-pour_episode_labels.csv,6~9초 컵 위로 기울임 (outcome not visible)
+Humanoid-Everyday-G1,episode_001537,SUCCESS,END_SEEN,end_state,7.4,,9.43,S12:release;S13:grasp,,S01/S01-20261223-upper-overlap/reviewed/12-rearrange_episode_labels.csv,7.4초경 놓고 팔을 거둠
+Humanoid-Everyday-G1,episode_002158,SUCCESS,END_SEEN,end_state,12.4,,14.30,S16:arm_move_holding;S18:arm_move,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,사람이 받친 뒤 손을 펴고 12.4초경 분리됨
+Humanoid-Everyday-G1,episode_002177,SUCCESS,END_SEEN,end_state,13.93,,17.77,S09:hold,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,사람 손 위에서 기다렸다가 13.93초부터 놓고 팔을 거둠
+Humanoid-Everyday-G1,episode_002191,SUCCESS,END_SEEN,end_state,12,,15.50,S05:release;S06:grasp,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,사람에게 돌려줌. 12초경 손을 펴고 팔을 거둔 뒤 정지
+Humanoid-Everyday-G1,episode_002217,SUCCESS,END_SEEN,end_state,10.5,,13.73,S07:release,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,10.5초부터 손잡이를 놓고 팔을 내림
+Humanoid-Everyday-G1,episode_002257,SUCCESS,END_SEEN,end_state,12,,15.70,S08:hold,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,상대가 잡을 때까지 유지함. 12초경 놓은 뒤 팔을 내리고 정지
+Humanoid-Everyday-G1,episode_002297,SUCCESS,END_SEEN,end_state,10.5,,13.60,S11:release,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,상대가 받치자 10.5초부터 놓고 팔을 거둠
+Humanoid-Everyday-G1,episode_002311,SUCCESS,END_SEEN,end_state,7,,10.30,S08:release,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,사람이 아래쪽을 잡은 뒤 7초경 놓고 팔을 거둠
+Humanoid-Everyday-G1,episode_002318,SUCCESS,END_SEEN,end_state,8,,10.60,S08:arm_move,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,들어서 사람에게 건네고 8초경 빈손으로 복귀 시작
+Humanoid-Everyday-G1,episode_002337,SUCCESS,END_SEEN,end_state,6.87,,10.33,S10:release,,S01/S01-20261223-upper-overlap/reviewed/10-hold_episode_labels.csv,상대가 잡은 뒤 6.87초부터 손을 펴고 7.37초경 팔을 거둠
+Humanoid-Everyday-G1,episode_003390,SUCCESS,OUTCOME_UNSEEN,end_state,10.3,,17.10,S07:arm_move_holding;S11:arm_move_holding,,S01/S01-20261222-diverse-autocheck/reviewed/3-he-locomanip_episode_labels.csv,10.3초 클립 분리 확인
+Humanoid-Everyday-G1,episode_003391,SUCCESS,OUTCOME_UNSEEN,end_state,10.3,,17.87,S06:arm_move_holding,,S01/S01-20261222-diverse-autocheck/reviewed/3-he-locomanip_episode_labels.csv,10.3초 클립 분리 확인
+Humanoid-Everyday-G1,episode_003405,SUCCESS,END_SEEN,end_state,17,,26.13,S08:other;S14:hold,,S01/S01-20261222-diverse-autocheck/reviewed/3-he-locomanip_episode_labels.csv,왼손으로 버튼을 눌러 약 17초에 점등
+Humanoid-Everyday-G1,episode_003406,SUCCESS,END_SEEN,end_state,12.5,,19.00,S06:other,,S01/S01-20261222-diverse-autocheck/reviewed/3-he-locomanip_episode_labels.csv,왼손으로 버튼을 눌러 약 12.5초에 점등
+Humanoid-Everyday-G1,episode_003407,SUCCESS,END_SEEN,end_state,25,,31.27,S05:other;S14:hold,,S01/S01-20261222-diverse-autocheck/reviewed/3-he-locomanip_episode_labels.csv,왼손으로 버튼을 눌러 약 25초에 점등
+Humanoid-Everyday-G1,episode_003547,SUCCESS,END_SEEN,regrasp,,,43.63,,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,오른손으로 두 차례 다시 잡아
+Humanoid-Everyday-G1,episode_003547,SUCCESS,END_SEEN,end_state,36.5,,43.63,S44:arm_move_holding;S46:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,약 36.5초에 뚜껑 분리
+Humanoid-Everyday-G1,episode_003554,SUCCESS,END_SEEN,regrasp,,,34.33,,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,오른손이 뚜껑에서 두 번 떨어진 뒤 다시 잡음
+Humanoid-Everyday-G1,episode_003554,SUCCESS,END_SEEN,end_state,29.5,,34.33,S28:hold;S29:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,약 29.5초에 분리하고 병과 뚜껑을 내려놓음
+Humanoid-Everyday-G1,episode_003573,SUCCESS,END_SEEN_PARTIAL,end_state,17.6,,22.80,A00:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/02-unscrew_episode_labels.csv,약 17.6초에 뚜껑 분리
+Humanoid-Everyday-G1,episode_003587,SUCCESS,END_SEEN,end_state,7.4,,11.27,S03:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/03-plug_episode_labels.csv,오른손으로 충전기를 잡아 약 7.4초에 뽑고 멀티탭 오른쪽 탁자 위에 세워 놓음
+Humanoid-Everyday-G1,episode_003594,SUCCESS,END_SEEN_PARTIAL,end_state,6.8,,11.23,S11:arm_move_holding,,S01/S01-20261223-upper-overlap/reviewed/03-plug_episode_labels.csv,오른손으로 약 6.8초에 충전기를 뽑아 오른쪽에 눕혀 놓음
+Humanoid-Everyday-G1,episode_003613,SUCCESS,END_SEEN,end_state,7.6,,13.97,S14:arm_move_holding;S09:arm_move,,S01/S01-20261223-upper-overlap/reviewed/03-plug_episode_labels.csv,약 7.6초에 뽑아 오른쪽에 놓고 손을 거둠
+Humanoid-Everyday-G1,episode_003710,SUCCESS,CONTACT_ONLY,end_state,7.8,,9.73,S07:arm_move,,S01/S01-20261223-upper-overlap/reviewed/06-keyboard-mouse_episode_labels.csv,오른손으로 키보드 위에서 위치를 맞춘 뒤 하단 키를 누르고 약 7.8초에 손을 거둠
+Humanoid-Everyday-G1,episode_003717,SUCCESS,CONTACT_ONLY,end_state,8.9,,11.17,S04:arm_move,,S01/S01-20261223-upper-overlap/reviewed/06-keyboard-mouse_episode_labels.csv,오른손 손끝을 키보드 아래쪽으로 옮겨 키를 누른 뒤 약 8.9초에 들어 올림
+Humanoid-Everyday-G1,episode_003736,SUCCESS,CONTACT_ONLY,end_state,6.8,,10.60,S04:arm_move,,S01/S01-20261223-upper-overlap/reviewed/06-keyboard-mouse_episode_labels.csv,오른손으로 하단 키를 누른 뒤 약 6.8초에 손을 뗌
+Humanoid-Everyday-G1,episode_003750,SUCCESS,CONTACT_ONLY,end_state,8,,11.10,S11:arm_move,,S01/S01-20261223-upper-overlap/reviewed/06-keyboard-mouse_episode_labels.csv,6.2초부터 왼쪽 버튼을 누르고 8초경 손을 뗌 (contact only)
+Humanoid-Everyday-G1,episode_003757,SUCCESS,CONTACT_ONLY,end_state,5.7,,9.13,S07:arm_move,,S01/S01-20261223-upper-overlap/reviewed/06-keyboard-mouse_episode_labels.csv,마우스 왼쪽 버튼을 누르고 5.7초경 손을 뗌
+Humanoid-Everyday-G1,episode_003776,SUCCESS,CONTACT_ONLY,end_state,6.5,,9.27,S03:other,,S01/S01-20261223-upper-overlap/reviewed/06-keyboard-mouse_episode_labels.csv,오른손 손끝으로 마우스 왼쪽 버튼을 누르고 약 6.5초부터 손을 들어 거둠
