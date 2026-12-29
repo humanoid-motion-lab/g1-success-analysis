@@ -475,5 +475,14 @@
     "alternative": "SIM_PENALTY_20261228.md 6: keep tilt as the fall termination with a value above the normal maximum; compare with pelvis height when the scene exists"
    }
   }
- }
+ },
+ "not_used_as_penalty": [
+  {
+   "signal": "joint-relation graph features (window correlations of tracking deviation, graph metrics)",
+   "decision": "not a reward or penalty term; descriptive use on real data only",
+   "date": "2026-12-29",
+   "basis": "A04 interaction M1/M2 (team member 4): induced-failure first attempts (18 windows) vs time-matched normal (47 windows), 18 metrics, Holm; only right leg-right arm 'difference (tentative)' (b -0.054, q 0.012), size sensitive to window and detrend -> weak candidate; 2 unstable, 15 not confirmed. M2: no association between normal group |r| and failure-normal t (Spearman rho -0.039, Mantel p 0.41). Session differs between induced failure and normal; signal is tracking-deviation co-variation.",
+   "source": "humanoid-motion-lab/g1-failure-analysis PR #18 (main bfc14d5) docs/A04_GRAPH_METHODOLOGY.md 9-5; run 20261229T062542Z-a04-interaction-exploratory-v2-real-414aad73; normal input S04 run 20261229T053625Z-success-graphs-n64-B-109c2071"
+  }
+ ]
 }
