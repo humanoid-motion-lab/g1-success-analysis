@@ -1,6 +1,6 @@
 {
  "criteria_id": "g1-reward-criteria",
- "version": "0.1.0-draft3",
+ "version": "0.1.0-draft4",
  "status": "DRAFT",
  "created": "2026-12-29",
  "author": "team-member-2-taeyang (02 real G1 success data)",
@@ -410,6 +410,18 @@
    "date": "2026-12-30",
    "by": "team-member-2-taeyang (reward owner), from team member 4 PR #7 review",
    "decision": "penalty order is a proposal based on C3 only; labels.py PRIORITY picks a label name when events overlap and is not a severity order"
+  },
+  {
+   "id": "M",
+   "date": "2026-12-30",
+   "by": "team-member-2-taeyang (reward owner)",
+   "decision": "task shaping = potential-based (F = gamma * Phi(s') - Phi(s)) with clipped, stage-gated potentials (reach, lift, hold), each weight 0.1 (sum <= 0.3); Phi = 0 at true terminals (success, fall, drop), kept at the time limit (truncation)"
+  },
+  {
+   "id": "N",
+   "date": "2026-12-30",
+   "by": "team-member-2-taeyang (reward owner)",
+   "decision": "curriculum by start state: reset from states of the scripted nominal runs (before squeeze, after reach, settle) and move toward the settle start as the success rate rises; evaluation always starts from settle"
   }
  ],
  "tasks": {
@@ -541,17 +553,36 @@
    "event_window": "one_hand, drop and lift_slip are checked from the grasp attempt until the success decision or the episode end (labels.py: lift and hold phases only). Each event is penalised once per episode (labels.py keeps the first step)",
    "time_limit_basis": "scripted phases to the end of hold 12.5 s (scenario.py PHASES, hold_s 3.0) x 1.5 = 18.75 s, rounded up to 19 s (decision F)",
    "reward_terms": {
-    "status": "PROPOSED, weights TBD by RL experiments (decision I)",
-    "task_shaping": [
-     "hand-box distance decrease",
-     "box height progress 0 -> lift_m"
-    ],
-    "regularization": [
-     "action rate",
-     "torque",
-     "joint-limit proximity"
-    ],
+    "status": "PROPOSED (decisions I, M); weights are start values, tuned by RL experiments",
+    "task_shaping": {
+     "form": "potential-based: F_t = gamma * Phi(s_{t+1}) - Phi(s_t), gamma = the policy discount; Phi = 0 at true terminals (success, fall, drop), kept at the time limit (truncation, not a terminal)",
+     "potential": "Phi = 0.1 * Phi_reach + 0.1 * Phi_lift + 0.1 * Phi_hold (sum <= 0.3 < success 1.0)",
+     "Phi_reach": "1 - min(d, d_max) / d_max; d = mean palm-to-box-side distance of the two hands; 1 while both hands are attached (>= attached_per_hand_N). d_max = the distance at the settle start, TBD (to be measured in the scene)",
+     "Phi_lift": "min(max(box_z - box_z0, 0) / lift_m, 1) while both hands are attached, else 0",
+     "Phi_hold": "min(t_end_state / lift_hold_s, 1); t_end_state = continuous time the end state has been true, reset to 0 when it breaks",
+     "why": "clipping keeps a gradient from far away and caps each term; the difference form makes the episode sum Phi(end) - Phi(start), so hovering near the box earns nothing; stage gating rewards only the current stage (stages from families.pick_and_place)"
+    },
+    "regularization": {
+     "terms": [
+      "action rate",
+      "torque",
+      "joint-limit proximity"
+     ],
+     "scale": "per step, each about 1e-4 to 1e-3 so their episode sum stays well below the success reward; TBD"
+    },
     "tracking": "reference trajectory tracking (team member 1 PoC); how to combine with the terms above is decided after the PoC"
+   },
+   "control_hz": 50,
+   "control_basis": "controller.py PHYS_DT 0.002 s x DECIMATION 10 = 0.02 s per policy step (g1-failure-analysis@f9e5d2f); 19 s = 950 steps",
+   "curriculum": {
+    "status": "PROPOSED (decision N); stage-up rule TBD",
+    "start_states": [
+     "before squeeze (after descend)",
+     "after reach",
+     "settle (the task start)"
+    ],
+    "source": "states recorded from the scripted nominal runs (scenario.py PHASES, g1-failure-analysis@f9e5d2f)",
+    "rule": "start mostly near the goal; move toward settle as the success rate rises (threshold TBD); evaluation always from settle"
    }
   },
   "trash_kneeling": {
@@ -573,5 +604,10 @@
    "source": "humanoid-motion-lab/g1-failure-analysis PR #18 (main bfc14d5) docs/A04_GRAPH_METHODOLOGY.md 9-5; run 20261229T062542Z-a04-interaction-exploratory-v2-real-414aad73; normal input S04 run 20261229T053625Z-success-graphs-n64-B-109c2071"
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-30",
+ "idle_prevention": {
+  "owner": "team member 4 (team lead)",
+  "date": "2026-12-30",
+  "note": "the design that keeps a policy from learning to stand still (for example a time penalty and how early terminations are charged) is made by the team lead; not defined in this file. The no_attempt event (decision I) stays as it is until then"
+ }
 }
